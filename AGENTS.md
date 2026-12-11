@@ -32,6 +32,9 @@ twpm platforms
 | Ship gate | `accuracy-verifier` → lint → review → `docs-quality-scorer` | Truth then Pass/Fail |
 | Corpus rot | `docs-auditor` | Keep/merge/delete backlog |
 | **User feedback / self-improve skills** | `docs-self-learn` | Learning loop — ledger + skill patches |
+| **AEO / AI-answer citations** | `aeo-writer` | Answer-first, citeable passages |
+| **GEO / generative-engine grounding** | `geo-writer` | Entities + topic clusters |
+| **Agent-friendly / llms.txt-style docs** | `agents-docs-writer` | Deterministic steps for coding agents |
 
 ## Hard gates
 

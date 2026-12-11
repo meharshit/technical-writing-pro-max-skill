@@ -32,6 +32,7 @@ Agents jump to drafting. Technical writers do not. They pick the reader, the job
 | After facts locked | `docs-planner` then a writer | IA before pages |
 | After any draft | `docs-humanizer` | Mandatory anti-slop pass |
 | After corrections / repeated mistakes | `docs-self-learn` | Encode feedback into skills + ledger |
+| Discovery / agents | `aeo-writer`, `geo-writer`, `agents-docs-writer` | AI answers, generative engines, coding agents |
 | Instead of this | A named satellite | When the user already knows the stage |
 
 ## Authoring formats
@@ -75,6 +76,9 @@ python3 scripts/search.py "<query>" --domain <diataxis|style|prose|page_shapes|a
 | UI / UX / design system | Designer or front-end | `ui-ux-docs-writer` | Components, tokens, states |
 | Medical / health tech | Clinician, clinical eng, compliance-aware reader | `medical-docs-writer` before any draft | Unsourced clinical claims are a hard fail |
 | DITA / XML shop (format=dita) | DITA writers / CCMS teams | Same domain writers **plus** DITA typing; deepen with `dita-topic-writer`, `dita-map-builder`, `dita-reuse-keys` | Format is DITA; domain rules still apply |
+| AEO / AI answers | Web + answer-engine readers | `aeo-writer` | Citeable answer-first passages |
+| GEO / generative engines | Brand/entity grounding | `geo-writer` | Entities + clusters |
+| Coding agents | Claude/Cursor/Codex/CI agents | `agents-docs-writer` | Deterministic, machine-clear docs |
 
 ### Source shape
 

@@ -26,6 +26,9 @@ Use this to pick files. Prefer the **first matching row**.
 | Company voice interview gaps | `style-guide-builder` + project `docs/style-guide.md` | — |
 | Preferred terms | `terminology-keeper` + `docs/word-list.md` | — |
 | Learning loop itself broken | `docs-self-learn` (this skill) | — |
+| AI-answer citations / FAQ extractability | `aeo-writer` | — |
+| Entity / generative-engine grounding | `geo-writer` | — |
+| Coding-agent ambiguous docs | `agents-docs-writer` | — |
 
 ## Project vs pack
 

@@ -3,7 +3,7 @@
 [![Technical Writing Skills](docs/badges/twpm.svg)](https://github.com/meharshit/technical-writing-pro-max-skill) [![Star on GitHub](docs/badges/star.svg)](https://github.com/meharshit/technical-writing-pro-max-skill)
 
 [![Release](https://img.shields.io/badge/release-v0.1.0-blue)](./package.json)
-[![Skills](https://img.shields.io/badge/skills-31-brightgreen)](./skills)
+[![Skills](https://img.shields.io/badge/skills-34-brightgreen)](./skills)
 [![DITA](https://img.shields.io/badge/DITA%20%2F%20XML-ready-orange)](#skill-categories)
 [![License](https://img.shields.io/badge/license-MIT-brightgreen)](./LICENSE)
 [![npm](https://img.shields.io/badge/npm-technical--writing--pro--max--cli-cb3837?logo=npm&logoColor=white)](https://www.npmjs.com/package/technical-writing-pro-max-cli)
@@ -27,45 +27,35 @@ These skills are meant to run as one workflow, not as disconnected prompts. The 
 
 ```mermaid
 flowchart TB
-  start([You ask for docs help]) --> router[technical-writing-pro-max]
+  start(["You ask for docs help"]) --> router["technical-writing-pro-max"]
+  router --> format["Pick format: markdown or dita"]
+  format --> domain["Pick domain and stage"]
 
-  subgraph stage1[1 — Route]
-    router --> format[Pick format: markdown or dita]
-    format --> domain[Pick domain + stage]
-  end
+  domain --> analyzer["source-analyzer"]
+  analyzer --> questions["clarifying-questions"]
+  questions --> followups["follow-up-interviewer"]
+  followups --> ledger["fact-ledger"]
 
-  subgraph stage2[2 — Research until facts are safe]
-    domain --> analyzer[source-analyzer]
-    analyzer --> questions[clarifying-questions]
-    questions --> followups[follow-up-interviewer]
-    followups --> ledger[fact-ledger]
-  end
+  ledger --> standards["style-guide / terminology"]
+  standards --> planner["docs-planner"]
 
-  subgraph stage3[3 — Plan the pages]
-    ledger --> style[style-guide-builder / terminology-keeper]
-    style --> planner[docs-planner]
-  end
-
-  subgraph stage4[4 — Write the same job in MD or DITA]
-    planner --> writers[Diátaxis + domain writers]
-    writers --> ditaDeepen[dita-topic / map / keys when needed]
-  end
-
-  subgraph stage5[5 — Make it shippable]
-    ditaDeepen --> humanizer[docs-humanizer]
-    humanizer --> accuracy[accuracy-verifier]
-    accuracy --> lint[docs-lint-check]
-    lint --> review[docs-reviewer]
-    review --> score[docs-quality-scorer]
-    score --> ship{Pass?}
-  ship -->|yes| done([Ship])
+  planner --> writers["Diataxis and domain writers"]
+  writers --> deepen["DITA deepen when needed"]
+  deepen --> humanizer["docs-humanizer"]
+  humanizer --> accuracy["accuracy-verifier"]
+  accuracy --> lint["docs-lint-check"]
+  lint --> review["docs-reviewer"]
+  review --> score["docs-quality-scorer"]
+  score --> ship{"Pass?"}
+  ship -->|yes| done(["Ship"])
   ship -->|no| writers
-  end
 
-  planner -.->|corpus cleanup| auditor[docs-auditor]
-  ship -.->|user corrections / repeated fails| learn[docs-self-learn]
+  planner -.-> auditor["docs-auditor"]
+  ship -.-> learn["docs-self-learn"]
   learn -->|approved patches| writers
 ```
+
+GitHub renders Mermaid in README automatically ([docs](https://docs.github.com/en/get-started/writing-on-github/working-with-advanced-formatting/creating-diagrams)). No npm package is required for the repo page.
 
 Full routing table: [AGENTS.md](./AGENTS.md). Format rules: [docs/AUTHORING-FORMATS.md](./docs/AUTHORING-FORMATS.md).
 
@@ -126,6 +116,9 @@ That table is the handoff map so the agent does not skip research or ship AI-sou
 | [docs-quality-scorer](./skills/docs-quality-scorer/) | Pass/fail ship gate |
 | [docs-auditor](./skills/docs-auditor/) | Corpus keep / merge / delete backlog |
 | [docs-self-learn](./skills/docs-self-learn/) | **Learning loop** — feedback → ledger + skill patches |
+| [aeo-writer](./skills/aeo-writer/) | Answer Engine Optimization — citeable AI-answer passages |
+| [geo-writer](./skills/geo-writer/) | Generative Engine Optimization — entities and topic clusters |
+| [agents-docs-writer](./skills/agents-docs-writer/) | Agent-friendly docs for coding agents / llms.txt-style clarity |
 
 ---
 
@@ -285,6 +278,12 @@ Use docs-self-learn on this correction.
 ### Learning loop (load-bearing)
 
 - `docs-self-learn` — reads user feedback and prompt patterns, writes `.agents/twpm-learnings.md`, proposes skill patches so the same mistake does not repeat. Requires approval before editing skills.
+
+### Discovery and agents
+
+- `aeo-writer` — Answer Engine Optimization (ChatGPT, Perplexity, AI Overviews)
+- `geo-writer` — Generative Engine Optimization (entities, clusters, consistent claims)
+- `agents-docs-writer` — docs coding agents can execute without guessing
 
 ---
 
