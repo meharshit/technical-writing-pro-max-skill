@@ -1,9 +1,11 @@
 ---
 name: migration-guide-writer
 description: >-
-  Writes breaking-change and version migration guides in Markdown/MDX or DITA task/reference
-  topics. Use when upgrades can strand users. Why: burying breaks in release notes is not a
-  migration path.
+  Writes breaking-change and version migration guides in Markdown/MDX or DITA. Use for
+  v1→v2 renames, upgrade cutovers, or deprecated field moves. Why: changelogs alone do not
+  migrate clients.
+metadata:
+  version: 0.2.0
 ---
 
 # Migration guide writer
@@ -45,11 +47,12 @@ State breaks bluntly first. Pair every remove with a replace. Order steps so int
 
 ## Procedure
 
-1. Confirm authoring format (`markdown` | `dita`); ask once if unknown.
-2. Name from→to versions and affected audiences (app eng, admin, API consumer).
-3. Draft: Who must migrate → Breaking changes (before/after) → Stepwise migration → Verify → Rollback/mitigation → Timeline/deprecation dates.
-4. Apply shared write gates; humanize; accuracy-check against diff/OpenAPI.
-5. Link from release notes; do not hide breaks only in a blog tone.
+1. Open craft refs: `references/tech-writing-craft.md` + `references/migration-examples.md`.
+2. Confirm authoring format (`markdown` | `dita`); ask once if unknown.
+3. Name from→to versions and affected audiences (app eng, admin, API consumer).
+4. Draft: Who must migrate → Breaking changes (before/after) → Stepwise migration → Verify → Rollback/mitigation → Timeline/deprecation dates.
+5. Apply shared write gates; humanize; accuracy-check against diff/OpenAPI.
+6. Link from release notes; do not hide breaks only in a blog tone.
 
 ## Shared write gates
 

@@ -1,0 +1,42 @@
+{
+  "skill_name": "readme-and-release-writer",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Write a README lead and one release note for shipments.close.",
+      "expected_output": "Evidence-based, mechanism-first, no fluff.",
+      "assertions": [
+        "Opens readme-release-examples",
+        "Mechanism-first README lead",
+        "Release item tied to a concrete change",
+        "No empty major improvements wording",
+        "Does not invent features"
+      ],
+      "files": []
+    },
+    {
+      "id": 2,
+      "prompt": "Write a README lead and one release note for shipments.close. Format is markdown.",
+      "expected_output": "Evidence-based, mechanism-first, no fluff. Confirm format markdown.",
+      "assertions": [
+        "Opens readme-release-examples",
+        "Mechanism-first README lead",
+        "Release item tied to a concrete change",
+        "Sets or respects format markdown"
+      ],
+      "files": []
+    },
+    {
+      "id": 3,
+      "prompt": "Write a README lead and one release note for shipments.close. Format is markdown.",
+      "expected_output": "Evidence-based, mechanism-first, no fluff. Confirm format markdown.",
+      "assertions": [
+        "Opens readme-release-examples",
+        "Mechanism-first README lead",
+        "Release item tied to a concrete change",
+        "Sets or respects format markdown"
+      ],
+      "files": []
+    }
+  ]
+}

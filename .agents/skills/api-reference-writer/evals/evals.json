@@ -1,0 +1,42 @@
+{
+  "skill_name": "api-reference-writer",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Document POST /v1/shipments from OpenAPI.",
+      "expected_output": "Faithful fields/responses only.",
+      "assertions": [
+        "Opens api-reference-examples",
+        "Mirrors OpenAPI fields",
+        "Does not invent status codes",
+        "Keeps dry reference voice",
+        "Links or separates how-to narrative"
+      ],
+      "files": []
+    },
+    {
+      "id": 2,
+      "prompt": "Document POST /v1/shipments from OpenAPI. Format is markdown.",
+      "expected_output": "Faithful fields/responses only. Confirm format markdown.",
+      "assertions": [
+        "Opens api-reference-examples",
+        "Mirrors OpenAPI fields",
+        "Does not invent status codes",
+        "Sets or respects format markdown"
+      ],
+      "files": []
+    },
+    {
+      "id": 3,
+      "prompt": "Document POST /v1/shipments from OpenAPI. Format is markdown.",
+      "expected_output": "Faithful fields/responses only. Confirm format markdown.",
+      "assertions": [
+        "Opens api-reference-examples",
+        "Mirrors OpenAPI fields",
+        "Does not invent status codes",
+        "Sets or respects format markdown"
+      ],
+      "files": []
+    }
+  ]
+}

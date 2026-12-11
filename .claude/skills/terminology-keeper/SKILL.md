@@ -1,9 +1,10 @@
 ---
 name: terminology-keeper
 description: >-
-  Maintains preferred terms, banned synonyms, and product casing for Markdown and DITA
-  docs. Use when names drift across pages or when building a glossary after a style guide
-  interview. Why: synonym cycling destroys scanability and search.
+  Maintains preferred terms, banned synonyms, and product casing. Use when word lists must
+  stay locked for writers and lint. Why: term drift confuses readers and agents.
+metadata:
+  version: 0.2.0
 ---
 
 # Terminology keeper

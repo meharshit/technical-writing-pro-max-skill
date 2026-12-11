@@ -1,0 +1,42 @@
+{
+  "skill_name": "migration-guide-writer",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Migrate clients from tracking_id to shipment_id in API v2.",
+      "expected_output": "Mapping table, ordered steps, verify, no invented dual-write.",
+      "assertions": [
+        "Opens migration-examples",
+        "Includes old\u2192new mapping",
+        "Ordered migration steps",
+        "Verify step present",
+        "Does not invent dual-write unless sourced"
+      ],
+      "files": []
+    },
+    {
+      "id": 2,
+      "prompt": "Migrate clients from tracking_id to shipment_id in API v2. Format is markdown.",
+      "expected_output": "Mapping table, ordered steps, verify, no invented dual-write. Confirm format markdown.",
+      "assertions": [
+        "Opens migration-examples",
+        "Includes old\u2192new mapping",
+        "Ordered migration steps",
+        "Sets or respects format markdown"
+      ],
+      "files": []
+    },
+    {
+      "id": 3,
+      "prompt": "Migrate clients from tracking_id to shipment_id in API v2. Format is markdown.",
+      "expected_output": "Mapping table, ordered steps, verify, no invented dual-write. Confirm format markdown.",
+      "assertions": [
+        "Opens migration-examples",
+        "Includes old\u2192new mapping",
+        "Ordered migration steps",
+        "Sets or respects format markdown"
+      ],
+      "files": []
+    }
+  ]
+}

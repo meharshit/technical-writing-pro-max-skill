@@ -1,0 +1,42 @@
+{
+  "skill_name": "agents-docs-writer",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Write agent-executable steps to create a ParcelKit shipment with env vars.",
+      "expected_output": "Unambiguous commands, expected outputs, no vibes.",
+      "assertions": [
+        "Opens agents-examples or agents-patterns",
+        "Gives executable steps with exact env/command names",
+        "States expected success signal",
+        "Removes ambiguous see docs for errors phrasing",
+        "Does not invent CLI flags"
+      ],
+      "files": []
+    },
+    {
+      "id": 2,
+      "prompt": "Write agent-executable steps to create a ParcelKit shipment with env vars. Format is markdown.",
+      "expected_output": "Unambiguous commands, expected outputs, no vibes. Confirm format markdown.",
+      "assertions": [
+        "Opens agents-examples or agents-patterns",
+        "Gives executable steps with exact env/command names",
+        "States expected success signal",
+        "Sets or respects format markdown"
+      ],
+      "files": []
+    },
+    {
+      "id": 3,
+      "prompt": "Write agent-executable steps to create a ParcelKit shipment with env vars. Format is markdown.",
+      "expected_output": "Unambiguous commands, expected outputs, no vibes. Confirm format markdown.",
+      "assertions": [
+        "Opens agents-examples or agents-patterns",
+        "Gives executable steps with exact env/command names",
+        "States expected success signal",
+        "Sets or respects format markdown"
+      ],
+      "files": []
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "skill_name": "terminology-keeper",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Lock term list: shipment not package; API key not token for Console secrets.",
+      "expected_output": "Preferred/banned list for writers and lint.",
+      "assertions": [
+        "Produces preferred vs banned terms",
+        "Locks product casing",
+        "Usable by docs-lint-check",
+        "Does not change API field names in code"
+      ],
+      "files": []
+    },
+    {
+      "id": 2,
+      "prompt": "Lock term list: shipment not package; API key not token for Console secrets. Format is markdown.",
+      "expected_output": "Preferred/banned list for writers and lint. Confirm format markdown.",
+      "assertions": [
+        "Produces preferred vs banned terms",
+        "Locks product casing",
+        "Usable by docs-lint-check",
+        "Sets or respects format markdown"
+      ],
+      "files": []
+    },
+    {
+      "id": 3,
+      "prompt": "Lock term list: shipment not package; API key not token for Console secrets. Format is markdown.",
+      "expected_output": "Preferred/banned list for writers and lint. Confirm format markdown.",
+      "assertions": [
+        "Produces preferred vs banned terms",
+        "Locks product casing",
+        "Usable by docs-lint-check",
+        "Sets or respects format markdown"
+      ],
+      "files": []
+    }
+  ]
+}

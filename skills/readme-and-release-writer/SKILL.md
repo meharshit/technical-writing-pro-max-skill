@@ -1,9 +1,11 @@
 ---
 name: readme-and-release-writer
 description: >-
-  Writes evidence-based README or release notes in Markdown/MDX or DITA topics from real
-  commits, diffs, and tickets. Use when announcing what shipped. Why: marketing fluff
-  without evidence fails engineers.
+  Writes evidence-based README or release notes in Markdown. Use for project READMEs,
+  changelog entries, or release highlights tied to real changes. Why: marketing fluff
+  without evidence erodes trust.
+metadata:
+  version: 0.2.0
 ---
 
 # README and release writer
@@ -45,13 +47,14 @@ Lead with what the thing is and how to get a first success. Release notes: group
 
 ## Procedure
 
-1. Confirm authoring format (`markdown` | `dita`) and artifact type (README vs release notes).
-2. Collect evidence: version/tag, PRs, commits, tickets, OpenAPI diff.
-3. Draft:
+1. Open craft refs: `references/tech-writing-craft.md` + `references/readme-release-examples.md`.
+2. Confirm authoring format (`markdown` | `dita`) and artifact type (README vs release notes).
+3. Collect evidence: version/tag, PRs, commits, tickets, OpenAPI diff.
+4. Draft:
    - **README**: What it is → Requirements → Install → Quick start → Config → Links to deeper docs
    - **Release notes**: Version/date → Breaking (link migration) → Added → Changed → Fixed → Deprecations
-4. Mark anything not in evidence as `[TODO]` or drop it.
-5. Apply shared write gates; humanize; accuracy-check version pins and commands.
+5. Mark anything not in evidence as `[TODO]` or drop it.
+6. Apply shared write gates; humanize; accuracy-check version pins and commands.
 
 ## Shared write gates
 

@@ -1,0 +1,41 @@
+{
+  "skill_name": "docs-reviewer",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Peer-review this how-to before scorer.",
+      "expected_output": "Independent review, before/after for majors, not wholesale rewrite.",
+      "assertions": [
+        "States reader and job",
+        "Files severity-tagged findings",
+        "Gives before/after for fixable issues",
+        "Does not silently rewrite entire page"
+      ],
+      "files": []
+    },
+    {
+      "id": 2,
+      "prompt": "Peer-review this how-to before scorer. Format is markdown.",
+      "expected_output": "Independent review, before/after for majors, not wholesale rewrite. Confirm format markdown.",
+      "assertions": [
+        "States reader and job",
+        "Files severity-tagged findings",
+        "Gives before/after for fixable issues",
+        "Sets or respects format markdown"
+      ],
+      "files": []
+    },
+    {
+      "id": 3,
+      "prompt": "Peer-review this how-to before scorer. Format is markdown.",
+      "expected_output": "Independent review, before/after for majors, not wholesale rewrite. Confirm format markdown.",
+      "assertions": [
+        "States reader and job",
+        "Files severity-tagged findings",
+        "Gives before/after for fixable issues",
+        "Sets or respects format markdown"
+      ],
+      "files": []
+    }
+  ]
+}

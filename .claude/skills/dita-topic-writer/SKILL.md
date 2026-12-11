@@ -1,10 +1,11 @@
 ---
 name: dita-topic-writer
 description: >-
-  Authors DITA XML topics concept task reference troubleshooting with valid structure and
-  information typing. Use when deepening DITA/XML output, validating topic types, or when
-  the user asks for .dita topics. Peer of Markdown Diátaxis writers for the same jobs. Why:
-  typed topics stay reusable; Markdown serialization is handled by sister writers.
+  Authors DITA XML topics (concept, task, reference, troubleshooting) with valid
+  structure. Use when deepening DITA/XML output or validating topic types. Why: typed
+  topics stay reusable.
+metadata:
+  version: 0.2.0
 ---
 
 # DITA topic writer

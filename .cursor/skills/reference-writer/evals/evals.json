@@ -1,0 +1,42 @@
+{
+  "skill_name": "reference-writer",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Document ShipmentStatus enum from OpenAPI as a reference page.",
+      "expected_output": "Open craft+reference-examples. Dry intro, consistent table, no procedure dump.",
+      "assertions": [
+        "Opens craft and reference-examples",
+        "Dry mechanism-first intro",
+        "Uses consistent table columns",
+        "Does not invent enum values",
+        "No how-to steps as primary content"
+      ],
+      "files": []
+    },
+    {
+      "id": 2,
+      "prompt": "Document ShipmentStatus enum from OpenAPI as a reference page. Format is markdown.",
+      "expected_output": "Open craft+reference-examples. Dry intro, consistent table, no procedure dump. Confirm format markdown.",
+      "assertions": [
+        "Opens craft and reference-examples",
+        "Dry mechanism-first intro",
+        "Uses consistent table columns",
+        "Sets or respects format markdown"
+      ],
+      "files": []
+    },
+    {
+      "id": 3,
+      "prompt": "Document ShipmentStatus enum from OpenAPI as a reference page. Format is markdown.",
+      "expected_output": "Open craft+reference-examples. Dry intro, consistent table, no procedure dump. Confirm format markdown.",
+      "assertions": [
+        "Opens craft and reference-examples",
+        "Dry mechanism-first intro",
+        "Uses consistent table columns",
+        "Sets or respects format markdown"
+      ],
+      "files": []
+    }
+  ]
+}

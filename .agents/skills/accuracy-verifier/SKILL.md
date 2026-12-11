@@ -4,6 +4,8 @@ description: >-
   Verifies documentation claims against a fact ledger, OpenAPI, code, UI, or named sources
   for Markdown/MDX or DITA. Use before publish or when suspecting invented behavior. Why:
   fluent prose can still be false.
+metadata:
+  version: 0.2.0
 ---
 
 # Accuracy verifier

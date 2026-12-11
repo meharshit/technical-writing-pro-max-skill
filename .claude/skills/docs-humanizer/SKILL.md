@@ -1,9 +1,11 @@
 ---
 name: docs-humanizer
 description: >-
-  Removes AI writing tells from documentation while preserving facts and code.
-  Use after every draft or when text sounds like AI unlock the power not-X-but-Y delve.
-  Why: AI tells make accurate docs feel untrustworthy. Mandatory after write skills.
+  Removes AI writing tells from documentation while preserving facts and code. Use after
+  every draft or when text sounds like AI. Why: AI tells make accurate docs feel
+  untrustworthy. Mandatory after write skills.
+metadata:
+  version: 0.2.0
 ---
 
 # Docs humanizer

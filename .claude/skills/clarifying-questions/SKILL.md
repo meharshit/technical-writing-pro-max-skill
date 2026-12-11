@@ -1,9 +1,11 @@
 ---
 name: clarifying-questions
 description: >-
-  Writes ranked answer-shaped clarifying questions from a docs analysis brief or source gaps.
-  Use when a PM eng or SME must unblock documentation before drafting. Why: open essay
-  questions waste SME time and still leave writers guessing.
+  Asks ranked, answer-shaped questions that unblock docs. Use when a PRD or brief is too
+  vague to draft, or the user asks what to ask engineering next. Why: drafting over
+  unknowns invents product behavior.
+metadata:
+  version: 0.2.0
 ---
 
 # Clarifying questions

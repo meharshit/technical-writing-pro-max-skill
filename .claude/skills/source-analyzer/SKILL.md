@@ -1,9 +1,10 @@
 ---
 name: source-analyzer
 description: >-
-  Builds docs analysis briefs from PRDs eng docs PR diffs and code or OpenAPI. Tags
-  intended authoring format markdown or dita when known. Use before drafting. Why: intent
-  is not shipped truth.
+  Builds docs analysis briefs from PRDs, eng docs, PR diffs, and code or OpenAPI. Use
+  before drafting. Why: intent is not shipped truth.
+metadata:
+  version: 0.2.0
 ---
 
 # Source analyzer

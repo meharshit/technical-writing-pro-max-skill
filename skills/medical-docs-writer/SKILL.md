@@ -1,9 +1,11 @@
 ---
 name: medical-docs-writer
 description: >-
-  Writes health-tech docs in Markdown/MDX or DITA with clinical claim gates. Use when
-  clinicians or clinical eng are readers. Why: unsourced efficacy claims are a hard fail
-  in either format.
+  Writes health-tech docs with clinical-claim gates in Markdown/MDX or DITA. Use when
+  role-labeled clinical workflows need sourced claims and PHI warnings. Why: unsourced
+  efficacy language is a hard fail.
+metadata:
+  version: 0.2.0
 ---
 
 # Medical docs writer
@@ -43,13 +45,13 @@ No clinical, diagnostic, or efficacy claim without a named source and owner. Pre
 
 ## Procedure
 
-1. Confirm authoring format (`markdown` | `dita`); ask once if unknown.
-2. Confirm audience role (clinician, coder, admin, engineer).
-3. Inventory claims: clinical vs product vs technical. Clinical needs owner.
-4. Draft workflow/task pages with safety warnings before risky steps.
-5. Ban unsourced "improves outcomes / diagnoses / treats" language.
-6. Humanizer + accuracy with clinical claim checklist.
-
+1. Open craft refs: `references/tech-writing-craft.md` + `references/medical-examples.md`. Clinical claims still need owner + source.
+2. Confirm authoring format (`markdown` | `dita`); ask once if unknown.
+3. Confirm audience role (clinician, coder, admin, engineer).
+4. Inventory claims: clinical vs product vs technical. Clinical needs owner.
+5. Draft workflow/task pages with safety warnings before risky steps.
+6. Ban unsourced "improves outcomes / diagnoses / treats" language.
+7. Humanizer + accuracy with clinical claim checklist.
 
 ## Shared write gates
 

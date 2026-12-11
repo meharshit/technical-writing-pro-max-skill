@@ -1,10 +1,10 @@
 ---
 name: docs-planner
 description: >-
-  Plans documentation IA from a fact ledger: page list Diátaxis types DITA information
-  types gaps and build order for Markdown or DITA shops. Use when deciding which pages to
-  create or what is missing after research. Why: writing without a map creates mega-pages
-  and duplicate jobs.
+  Turns a fact ledger into a page list with Diátaxis/DITA types and build order. Use
+  before drafting a set of pages. Why: random page creation skips IA.
+metadata:
+  version: 0.2.0
 ---
 
 # Docs planner

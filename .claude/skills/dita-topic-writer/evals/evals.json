@@ -1,0 +1,41 @@
+{
+  "skill_name": "dita-topic-writer",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Author a DITA task for creating a shipment.",
+      "expected_output": "Valid task structure; no concept essay inside task.",
+      "assertions": [
+        "Uses DITA task typing",
+        "Includes steps/cmd oriented structure",
+        "Does not invent product flags",
+        "Humanizer text nodes only if cleaning"
+      ],
+      "files": []
+    },
+    {
+      "id": 2,
+      "prompt": "Author a DITA task for creating a shipment. Format is markdown.",
+      "expected_output": "Valid task structure; no concept essay inside task. Confirm format markdown.",
+      "assertions": [
+        "Uses DITA task typing",
+        "Includes steps/cmd oriented structure",
+        "Does not invent product flags",
+        "Sets or respects format markdown"
+      ],
+      "files": []
+    },
+    {
+      "id": 3,
+      "prompt": "Author a DITA task for creating a shipment. Format is markdown.",
+      "expected_output": "Valid task structure; no concept essay inside task. Confirm format markdown.",
+      "assertions": [
+        "Uses DITA task typing",
+        "Includes steps/cmd oriented structure",
+        "Does not invent product flags",
+        "Sets or respects format markdown"
+      ],
+      "files": []
+    }
+  ]
+}

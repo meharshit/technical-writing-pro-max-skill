@@ -1,0 +1,42 @@
+{
+  "skill_name": "ui-ux-docs-writer",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Document the ParcelKit Button component states and a11y.",
+      "expected_output": "Anatomy, do/dont, states, a11y. No invented tokens.",
+      "assertions": [
+        "Opens ui-ux-examples",
+        "Covers states or anatomy",
+        "Includes accessibility notes",
+        "Does not invent design tokens",
+        "Stays design-system scoped"
+      ],
+      "files": []
+    },
+    {
+      "id": 2,
+      "prompt": "Document the ParcelKit Button component states and a11y. Format is markdown.",
+      "expected_output": "Anatomy, do/dont, states, a11y. No invented tokens. Confirm format markdown.",
+      "assertions": [
+        "Opens ui-ux-examples",
+        "Covers states or anatomy",
+        "Includes accessibility notes",
+        "Sets or respects format markdown"
+      ],
+      "files": []
+    },
+    {
+      "id": 3,
+      "prompt": "Document the ParcelKit Button component states and a11y. Format is markdown.",
+      "expected_output": "Anatomy, do/dont, states, a11y. No invented tokens. Confirm format markdown.",
+      "assertions": [
+        "Opens ui-ux-examples",
+        "Covers states or anatomy",
+        "Includes accessibility notes",
+        "Sets or respects format markdown"
+      ],
+      "files": []
+    }
+  ]
+}

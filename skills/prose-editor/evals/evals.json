@@ -1,0 +1,41 @@
+{
+  "skill_name": "prose-editor",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Tighten this page without changing the 429 meaning.",
+      "expected_output": "Preserve facts; open craft; then humanizer path.",
+      "assertions": [
+        "Opens prose-edit examples or craft",
+        "Preserves factual claims and codes",
+        "Tightens wording",
+        "Hands off to or runs humanizer for AI tells"
+      ],
+      "files": []
+    },
+    {
+      "id": 2,
+      "prompt": "Tighten this page without changing the 429 meaning. Format is markdown.",
+      "expected_output": "Preserve facts; open craft; then humanizer path. Confirm format markdown.",
+      "assertions": [
+        "Opens prose-edit examples or craft",
+        "Preserves factual claims and codes",
+        "Tightens wording",
+        "Sets or respects format markdown"
+      ],
+      "files": []
+    },
+    {
+      "id": 3,
+      "prompt": "Tighten this page without changing the 429 meaning. Format is markdown.",
+      "expected_output": "Preserve facts; open craft; then humanizer path. Confirm format markdown.",
+      "assertions": [
+        "Opens prose-edit examples or craft",
+        "Preserves factual claims and codes",
+        "Tightens wording",
+        "Sets or respects format markdown"
+      ],
+      "files": []
+    }
+  ]
+}

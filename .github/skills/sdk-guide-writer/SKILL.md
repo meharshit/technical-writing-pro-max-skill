@@ -1,9 +1,11 @@
 ---
 name: sdk-guide-writer
 description: >-
-  Writes SDK and integration path guides in Markdown/MDX or DITA task/concept topics. Use
-  when documenting how to integrate a client library. Why: API ref alone does not teach
-  the path.
+  Writes SDK and integration path guides in Markdown/MDX or DITA. Use for quickstarts,
+  install/auth/init flows, hook guides, or how to integrate a client library. Why: API ref
+  alone does not teach the path.
+metadata:
+  version: 0.2.0
 ---
 
 # SDK guide writer
@@ -46,11 +48,12 @@ Organize by **when the developer uses** each surface (init, start session, handl
 
 ## Procedure
 
-1. Confirm authoring format (`markdown` | `dita`); ask once if unknown.
-2. Name SDK, language/platform, and success outcome.
-3. Draft: When to use this guide → Prerequisites → Install → Auth → Core flow steps → Error handling → Link API ref / next how-tos.
-4. Match every example call to real SDK symbols from repo or published package docs.
-5. Apply shared write gates; humanize; accuracy-check symbols and env vars.
+1. Open craft refs: `references/tech-writing-craft.md` + `references/sdk-examples.md` (fictional examples; replace with ledger symbols). Optional: `search.py` `--domain style` / `prose`.
+2. Confirm authoring format (`markdown` | `dita`); ask once if unknown.
+3. Name SDK, language/platform, and success outcome.
+4. Draft: When to use this guide → Prerequisites → Install → Auth → Core flow steps → Error handling → Link API ref / next how-tos.
+5. Match every example call to real SDK symbols from repo or published package docs.
+6. Apply shared write gates; humanize; accuracy-check symbols and env vars.
 
 ## Shared write gates
 

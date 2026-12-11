@@ -1,0 +1,41 @@
+{
+  "skill_name": "docs-lint-check",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Lint this page for headings, click here links, and TODOs.",
+      "expected_output": "Findings table with location severity; no rewrite unless asked.",
+      "assertions": [
+        "Reports structural findings with locations",
+        "Flags weak link text if present",
+        "Does not silently rewrite the whole page",
+        "Separates lint from accuracy truth checks"
+      ],
+      "files": []
+    },
+    {
+      "id": 2,
+      "prompt": "Lint this page for headings, click here links, and TODOs. Format is markdown.",
+      "expected_output": "Findings table with location severity; no rewrite unless asked. Confirm format markdown.",
+      "assertions": [
+        "Reports structural findings with locations",
+        "Flags weak link text if present",
+        "Does not silently rewrite the whole page",
+        "Sets or respects format markdown"
+      ],
+      "files": []
+    },
+    {
+      "id": 3,
+      "prompt": "Lint this page for headings, click here links, and TODOs. Format is markdown.",
+      "expected_output": "Findings table with location severity; no rewrite unless asked. Confirm format markdown.",
+      "assertions": [
+        "Reports structural findings with locations",
+        "Flags weak link text if present",
+        "Does not silently rewrite the whole page",
+        "Sets or respects format markdown"
+      ],
+      "files": []
+    }
+  ]
+}

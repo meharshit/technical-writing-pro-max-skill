@@ -1,9 +1,10 @@
 ---
 name: docs-auditor
 description: >-
-  Audits a documentation set for stale pages, overlaps, gaps, and keep/merge/delete
-  recommendations across Markdown/MDX or DITA maps. Use for content strategy across many
-  pages. Why: page-level review cannot see corpus rot.
+  Audits a docs corpus for keep/merge/delete backlog. Use when overlapping guides or IA
+  rot need set-level decisions. Why: polishing one page does not fix corpus mess.
+metadata:
+  version: 0.2.0
 ---
 
 # Docs auditor

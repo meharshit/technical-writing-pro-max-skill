@@ -1,0 +1,42 @@
+{
+  "skill_name": "sdk-guide-writer",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Write a Node SDK guide for ParcelKit create\u2192scan\u2192close.",
+      "expected_output": "Open sdk-examples. When-to-use, real symbols only, errors, link API ref.",
+      "assertions": [
+        "Opens craft and sdk-examples",
+        "Structures by when developer uses each call",
+        "Refuses invented SDK method names",
+        "Links API reference instead of dumping full schema",
+        "Includes error handling or links"
+      ],
+      "files": []
+    },
+    {
+      "id": 2,
+      "prompt": "Write a Node SDK guide for ParcelKit create\u2192scan\u2192close. Format is markdown.",
+      "expected_output": "Open sdk-examples. When-to-use, real symbols only, errors, link API ref. Confirm format markdown.",
+      "assertions": [
+        "Opens craft and sdk-examples",
+        "Structures by when developer uses each call",
+        "Refuses invented SDK method names",
+        "Sets or respects format markdown"
+      ],
+      "files": []
+    },
+    {
+      "id": 3,
+      "prompt": "Write a Node SDK guide for ParcelKit create\u2192scan\u2192close. Format is markdown.",
+      "expected_output": "Open sdk-examples. When-to-use, real symbols only, errors, link API ref. Confirm format markdown.",
+      "assertions": [
+        "Opens craft and sdk-examples",
+        "Structures by when developer uses each call",
+        "Refuses invented SDK method names",
+        "Sets or respects format markdown"
+      ],
+      "files": []
+    }
+  ]
+}

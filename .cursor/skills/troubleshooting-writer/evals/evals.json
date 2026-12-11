@@ -1,0 +1,42 @@
+{
+  "skill_name": "troubleshooting-writer",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Add a 401 on create shipment troubleshooting entry.",
+      "expected_output": "Symptom\u2192cause\u2192fix\u2192verify; real errors only.",
+      "assertions": [
+        "Opens troubleshooting-examples when relevant",
+        "Symptom-first entry",
+        "Includes fix and verify",
+        "Does not invent error codes",
+        "Stays failure recovery not happy-path tutorial"
+      ],
+      "files": []
+    },
+    {
+      "id": 2,
+      "prompt": "Add a 401 on create shipment troubleshooting entry. Format is markdown.",
+      "expected_output": "Symptom\u2192cause\u2192fix\u2192verify; real errors only. Confirm format markdown.",
+      "assertions": [
+        "Opens troubleshooting-examples when relevant",
+        "Symptom-first entry",
+        "Includes fix and verify",
+        "Sets or respects format markdown"
+      ],
+      "files": []
+    },
+    {
+      "id": 3,
+      "prompt": "Add a 401 on create shipment troubleshooting entry. Format is markdown.",
+      "expected_output": "Symptom\u2192cause\u2192fix\u2192verify; real errors only. Confirm format markdown.",
+      "assertions": [
+        "Opens troubleshooting-examples when relevant",
+        "Symptom-first entry",
+        "Includes fix and verify",
+        "Sets or respects format markdown"
+      ],
+      "files": []
+    }
+  ]
+}

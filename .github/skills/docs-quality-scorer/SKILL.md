@@ -1,9 +1,11 @@
 ---
 name: docs-quality-scorer
 description: >-
-  Scores documentation for ship readiness across accuracy, editorial quality, audience fit,
-  completeness, and human voice with a Pass/Fail hard gate. Use for release readiness on
-  Markdown or DITA. Why: vibes are not a gate.
+  Scores documentation for ship readiness across accuracy, editorial quality, audience
+  fit, completeness, and human voice with a Pass/Fail hard gate. Use for release readiness
+  on Markdown or DITA. Why: vibes are not a gate.
+metadata:
+  version: 0.2.0
 ---
 
 # Docs quality scorer

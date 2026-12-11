@@ -2,7 +2,10 @@
 name: troubleshooting-writer
 description: >-
   Writes symptom-to-fix troubleshooting in Markdown/MDX or DITA troubleshooting topics.
-  Use when readers are already failing. Why: happy-path how-tos do not recover them.
+  Use when readers are already failing or support needs a public debug tree. Why:
+  happy-path how-tos do not recover them.
+metadata:
+  version: 0.2.0
 ---
 
 # Troubleshooting writer
@@ -53,6 +56,7 @@ Three phases. Shared gates: `references/write-gates.md`.
 
 ### Phase 2 — Author
 
+1. Open craft refs if present: `references/tech-writing-craft.md` + `references/troubleshooting-examples.md`.
 1. Build a symptom index first.
 2. Structure:
    - `markdown`: Symptom index → Entries (symptom, causes, fix, verify) → Still stuck (approved support path only)

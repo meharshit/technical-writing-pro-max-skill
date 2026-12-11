@@ -1,0 +1,40 @@
+{
+  "skill_name": "follow-up-interviewer",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Eng said auth is fine. Narrow what fine means without re-asking settled items.",
+      "expected_output": "Narrow mush; do not re-ask closed facts.",
+      "assertions": [
+        "Does not re-ask settled facts",
+        "Narrows mushy answers",
+        "Keeps interview scoped to blockers"
+      ],
+      "files": []
+    },
+    {
+      "id": 2,
+      "prompt": "Eng said auth is fine. Narrow what fine means without re-asking settled items. Format is markdown.",
+      "expected_output": "Narrow mush; do not re-ask closed facts. Confirm format markdown.",
+      "assertions": [
+        "Does not re-ask settled facts",
+        "Narrows mushy answers",
+        "Keeps interview scoped to blockers",
+        "Sets or respects format markdown"
+      ],
+      "files": []
+    },
+    {
+      "id": 3,
+      "prompt": "Eng said auth is fine. Narrow what fine means without re-asking settled items. Format is markdown.",
+      "expected_output": "Narrow mush; do not re-ask closed facts. Confirm format markdown.",
+      "assertions": [
+        "Does not re-ask settled facts",
+        "Narrows mushy answers",
+        "Keeps interview scoped to blockers",
+        "Sets or respects format markdown"
+      ],
+      "files": []
+    }
+  ]
+}

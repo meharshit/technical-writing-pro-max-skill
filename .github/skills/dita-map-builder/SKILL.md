@@ -1,9 +1,10 @@
 ---
 name: dita-map-builder
 description: >-
-  Builds DITA maps ditamap navigation hierarchy relationship tables and resource-only key
-  scopes. Use when organizing DITA topics into a deliverable. Why: topics without maps are
-  not a publication.
+  Builds DITA maps, hierarchies, and relationship tables. Use when placing topics into a
+  ditamap or defining reltables. Why: topic prose alone does not create navigation.
+metadata:
+  version: 0.2.0
 ---
 
 # DITA map builder

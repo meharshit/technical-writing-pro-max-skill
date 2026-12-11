@@ -1,11 +1,11 @@
 ---
 name: agents-docs-writer
 description: >-
-  Writes agent-friendly documentation for coding agents Claude Cursor Codex Copilot including
-  unambiguous procedures machine-readable structure llms.txt style pages and tool-ready
-  contracts. Use when the user asks for agent-friendly docs AI-readable documentation skills
-  packaging MCP context or docs that coding agents will execute against. Why: human-scannable
-  prose can still be ambiguous for agents and cause wrong tool calls.
+  Writes agent-friendly documentation coding agents can execute without guessing. Use for
+  llms.txt-style clarity, unambiguous runbooks, or executable env/command steps. Why:
+  ambiguous docs make agents invent.
+metadata:
+  version: 0.2.0
 ---
 
 # Agents-docs writer
@@ -46,12 +46,13 @@ Agents need **determinism**: exact commands, exact paths, exact success checks. 
 
 ## Procedure
 
-1. Confirm authoring format (`markdown` | `dita`) and consumer (Cursor, Claude Code, CI, generic).
-2. State **inputs** (tokens, IDs, versions) and **outputs** (files, API responses) in a short contract block.
-3. Draft steps: one action per step; condition before command; verify after critical steps.
-4. Add **Failure** section with real errors from ledger — no invented codes.
-5. Optionally add an **Agent index** blurb for `llms.txt` / skill description (what + when).
-6. Apply write gates; humanize; accuracy-check against OpenAPI/code.
+1. Open craft refs: `references/tech-writing-craft.md` + `references/agents-examples.md` (+ existing agents-patterns).
+2. Confirm authoring format (`markdown` | `dita`) and consumer (Cursor, Claude Code, CI, generic).
+3. State **inputs** (tokens, IDs, versions) and **outputs** (files, API responses) in a short contract block.
+4. Draft steps: one action per step; condition before command; verify after critical steps.
+5. Add **Failure** section with real errors from ledger — no invented codes.
+6. Optionally add an **Agent index** blurb for `llms.txt` / skill description (what + when).
+7. Apply write gates; humanize; accuracy-check against OpenAPI/code.
 
 ## Shared write gates
 

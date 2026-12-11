@@ -1,0 +1,42 @@
+{
+  "skill_name": "product-docs-writer",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Document how an admin invites a teammate in ParcelKit Console.",
+      "expected_output": "UI labels exact, verify step, no API schema dump.",
+      "assertions": [
+        "Opens product-examples",
+        "Matches UI job not API catalog",
+        "Uses exact UI labels or TODOs",
+        "Includes verify",
+        "Does not invent button names"
+      ],
+      "files": []
+    },
+    {
+      "id": 2,
+      "prompt": "Document how an admin invites a teammate in ParcelKit Console. Format is markdown.",
+      "expected_output": "UI labels exact, verify step, no API schema dump. Confirm format markdown.",
+      "assertions": [
+        "Opens product-examples",
+        "Matches UI job not API catalog",
+        "Uses exact UI labels or TODOs",
+        "Sets or respects format markdown"
+      ],
+      "files": []
+    },
+    {
+      "id": 3,
+      "prompt": "Document how an admin invites a teammate in ParcelKit Console. Format is markdown.",
+      "expected_output": "UI labels exact, verify step, no API schema dump. Confirm format markdown.",
+      "assertions": [
+        "Opens product-examples",
+        "Matches UI job not API catalog",
+        "Uses exact UI labels or TODOs",
+        "Sets or respects format markdown"
+      ],
+      "files": []
+    }
+  ]
+}

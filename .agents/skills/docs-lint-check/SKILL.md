@@ -2,8 +2,10 @@
 name: docs-lint-check
 description: >-
   Runs structural documentation checks for headings, links, terminology, TODOs, list
-  parallelism, and mode mix in Markdown/MDX or DITA/XML. Use for deterministic lint-style
+  parallelism, and mode mix in Markdown/MDX or DITA. Use for deterministic lint-style
   review without rewriting. Why: structure bugs survive voice review.
+metadata:
+  version: 0.2.0
 ---
 
 # Docs lint check

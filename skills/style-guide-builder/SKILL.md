@@ -1,9 +1,10 @@
 ---
 name: style-guide-builder
 description: >-
-  Builds a company-adaptive docs style guide and word list after interviewing stakeholders.
-  Use on first install or when creating or updating project docs voice. Why: generic Google
-  dumps ignore product casing and house rules writers actually need.
+  Interviews the company then writes a project style guide. Use when no house guide
+  exists. Why: writers need an explicit override for shared baselines.
+metadata:
+  version: 0.2.0
 ---
 
 # Style guide builder

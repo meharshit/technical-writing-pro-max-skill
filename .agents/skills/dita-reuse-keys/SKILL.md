@@ -1,9 +1,10 @@
 ---
 name: dita-reuse-keys
 description: >-
-  Designs DITA reuse with keys keyref conref and conkeyref for product names phrases and
-  shared steps. Use when DITA content must reuse safely across maps. Why: copy-paste XML
-  duplicates drift and break translation.
+  Defines DITA keys, keyref, conref, and conkeyref reuse. Use when product names or
+  repeated phrases should be keyed. Why: hardcoded names break reuse.
+metadata:
+  version: 0.2.0
 ---
 
 # DITA reuse and keys

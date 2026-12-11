@@ -1,0 +1,41 @@
+{
+  "skill_name": "style-guide-builder",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "We have no company style guide. Build one from an interview.",
+      "expected_output": "Interview then draft project style guide; do not invent house rules silently.",
+      "assertions": [
+        "Interviews or asks for company preferences",
+        "Produces a project style guide artifact",
+        "Does not invent clinical or legal policy",
+        "Notes Google/MS baseline where company is silent"
+      ],
+      "files": []
+    },
+    {
+      "id": 2,
+      "prompt": "We have no company style guide. Build one from an interview. Format is markdown.",
+      "expected_output": "Interview then draft project style guide; do not invent house rules silently. Confirm format markdown.",
+      "assertions": [
+        "Interviews or asks for company preferences",
+        "Produces a project style guide artifact",
+        "Does not invent clinical or legal policy",
+        "Sets or respects format markdown"
+      ],
+      "files": []
+    },
+    {
+      "id": 3,
+      "prompt": "We have no company style guide. Build one from an interview. Format is markdown.",
+      "expected_output": "Interview then draft project style guide; do not invent house rules silently. Confirm format markdown.",
+      "assertions": [
+        "Interviews or asks for company preferences",
+        "Produces a project style guide artifact",
+        "Does not invent clinical or legal policy",
+        "Sets or respects format markdown"
+      ],
+      "files": []
+    }
+  ]
+}

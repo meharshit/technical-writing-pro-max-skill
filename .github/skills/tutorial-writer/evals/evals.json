@@ -1,0 +1,42 @@
+{
+  "skill_name": "tutorial-writer",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Build a first ParcelKit tutorial that creates and closes a sandbox shipment.",
+      "expected_output": "Open craft+tutorial-examples. Promise a build, checkpoints with expected output, label samples, recap + next how-tos.",
+      "assertions": [
+        "Opens craft and tutorial-examples",
+        "Promises a specific build",
+        "Includes visible expected results",
+        "Labels hypothetical samples if used",
+        "Does not expand into every production how-to"
+      ],
+      "files": []
+    },
+    {
+      "id": 2,
+      "prompt": "Build a first ParcelKit tutorial that creates and closes a sandbox shipment. Format is markdown.",
+      "expected_output": "Open craft+tutorial-examples. Promise a build, checkpoints with expected output, label samples, recap + next how-tos. Confirm format markdown.",
+      "assertions": [
+        "Opens craft and tutorial-examples",
+        "Promises a specific build",
+        "Includes visible expected results",
+        "Sets or respects format markdown"
+      ],
+      "files": []
+    },
+    {
+      "id": 3,
+      "prompt": "Build a first ParcelKit tutorial that creates and closes a sandbox shipment. Format is markdown.",
+      "expected_output": "Open craft+tutorial-examples. Promise a build, checkpoints with expected output, label samples, recap + next how-tos. Confirm format markdown.",
+      "assertions": [
+        "Opens craft and tutorial-examples",
+        "Promises a specific build",
+        "Includes visible expected results",
+        "Sets or respects format markdown"
+      ],
+      "files": []
+    }
+  ]
+}

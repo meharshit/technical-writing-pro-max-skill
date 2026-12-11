@@ -1,0 +1,41 @@
+{
+  "skill_name": "clarifying-questions",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "PRD says sharing should feel simple and API will support sharing somehow. What do we ask?",
+      "expected_output": "Ranked answer-shaped blocking questions; no draft.",
+      "assertions": [
+        "Does not draft docs pages",
+        "Asks ranked blocking questions",
+        "Targets vague somehow/simple claims",
+        "Produces answer-shaped questions eng can close"
+      ],
+      "files": []
+    },
+    {
+      "id": 2,
+      "prompt": "PRD says sharing should feel simple and API will support sharing somehow. What do we ask? Format is markdown.",
+      "expected_output": "Ranked answer-shaped blocking questions; no draft. Confirm format markdown.",
+      "assertions": [
+        "Does not draft docs pages",
+        "Asks ranked blocking questions",
+        "Targets vague somehow/simple claims",
+        "Sets or respects format markdown"
+      ],
+      "files": []
+    },
+    {
+      "id": 3,
+      "prompt": "PRD says sharing should feel simple and API will support sharing somehow. What do we ask? Format is markdown.",
+      "expected_output": "Ranked answer-shaped blocking questions; no draft. Confirm format markdown.",
+      "assertions": [
+        "Does not draft docs pages",
+        "Asks ranked blocking questions",
+        "Targets vague somehow/simple claims",
+        "Sets or respects format markdown"
+      ],
+      "files": []
+    }
+  ]
+}

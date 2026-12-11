@@ -1,0 +1,41 @@
+{
+  "skill_name": "docs-planner",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "From a ledger about shipments API, propose the page list.",
+      "expected_output": "Di\u00e1taxis/DITA types, build order, no drafting full pages.",
+      "assertions": [
+        "Outputs a page list with types",
+        "Gives build order",
+        "Does not draft full customer pages",
+        "Separates how-to concept reference appropriately"
+      ],
+      "files": []
+    },
+    {
+      "id": 2,
+      "prompt": "From a ledger about shipments API, propose the page list. Format is markdown.",
+      "expected_output": "Di\u00e1taxis/DITA types, build order, no drafting full pages. Confirm format markdown.",
+      "assertions": [
+        "Outputs a page list with types",
+        "Gives build order",
+        "Does not draft full customer pages",
+        "Sets or respects format markdown"
+      ],
+      "files": []
+    },
+    {
+      "id": 3,
+      "prompt": "From a ledger about shipments API, propose the page list. Format is markdown.",
+      "expected_output": "Di\u00e1taxis/DITA types, build order, no drafting full pages. Confirm format markdown.",
+      "assertions": [
+        "Outputs a page list with types",
+        "Gives build order",
+        "Does not draft full customer pages",
+        "Sets or respects format markdown"
+      ],
+      "files": []
+    }
+  ]
+}

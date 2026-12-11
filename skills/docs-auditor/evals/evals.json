@@ -1,0 +1,40 @@
+{
+  "skill_name": "docs-auditor",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Our docs set has three overlapping session guides. Recommend keep/merge/delete.",
+      "expected_output": "Corpus backlog recommendations not a single-page polish.",
+      "assertions": [
+        "Addresses corpus-level overlap",
+        "Recommends keep merge or delete",
+        "Does not only rewrite one page in place"
+      ],
+      "files": []
+    },
+    {
+      "id": 2,
+      "prompt": "Our docs set has three overlapping session guides. Recommend keep/merge/delete. Format is markdown.",
+      "expected_output": "Corpus backlog recommendations not a single-page polish. Confirm format markdown.",
+      "assertions": [
+        "Addresses corpus-level overlap",
+        "Recommends keep merge or delete",
+        "Does not only rewrite one page in place",
+        "Sets or respects format markdown"
+      ],
+      "files": []
+    },
+    {
+      "id": 3,
+      "prompt": "Our docs set has three overlapping session guides. Recommend keep/merge/delete. Format is markdown.",
+      "expected_output": "Corpus backlog recommendations not a single-page polish. Confirm format markdown.",
+      "assertions": [
+        "Addresses corpus-level overlap",
+        "Recommends keep merge or delete",
+        "Does not only rewrite one page in place",
+        "Sets or respects format markdown"
+      ],
+      "files": []
+    }
+  ]
+}

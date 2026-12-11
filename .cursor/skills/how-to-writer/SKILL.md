@@ -2,9 +2,11 @@
 name: how-to-writer
 description: >-
   Writes task-first how-to guides for competent readers in Markdown/MDX or DITA task
-  topics. Use when documenting one job with steps, rotating keys, create-then-verify flows,
-  or "how do I…" for someone who already knows the product. Loads craft examples before
-  drafting. Why: tutorials teach; how-tos finish a task without the lesson.
+  topics. Use when documenting one job with steps, rotating keys, create-then-verify
+  flows, or how-do-I for someone who already knows the product. Loads craft examples
+  before drafting. Why: tutorials teach; how-tos finish a task without the lesson.
+metadata:
+  version: 0.2.0
 ---
 
 # How-to writer

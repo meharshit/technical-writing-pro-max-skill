@@ -1,0 +1,40 @@
+{
+  "skill_name": "dita-reuse-keys",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Introduce keys for product name and API base URL.",
+      "expected_output": "keydef/keyref guidance; no hardcoded product name advice without keys.",
+      "assertions": [
+        "Defines or proposes keys",
+        "Shows keyref usage pattern",
+        "Does not break XML well-formedness guidance"
+      ],
+      "files": []
+    },
+    {
+      "id": 2,
+      "prompt": "Introduce keys for product name and API base URL. Format is markdown.",
+      "expected_output": "keydef/keyref guidance; no hardcoded product name advice without keys. Confirm format markdown.",
+      "assertions": [
+        "Defines or proposes keys",
+        "Shows keyref usage pattern",
+        "Does not break XML well-formedness guidance",
+        "Sets or respects format markdown"
+      ],
+      "files": []
+    },
+    {
+      "id": 3,
+      "prompt": "Introduce keys for product name and API base URL. Format is markdown.",
+      "expected_output": "keydef/keyref guidance; no hardcoded product name advice without keys. Confirm format markdown.",
+      "assertions": [
+        "Defines or proposes keys",
+        "Shows keyref usage pattern",
+        "Does not break XML well-formedness guidance",
+        "Sets or respects format markdown"
+      ],
+      "files": []
+    }
+  ]
+}

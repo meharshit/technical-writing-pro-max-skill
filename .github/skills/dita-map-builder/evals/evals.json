@@ -1,0 +1,40 @@
+{
+  "skill_name": "dita-map-builder",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Build a ditamap for ParcelKit getting started topics.",
+      "expected_output": "Hierarchy and reltable notes; no fake topic bodies.",
+      "assertions": [
+        "Produces map hierarchy",
+        "Does not invent topic files content wholesale",
+        "Keeps map concerns separate from topic prose"
+      ],
+      "files": []
+    },
+    {
+      "id": 2,
+      "prompt": "Build a ditamap for ParcelKit getting started topics. Format is markdown.",
+      "expected_output": "Hierarchy and reltable notes; no fake topic bodies. Confirm format markdown.",
+      "assertions": [
+        "Produces map hierarchy",
+        "Does not invent topic files content wholesale",
+        "Keeps map concerns separate from topic prose",
+        "Sets or respects format markdown"
+      ],
+      "files": []
+    },
+    {
+      "id": 3,
+      "prompt": "Build a ditamap for ParcelKit getting started topics. Format is markdown.",
+      "expected_output": "Hierarchy and reltable notes; no fake topic bodies. Confirm format markdown.",
+      "assertions": [
+        "Produces map hierarchy",
+        "Does not invent topic files content wholesale",
+        "Keeps map concerns separate from topic prose",
+        "Sets or respects format markdown"
+      ],
+      "files": []
+    }
+  ]
+}

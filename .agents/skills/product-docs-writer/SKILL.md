@@ -1,8 +1,11 @@
 ---
 name: product-docs-writer
 description: >-
-  Writes end-user and admin product docs in Markdown/MDX or DITA task topics. Use for UI
-  jobs, roles, and labels. Why: API-shaped product docs fail operators.
+  Writes end-user and admin product docs in Markdown/MDX or DITA. Use for Console UI
+  tasks, invites, settings, or non-API product jobs. Why: API guides are the wrong mode
+  for admins.
+metadata:
+  version: 0.2.0
 ---
 
 # Product docs writer
@@ -44,11 +47,12 @@ Match UI labels exactly. State role/permission gates first. Prefer one happy pat
 
 ## Procedure
 
-1. Confirm authoring format (`markdown` | `dita`); ask once if unknown.
-2. Name role + job + success signal in the UI.
-3. Draft: Lead → Who can do this → Steps → Verify in UI → Troubleshooting.
-4. Confirm every label against live UI or ledger; `[TODO]` if unverified.
-5. Apply shared write gates; humanize; accuracy-check labels and roles.
+1. Open craft refs: `references/tech-writing-craft.md` + `references/product-examples.md`.
+2. Confirm authoring format (`markdown` | `dita`); ask once if unknown.
+3. Name role + job + success signal in the UI.
+4. Draft: Lead → Who can do this → Steps → Verify in UI → Troubleshooting.
+5. Confirm every label against live UI or ledger; `[TODO]` if unverified.
+6. Apply shared write gates; humanize; accuracy-check labels and roles.
 
 ## Shared write gates
 

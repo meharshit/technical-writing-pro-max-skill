@@ -1,8 +1,11 @@
 ---
 name: reference-writer
 description: >-
-  Writes dry lookup reference pages in Markdown/MDX or DITA reference topics. Use when
-  readers need facts, not narrative. Why: mixing howto into reference ruins both.
+  Writes dry lookup reference pages in Markdown/MDX or DITA reference topics. Use for
+  enums, config keys, CLI commands, or non-HTTP reference tables. Why: mixing howto into
+  reference ruins both.
+metadata:
+  version: 0.2.0
 ---
 
 # Reference writer

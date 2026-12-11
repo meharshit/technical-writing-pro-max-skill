@@ -1,8 +1,11 @@
 ---
 name: ui-ux-docs-writer
 description: >-
-  Writes design-system and component docs in Markdown/MDX or DITA reference/task topics.
-  Use for props, states, a11y, and usage. Why: missing states ship broken UI guidance.
+  Writes design-system and component docs in Markdown/MDX or DITA. Use for components,
+  tokens, states, accessibility, or design-system usage. Why: app how-tos are not
+  component contracts.
+metadata:
+  version: 0.2.0
 ---
 
 # UI/UX docs writer
@@ -44,11 +47,12 @@ Document purpose, when to use / not, anatomy, variants, interactive states, cont
 
 ## Procedure
 
-1. Confirm authoring format (`markdown` | `dita`); ask once if unknown.
-2. Name component/pattern and audience (designer, FE, both).
-3. Draft shape: Purpose → When to use / not → Anatomy → Variants/states → Content → A11y → Code example → Related.
-4. Confirm props/states against Storybook or source; mark drift vs Figma explicitly.
-5. Apply shared write gates; humanize; accuracy-check prop names.
+1. Open craft refs: `references/tech-writing-craft.md` + `references/ui-ux-examples.md`.
+2. Confirm authoring format (`markdown` | `dita`); ask once if unknown.
+3. Name component/pattern and audience (designer, FE, both).
+4. Draft shape: Purpose → When to use / not → Anatomy → Variants/states → Content → A11y → Code example → Related.
+5. Confirm props/states against Storybook or source; mark drift vs Figma explicitly.
+6. Apply shared write gates; humanize; accuracy-check prop names.
 
 ## Shared write gates
 

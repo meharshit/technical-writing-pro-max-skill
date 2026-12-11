@@ -1,8 +1,11 @@
 ---
 name: tutorial-writer
 description: >-
-  Writes learn-by-doing tutorials in Markdown/MDX or as a DITA topic set. Use when the
-  reader must practice a path end to end. Why: how-tos assume competence; tutorials teach.
+  Writes learn-by-doing tutorials in Markdown/MDX or as a DITA topic set. Use for
+  first-success paths with checkpoints and a promised build. Loads craft examples before
+  drafting. Why: how-tos assume competence; tutorials teach.
+metadata:
+  version: 0.2.0
 ---
 
 # Tutorial writer

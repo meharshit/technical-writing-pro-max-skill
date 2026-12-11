@@ -1,12 +1,12 @@
 ---
 name: docs-self-learn
 description: >-
-  Turns user corrections, rejected drafts, prompt patterns, and failed quality gates into
-  durable TWPM skill patches plus a project learning ledger. Use when the user says the
-  agent keeps making the same docs mistake, criticizes voice structure accuracy routing or
-  process, rewrites the agent output as the better pattern, asks to self-learn self-improve
-  update the skills or stop repeating X, or after docs-quality-scorer / docs-reviewer Fail
-  with a recurring cause. Why: without this loop, docs-with-AI systems never compound.
+  Turns user corrections, rejected drafts, and failed quality gates into durable TWPM
+  skill patches plus a project learning ledger. Use when the agent repeats docs mistakes
+  or the user asks to update skills. Why: without this loop, docs-with-AI systems never
+  compound.
+metadata:
+  version: 0.2.0
 ---
 
 # Docs self-learn

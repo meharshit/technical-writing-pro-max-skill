@@ -4,6 +4,8 @@ description: >-
   Performs independent editorial and usability review with severity and before/after fixes
   for Markdown/MDX or DITA. Use as peer review before publish. Why: authors miss their own
   structural and audience bugs.
+metadata:
+  version: 0.2.0
 ---
 
 # Docs reviewer

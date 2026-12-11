@@ -1,9 +1,11 @@
 ---
 name: prose-editor
 description: >-
-  Edits existing documentation for clarity, structure, and style in Markdown/MDX or DITA
-  text nodes, then runs docs-humanizer. Use when tightening a page without changing product
-  facts. Why: full rewrites destroy reviewed truth; targeted edits preserve it.
+  Tightens existing documentation pages then humanizes. Use when editing structure or
+  wording without changing facts. Why: writers need an edit pass distinct from net-new
+  drafting.
+metadata:
+  version: 0.2.0
 ---
 
 # Prose editor
@@ -40,12 +42,13 @@ Diagnose scope: point edit vs section pass vs full-page pass. Prefer minimal dif
 
 ## Procedure
 
-1. Confirm authoring format (`markdown` | `dita`).
-2. Diagnose scope with the user if unclear (one sentence / section / whole page).
-3. Freeze facts: if something seems wrong, mark `[TODO:…]` or escalate to `accuracy-verifier` — do not invent.
-4. Edit for clarity, structure, and style guide (or Google/Microsoft/Stripe-Twilio baseline).
-5. Run `docs-humanizer` on changed prose (DITA = text nodes only).
-6. Summarize changes with before/after for non-trivial edits.
+1. Open craft refs: `references/tech-writing-craft.md` + `references/prose-edit-examples.md`, then humanizer catalog.
+2. Confirm authoring format (`markdown` | `dita`).
+3. Diagnose scope with the user if unclear (one sentence / section / whole page).
+4. Freeze facts: if something seems wrong, mark `[TODO:…]` or escalate to `accuracy-verifier` — do not invent.
+5. Edit for clarity, structure, and style guide (or Google/Microsoft/Stripe-Twilio baseline).
+6. Run `docs-humanizer` on changed prose (DITA = text nodes only).
+7. Summarize changes with before/after for non-trivial edits.
 
 ## Best-case path
 

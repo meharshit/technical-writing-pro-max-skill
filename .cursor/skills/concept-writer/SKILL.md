@@ -2,9 +2,11 @@
 name: concept-writer
 description: >-
   Writes concept and explanation pages for why or how something works, in Markdown/MDX or
-  DITA concept topics. Use for mental models, "what is…", mechanism pages, or bounded
-  understanding — not procedures. Loads craft examples before drafting. Why: stuffing steps
-  into concepts hides both jobs.
+  DITA concept topics. Use for mental models, what-is pages, or bounded understanding —
+  not procedures. Loads craft examples before drafting. Why: stuffing steps into concepts
+  hides both jobs.
+metadata:
+  version: 0.2.0
 ---
 
 # Concept writer

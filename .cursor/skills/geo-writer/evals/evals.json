@@ -1,0 +1,42 @@
+{
+  "skill_name": "geo-writer",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Make ParcelKit entity wording consistent across hub and spokes.",
+      "expected_output": "Entity card, cluster, one canonical claim wording.",
+      "assertions": [
+        "Opens geo-examples or geo-patterns",
+        "Defines canonical entity naming",
+        "Proposes or enforces consistent claim wording",
+        "Maps hub/spoke topics",
+        "Does not invent conflicting product claims"
+      ],
+      "files": []
+    },
+    {
+      "id": 2,
+      "prompt": "Make ParcelKit entity wording consistent across hub and spokes. Format is markdown.",
+      "expected_output": "Entity card, cluster, one canonical claim wording. Confirm format markdown.",
+      "assertions": [
+        "Opens geo-examples or geo-patterns",
+        "Defines canonical entity naming",
+        "Proposes or enforces consistent claim wording",
+        "Sets or respects format markdown"
+      ],
+      "files": []
+    },
+    {
+      "id": 3,
+      "prompt": "Make ParcelKit entity wording consistent across hub and spokes. Format is markdown.",
+      "expected_output": "Entity card, cluster, one canonical claim wording. Confirm format markdown.",
+      "assertions": [
+        "Opens geo-examples or geo-patterns",
+        "Defines canonical entity naming",
+        "Proposes or enforces consistent claim wording",
+        "Sets or respects format markdown"
+      ],
+      "files": []
+    }
+  ]
+}

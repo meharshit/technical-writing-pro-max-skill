@@ -1,9 +1,11 @@
 ---
 name: api-reference-writer
 description: >-
-  Writes contract-faithful API reference in Markdown/MDX or DITA reference (or API
-  specialization) from OpenAPI or code. Use for endpoints, fields, and errors. Why:
-  invented contracts break integrators.
+  Writes contract-faithful HTTP API reference from OpenAPI/code in Markdown/MDX or DITA.
+  Use for endpoints, request/response fields, status codes. Why: narrative how-tos are not
+  lookup contracts.
+metadata:
+  version: 0.2.0
 ---
 
 # API reference writer
@@ -46,12 +48,13 @@ OpenAPI/code wins over PRD. Document auth once and link it. Keep examples copy-p
 
 ## Procedure
 
-1. Confirm authoring format (`markdown` | `dita`); ask once if unknown.
-2. Load OpenAPI/code + ledger; note GA vs proposed.
-3. Draft shape per endpoint/resource: Auth (link) → Method/path → Request (headers, params, body) → Response → Errors → Example.
-4. Align names, types, requiredness, and defaults to the contract source.
-5. Apply shared write gates; run `docs-humanizer` lightly.
-6. Run `accuracy-verifier` on fields and status codes.
+1. Open craft refs: `references/tech-writing-craft.md` + `references/api-reference-examples.md`.
+2. Confirm authoring format (`markdown` | `dita`); ask once if unknown.
+3. Load OpenAPI/code + ledger; note GA vs proposed.
+4. Draft shape per endpoint/resource: Auth (link) → Method/path → Request (headers, params, body) → Response → Errors → Example.
+5. Align names, types, requiredness, and defaults to the contract source.
+6. Apply shared write gates; run `docs-humanizer` lightly.
+7. Run `accuracy-verifier` on fields and status codes.
 
 ## Shared write gates
 

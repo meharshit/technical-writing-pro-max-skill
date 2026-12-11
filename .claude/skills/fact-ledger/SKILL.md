@@ -1,9 +1,11 @@
 ---
 name: fact-ledger
 description: >-
-  Builds a claim-to-source fact ledger writers may trust before drafting. Use after research
-  answers close or when a writer needs verified atoms. Why: prose without pointers becomes
-  tribal myth.
+  Builds a claim-to-source fact ledger writers may trust before drafting. Use after
+  research answers close or when a writer needs verified atoms. Why: prose without
+  pointers becomes tribal myth.
+metadata:
+  version: 0.2.0
 ---
 
 # Fact ledger

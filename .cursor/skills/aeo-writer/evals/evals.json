@@ -1,0 +1,42 @@
+{
+  "skill_name": "aeo-writer",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Rewrite the shipment concept so answer engines can cite it.",
+      "expected_output": "Answer-first citeable passage, clear entity, no invented facts.",
+      "assertions": [
+        "Opens aeo-examples or aeo-patterns",
+        "Produces standalone citeable answer passage",
+        "Names the entity clearly",
+        "Does not invent product facts",
+        "Keeps extractable Q/A or definition block"
+      ],
+      "files": []
+    },
+    {
+      "id": 2,
+      "prompt": "Rewrite the shipment concept so answer engines can cite it. Format is markdown.",
+      "expected_output": "Answer-first citeable passage, clear entity, no invented facts. Confirm format markdown.",
+      "assertions": [
+        "Opens aeo-examples or aeo-patterns",
+        "Produces standalone citeable answer passage",
+        "Names the entity clearly",
+        "Sets or respects format markdown"
+      ],
+      "files": []
+    },
+    {
+      "id": 3,
+      "prompt": "Rewrite the shipment concept so answer engines can cite it. Format is markdown.",
+      "expected_output": "Answer-first citeable passage, clear entity, no invented facts. Confirm format markdown.",
+      "assertions": [
+        "Opens aeo-examples or aeo-patterns",
+        "Produces standalone citeable answer passage",
+        "Names the entity clearly",
+        "Sets or respects format markdown"
+      ],
+      "files": []
+    }
+  ]
+}

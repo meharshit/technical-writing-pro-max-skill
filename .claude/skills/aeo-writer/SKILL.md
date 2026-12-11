@@ -1,11 +1,12 @@
 ---
 name: aeo-writer
 description: >-
-  Writes documentation optimized for Answer Engine Optimization so pages get cited and
-  recommended in AI answers ChatGPT Perplexity Google AI Overviews Copilot. Use when the
-  user asks for AEO AI-answer citations extractable Q and A citeable passages or why AI
-  search ignores their docs. Why: prose that ranks for humans can still be invisible to
-  answer engines.
+  Writes documentation optimized for Answer Engine Optimization so pages get cited in AI
+  answers (ChatGPT, Perplexity, AI Overviews). Use for citeable passages, extractable Q&A,
+  FAQ blocks for AI answers, or when AI search ignores docs. Why: human-readable prose can
+  still be invisible to answer engines.
+metadata:
+  version: 0.2.0
 ---
 
 # AEO writer
@@ -49,12 +50,13 @@ Detail patterns: `references/aeo-patterns.md`.
 
 ## Procedure
 
-1. Confirm authoring format (`markdown` | `dita`).
-2. List the questions an answer engine would ask for this page (from user, search console, or support).
-3. For each question, draft an **answer-first** block: direct answer → conditions → link to how-to/reference.
-4. Add entity clarity: product name, aliases once, version/scope.
-5. Add extractable structure: FAQ, definitions, tables — not only narrative.
-6. Apply `references/write-gates.md`; run `docs-humanizer`; verify claims.
+1. Open craft refs: `references/tech-writing-craft.md` + `references/aeo-examples.md` (+ existing aeo-patterns).
+2. Confirm authoring format (`markdown` | `dita`).
+3. List the questions an answer engine would ask for this page (from user, search console, or support).
+4. For each question, draft an **answer-first** block: direct answer → conditions → link to how-to/reference.
+5. Add entity clarity: product name, aliases once, version/scope.
+6. Add extractable structure: FAQ, definitions, tables — not only narrative.
+7. Apply `references/write-gates.md`; run `docs-humanizer`; verify claims.
 
 ## Shared write gates
 

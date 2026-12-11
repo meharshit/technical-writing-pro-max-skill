@@ -1,11 +1,11 @@
 ---
 name: geo-writer
 description: >-
-  Writes documentation optimized for Generative Engine Optimization GEO so generative
-  search and AI overviews can ground on clear entities topics and relationships. Use when
-  the user asks for GEO generative-engine visibility entity pages topical clusters or
-  brand grounding in AI-generated answers. Why: without clear entities and sourceable
-  facts generative engines invent or skip you.
+  Writes documentation optimized for Generative Engine Optimization: entities, topic
+  clusters, and consistent claims. Use when generative engines need grounded entity
+  wording across pages. Why: inconsistent entities confuse models.
+metadata:
+  version: 0.2.0
 ---
 
 # GEO writer
@@ -46,13 +46,14 @@ One canonical name. Define the entity early. State relationships (“X is a capa
 
 ## Procedure
 
-1. Confirm authoring format (`markdown` | `dita`).
-2. Lock canonical product/capability names with `terminology-keeper` if needed.
-3. Draft or fix the **entity page**: what it is, who it is for, what it is not, related entities.
-4. Map a small **topic cluster** (definition → how-to → reference → limits/FAQ).
-5. Align claims with ledger; remove contradictions across the cluster.
-6. Optionally layer AEO answer-first blocks via `aeo-writer`.
-7. Apply write gates; humanize; accuracy-check.
+1. Open craft refs: `references/tech-writing-craft.md` + `references/geo-examples.md` (+ existing geo-patterns).
+2. Confirm authoring format (`markdown` | `dita`).
+3. Lock canonical product/capability names with `terminology-keeper` if needed.
+4. Draft or fix the **entity page**: what it is, who it is for, what it is not, related entities.
+5. Map a small **topic cluster** (definition → how-to → reference → limits/FAQ).
+6. Align claims with ledger; remove contradictions across the cluster.
+7. Optionally layer AEO answer-first blocks via `aeo-writer`.
+8. Apply write gates; humanize; accuracy-check.
 
 ## Shared write gates
 

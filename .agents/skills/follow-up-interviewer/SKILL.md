@@ -1,9 +1,10 @@
 ---
 name: follow-up-interviewer
 description: >-
-  Asks precise follow-ups after SME or PM answers and closes loops into a fact ledger for
-  Markdown or DITA docs work. Use when answers are vague, conflicting, or create new gaps.
-  Why: first answers are often incomplete and re-asking settled facts burns trust.
+  Narrows mushy answers without re-asking settled facts. Use after clarifying-questions
+  when answers are vague. Why: mushy answers still block a trustworthy ledger.
+metadata:
+  version: 0.2.0
 ---
 
 # Follow-up interviewer

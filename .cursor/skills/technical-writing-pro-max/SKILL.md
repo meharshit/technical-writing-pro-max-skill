@@ -1,11 +1,13 @@
 ---
 name: technical-writing-pro-max
 description: >-
-  Routes technical writing work across research clarification planning drafting humanizing
-  review and self-learn for developer product SDK API UI UX and medical docs in Markdown/MDX
-  or DITA/XML. Use when the docs job spans stages the page type domain or authoring format is
-  unclear or the user asks which TWPM skill to run. Prefer this before drafting from a raw
-  PRD. For corrections and skill improvement feedback, route to docs-self-learn.
+  Routes technical writing work across research, clarification, planning, drafting,
+  humanizing, review, and self-learn for developer, product, SDK, API, UI/UX, and medical
+  docs in Markdown/MDX or DITA/XML. Use when the docs job spans stages, the page type or
+  format is unclear, or the user asks which TWPM skill to run. Prefer before drafting from
+  a raw PRD. For corrections, route to docs-self-learn.
+metadata:
+  version: 0.2.0
 ---
 
 # Technical Writing Pro Max
