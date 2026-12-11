@@ -1,0 +1,9 @@
+id,title,rule,example_good,example_bad,keywords
+explain-first,Explain before format,State outcome then example then steps; do not open with a schema dump,Ambient sessions let you stream audio. For example…,The following fields are available:,explain lead opener
+specific,Be specific,Name the symbol file flag or failure,A column rename fails the build,Schema changes can cause issues,specific concrete
+rhythm,Vary sentence rhythm,Mix lengths; split two thoughts; keep one long thought together,Create the client. Pass the partner ID your dashboard shows.,Create the client and then you should pass…,rhythm sentence length
+no-preannounce,No pre-announcement,Do not say what the next section will discuss,## Authentication,## In this section we will cover authentication,preannounce
+parallel-lists,Parallel list items,Keep list grammar parallel,Create. Stream. End.,Creating a session streaming and you end it,parallel lists
+refer-links,Meaningful link text,Link words say where the link goes,Refer to [Create a session](/path),Click [here](/path),link text
+bold-scanners,Bold for scanners,Bold product terms and critical fields where scanners need them,**session_id** identifies the stream,Nothing bolded in a dense paragraph,bold scan
+no-you-stack,Avoid you/your stacking,Do not stack you/your every sentence; prefer imperatives in procedures,Create a session. Pass the token.,You create your session. You pass your token. You wait.,you stacking

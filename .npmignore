@@ -1,0 +1,20 @@
+# Contributor / agent mirror trees — source of truth is skills/
+.claude/
+.cursor/
+.agents/
+.github/
+
+# Dev / local
+node_modules/
+.DS_Store
+*.log
+.env
+.env.*
+.npm-cache/
+_reports/
+design-system/
+
+# Keep package lean; badges + contract stay via package.json "files"
+.git/
+.gitignore
+*.tgz

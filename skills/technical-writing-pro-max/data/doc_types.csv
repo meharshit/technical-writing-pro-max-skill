@@ -1,0 +1,13 @@
+id,title,skill,triggers,output,keywords
+prd,PRD product requirements,source-analyzer,read this PRD analyze requirements,Analysis brief + gaps,prd requirements product
+eng-doc,Engineering design doc,source-analyzer,analyze eng doc design doc tech spec,Analysis brief + gaps,eng design doc tech spec
+rfc,RFC or ADR,source-analyzer,review RFC ADR decision record,Claims constraints alternatives,rfc adr decision
+howto,How-to page,how-to-writer,write a how-to procedure steps,How-to draft,how-to procedure
+concept,Concept page,concept-writer,explain how it works concept,Concept draft,concept explanation
+tutorial,Tutorial,tutorial-writer,write a tutorial lesson,Tutorial draft,tutorial learn
+reference,Reference,reference-writer,document the reference lookup,Reference draft,reference lookup
+api,API reference,api-reference-writer,document the endpoint API,API ref draft,api endpoint
+readme,README,readme-and-release-writer,write or update README,README draft,readme
+release,Release notes,readme-and-release-writer,write release notes changelog,Release notes draft,release notes changelog
+style-guide,Style guide,style-guide-builder,create style guide company voice,Project style guide + word list,style guide
+audit,Docs audit,docs-auditor,audit the docs set stale missing,Audit report,audit corpus

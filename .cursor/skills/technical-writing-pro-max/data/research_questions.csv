@@ -1,0 +1,13 @@
+id,title,category,question_shape,why,keywords
+audience,Who is the reader,blocking,Who must succeed after reading this — developer admin end user or mixed?,Sets person vocabulary and depth,audience reader
+job,What job,blocking,What single job should the reader finish?,One job per page,job task
+success,Success signal,blocking,How does the reader know it worked — UI state API response log line?,Needed for verify steps,success verify
+auth,Auth model,blocking,Which credentials scopes and token lifetime apply?,Blocks accurate auth how-tos,auth token scope
+limits,Limits and errors,blocking,What are rate limits required fields and top failure modes?,Prevents invented constraints,limits errors
+env,Environments,blocking,Which environments URLs and feature flags are in scope?,Stops wrong base URLs,environment staging production
+source-rank,Source ranking,blocking,If PRD and code disagree which wins for shipped behavior?,Code/OpenAPI usually wins for APIs,source conflict truth
+out-of-scope,Out of scope,nice,What must this page explicitly not cover?,Keeps mode pure,scope
+examples,Example fidelity,blocking,Which languages SDKs or curl examples are approved?,Blocks fake samples,examples sdk
+names,Product naming,blocking,Exact product feature and API names with casing?,Feeds terminology keeper,naming casing
+rollback,Rollback or beta,nice,Is this GA beta or internal-only?,Affects warnings and release notes,beta ga
+owner,Owner SME,nice,Who answers follow-ups — eng PM support?,Routes follow-up interviewer,sme owner

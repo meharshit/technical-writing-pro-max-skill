@@ -1,0 +1,6 @@
+id,title,mode,use_when,do,dont,keywords
+tutorial,Tutorial,tutorial,Reader is learning by doing for the first time,Say what they will build; every step has a visible result; link out for deep explanation,Do not mix long conceptual essays into steps,learn lesson end-to-end first-time build
+howto,How-to guide,how-to,Competent reader needs to accomplish one job,Task-first title; action steps; conditions before instructions; allow forks,Do not teach fundamentals; do not dump full API reference,task procedure steps goal job
+reference,Reference,reference,Reader looks up facts about a system,Dry complete description; mirror the structure of the thing,Do not persuade or narrate a journey,lookup api schema fields contract
+explanation,Explanation concept,explanation,Reader needs to understand why or how something works,Bounded topic; context; tradeoffs; opinion allowed here only,Do not hide procedures inside explanation pages,concept why design rationale
+mixed,Mixed modes,bad,Page tries to teach and reference and persuade at once,Split into linked pages by Diátaxis mode,Do not ship one mega-page with all modes,split link diataxis

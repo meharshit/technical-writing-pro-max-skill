@@ -1,0 +1,16 @@
+id,title,pattern,fix,severity,keywords
+not-x-but-y,Contrast reveal,"It's not X it's Y / Not just X but Y",State Y directly with the reason,It's not a feature it's a revolution → It adds offline sync so drafts survive reconnects,not just contrast reveal unslop
+negation-list,Negation list,No X no Y no Z marketing pile,Say what happens; keep one absence if it matters (No card required),No setup no templates no waiting → You install the SDK and call createSession,negation list haines
+trailing-ing,Trailing -ing fluff,highlighting ensuring enabling with no new fact,End at the claim or give the benefit its own factual sentence,…ensuring seamless workflows → Delete or name the mechanism,trailing ing ensuring unslop
+stock-phrase,Stock AI phrases,"In today's fast-paced world / Unlock the power / Here's the thing / Whether you're X or Y",Cut and open with the reader problem or the fact,Unlock the power of our API → Create a payment intent with one POST,stock phrase unlock delve
+ai-vocab,AI vocabulary,additionally crucial delve enhance foster landscape pivotal showcase testament underscore vibrant leverage utilize,Use plain words: use add show matter,Delve into the landscape → Open the Logs page,ai vocabulary delve crucial
+serves-as,Serves as / stands as / boasts,Inflated is/has,Say is or has,The endpoint serves as a gateway → The endpoint accepts webhooks,serves as boasts
+forced-three,Forced rule of three,Ideas forced into threes for rhythm,Use the real count,Fast secure scalable delightful → Name the real attributes,forced three
+em-dash,Em dash overuse,Em dashes en dashes as pauses,Use period or comma,The token — which expires — must… → The token expires after 60 minutes. Refresh it before then.,em dash
+chatbot,Chatbot residue,I hope this helps / Let me know if / Great question,Delete; respond with the content,Great question! Here is… → Here is…,chatbot phrase
+metaphor-noun,Abstract metaphor nouns,substrate wedge nexus paradigm flywheel north star scaffolding harness surface,Use the concrete word,Harness the platform substrate → Call the Sessions API,metaphor noun
+colon-reveal,Colon reveal mid sentence,The best part: it learns,Write a normal sentence,The best part: retries are automatic → Retries are automatic when the webhook returns 5xx,colon reveal
+self-answered,Self-answered question,The result? 3x faster.,Delete the question keep the answer,The result? Fewer support tickets → Support tickets dropped 30% after the change,self answered
+generic-conclusion,Generic conclusion,In conclusion the future looks bright,State specific next fact or stop,The future of docs is exciting → Next ship the auth how-to,generic conclusion
+one-name,Synonym cycling,New synonym every sentence for the same thing,One name per thing; repeat it,session then interaction then conversation → session,one name
+hedge-stack,Hedge stacking,might possibly potentially could,One hedge at most: may,might possibly potentially → may,hedge

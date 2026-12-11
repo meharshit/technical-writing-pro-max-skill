@@ -1,0 +1,17 @@
+id,title,source,rule,example_good,example_bad,keywords
+google-you,Address the reader as you,Google,Use second person and present tense for instructions,You create a session before you stream audio,Users should create a session,you present tense google
+google-active,Active voice,Google,Name who does what; passive only when actor unknown,Suki returns a token,A token is returned by the system,active voice actor
+google-condition,Condition before instruction,Google,Put the condition first then the command,If the session expires refresh the token,Refresh the token if the session expires when possible,condition before step
+google-no-simply,No simply easy quickly,Google,Never call a procedure simple or easy,Configure the webhook endpoint,Simply configure the webhook,simply easy quickly
+google-headings,Sentence case headings,Google,Body headings use sentence case,## Create a session,## Create A Session,sentence case heading
+ms-consistent,One term one meaning,Microsoft,Pick one word for each concept and reuse it,Use access token everywhere,Mix token auth key credential randomly,terminology consistency microsoft
+ms-ui,UI element treatment,Microsoft,Match UI labels exactly; bold UI names in procedures,Select **Save**,Click the save-ish button,ui label bold microsoft
+ms-plain,Plain language,Microsoft,Prefer short common words,Use the API,Utilize the API surface,plain language utilize
+stripe-mechanism,Mechanism first,Stripe,Lead with what the object or call does not marketing benefit,This object represents a payment intent,Unlock seamless payment superpowers,mechanism stripe object
+stripe-present,Active present default,Stripe,Prefer active present tense in docs,The API returns 200 when validation succeeds,The API will be returning,active present stripe
+twilio-concise,Be concise,Twilio,Cut words that do no work; short paragraphs one point each,Validate the configuration,Initiate the validation phase of the configuration,concise twilio short
+twilio-codewise,Code carries weight,Twilio,Examples must be clear and real; developers often read code first,Show a complete commented snippet,Describe code without showing it,code sample twilio
+twilio-title,Expressive page title,Twilio,Title states the subject or job immediately,Make a video call,Overview of miscellaneous video topics,title clear twilio
+ste-one-instruction,One instruction per sentence,STE,Split compound steps,1. Open Settings. 2. Select API keys.,Open Settings and then select API keys while noting the org,ste instruction
+global-english-only,Place only and not carefully,Global English,Keep only/not next to the word they modify,Submit only the required fields,Only submit the required fields when,global english only
+company-override,Company guide wins,TWPM,If docs/style-guide.md exists prefer it over bundled defaults,Follow project word list casing,Ignore company product casing,company style guide override

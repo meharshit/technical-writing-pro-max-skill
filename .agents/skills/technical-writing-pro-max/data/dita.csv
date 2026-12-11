@@ -1,0 +1,10 @@
+id,title,rule,example_good,example_bad,keywords
+topic-one-question,One topic one question,Each topic answers one reader question of one information type,task: How do I install the CLI?,One file that explains sessions and installs the CLI and lists errors,dita topic typing
+task-elements,Task uses steps cmd,Procedures use task steps and cmd not paragraphs of instructions,step/cmd Install the package,p Then you should install the package then configure it,dita task steps
+shortdesc,Shortdesc required,Every topic needs a short description without dumping the procedure,shortdesc Install the CLI on your workstation,shortdesc Step 1 do x Step 2 do y,dita shortdesc
+map-owns-ia,Map owns IA,Hierarchy and most linking live in ditamap not topic bodies,topicref nest + reltable,related-links only inside every topic,dita map ditamap
+keys-resource-only,Keys in resource-only map,Define keys in processing-role resource-only maps,keydef in keys.ditamap,Duplicate product name strings in 40 topics,dita keys keyref
+conkeyref-prefer,Prefer conkeyref across deliverables,Indirect reuse via keys for cross-map reuse,conkeyref to shared warning,Copy-paste identical notes,dita conref conkeyref
+reuse-identical-only,Reuse only identical wording,Do not conref when contexts need different wording,Separate topics per audience,One conref forced into mismatched contexts,dita reuse
+no-md-in-dita,Do not emit Markdown as DITA,DITA deliverables are XML topics maps,Valid task.dita,Markdown file renamed .dita,dita xml
+pr-proposed,PR code is proposed,Behavior only in an unmerged PR is proposed not GA,Status proposed-in-PR,GA how-to from open PR,pr code source-analyzer

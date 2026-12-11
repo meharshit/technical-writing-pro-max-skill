@@ -1,0 +1,11 @@
+id,title,severity,check,fail_if,keywords
+audience,Audience fit,Critical,Page matches stated reader and job,Wrong audience or mixed jobs on one page,audience review
+diataxis,Mode purity,Critical,Single Diátaxis mode,Tutorial steps mixed with reference dumps,diataxis mode
+accuracy,Accuracy,Critical,Claims match fact ledger or source,Invented fields limits or behavior,accuracy facts
+structure,Structure,Major,Shape matches page_shapes for type,Missing lead prerequisites or verify,structure shape
+prose,Prose clarity,Major,Passes style baseline and humanizer,AI tells you-stacking vague claims,prose clarity
+terminology,Terminology,Major,One term one meaning; product casing,Synonym cycling wrong casing,terminology
+examples,Examples,Major,Code samples real and minimal,Fake output or missing critical steps,examples code
+links,Links and next steps,Minor,Internal links meaningful; next steps useful,Click here; broken promises,links
+human-voice,Human voice gate,Critical,No residual anti_slop hits after humanizer,not-X-but-Y unlock the power delve,humanizer voice
+completeness,Completeness,Major,Blocking TODOs resolved or labeled,Silent gaps presented as fact,completeness todo

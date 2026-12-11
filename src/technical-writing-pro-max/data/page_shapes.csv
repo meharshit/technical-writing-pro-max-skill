@@ -1,0 +1,9 @@
+id,title,doc_type,sections,notes,keywords
+howto-shape,How-to page shape,how-to,"Lead (job) → Prerequisites → Steps → Verify → Troubleshooting (optional) → Next steps",One job per page; condition before step,how-to steps shape
+concept-shape,Concept page shape,concept,"Lead (outcome) → Example → How it works → When to use / contrast → Details",Explain before schemas,concept explanation shape
+tutorial-shape,Tutorial page shape,tutorial,"What you will build → Prerequisites → Steps with visible results → Recap",Every step shows what success looks like,tutorial lesson shape
+reference-shape,Reference page shape,reference,"Intro (what this describes) → Fields/params mirroring the system → Errors → Examples",Dry and complete; no journey narration,reference api shape
+api-ref-shape,API reference shape,api-reference,"Auth → Endpoint → Request → Response → Errors → Example",Contract-faithful; no invented fields,api endpoint shape
+readme-shape,README shape,readme,"What it is → Quickstart → Install → Usage → Config → Contributing",Evidence from the repo; real commands,readme shape
+release-shape,Release notes shape,release-notes,"What's new → What's enhanced → Fixes (optional)",User impact first; no internal jargon dump,release notes changelog shape
+faq-shape,FAQ shape,faq,"Question-style headings without trailing ? → Direct answers",Accordion title case if UI requires,faq accordion

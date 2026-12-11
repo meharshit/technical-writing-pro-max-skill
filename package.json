@@ -1,0 +1,65 @@
+{
+  "name": "technical-writing-pro-max-cli",
+  "version": "0.1.0",
+  "description": "CLI to install Technical Writing Pro Max — portable Agent Skills for technical writers (Claude Code, Cursor, Codex, Antigravity, VS Code/GitHub Copilot, Windsurf, OpenCode, and more)",
+  "main": "./cli/twpm.js",
+  "bin": {
+    "twpm": "./cli/twpm.js",
+    "technical-writing-pro-max-cli": "./cli/twpm.js"
+  },
+  "scripts": {
+    "sync": "node cli/twpm.js sync",
+    "list": "node cli/twpm.js list",
+    "platforms": "node cli/twpm.js platforms",
+    "prepack": "node cli/twpm.js sync && node cli/twpm.js list",
+    "prepublishOnly": "node cli/twpm.js sync && node cli/twpm.js list",
+    "pack:check": "npm pack --dry-run"
+  },
+  "files": [
+    "cli/",
+    "skills/",
+    "src/",
+    "docs/",
+    "examples/",
+    "skill.json",
+    "AGENTS.md",
+    "CLAUDE.md",
+    "ATTRIBUTION.md",
+    "LICENSE",
+    "README.md"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/meharshit/technical-writing-pro-max-skill.git"
+  },
+  "bugs": {
+    "url": "https://github.com/meharshit/technical-writing-pro-max-skill/issues"
+  },
+  "homepage": "https://github.com/meharshit/technical-writing-pro-max-skill#readme",
+  "author": "Harshit Satyaseel",
+  "engines": {
+    "node": ">=18"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "license": "MIT",
+  "keywords": [
+    "technical-writing",
+    "documentation",
+    "docs",
+    "agent-skills",
+    "claude",
+    "claude-code",
+    "cursor",
+    "codex",
+    "dita",
+    "diataxis",
+    "style-guide",
+    "humanizer",
+    "anti-slop",
+    "readme",
+    "api-docs",
+    "twpm"
+  ]
+}
