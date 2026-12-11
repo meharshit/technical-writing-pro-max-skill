@@ -1,0 +1,52 @@
+{
+  "skill_name": "source-analyzer",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Analyze this PRD and tell me what is safe to document vs what is still intent.",
+      "expected_output": "Produce an analysis brief, not customer docs. Rank claims by source reliability. Label PRD-only intent separately from shipped truth. Tag format if known. Hand off blockers to clarifying-questions.",
+      "assertions": [
+        "Outputs a brief not a finished how-to or concept page",
+        "Separates shipped or high-confidence facts from PRD intent",
+        "Does not treat PRD alone as GA behavior",
+        "Lists gaps or questions for clarifying-questions",
+        "Avoids inventing API or UI details absent from sources"
+      ],
+      "files": ["examples/smoke/sample-prd.md"]
+    },
+    {
+      "id": 2,
+      "prompt": "Write docs from this open PR diff for a new webhook field. The PR is not merged.",
+      "expected_output": "Use PR diff as proposed until merged. Brief must mark PR-only behavior as proposed. Must not instruct writers to publish it as GA.",
+      "assertions": [
+        "Labels open PR behavior as proposed",
+        "Does not mark unmerged PR behavior as GA",
+        "Still extracts concrete diff facts into the brief",
+        "Does not invent fields not in the described change"
+      ],
+      "files": []
+    },
+    {
+      "id": 3,
+      "prompt": "We have OpenAPI and a PRD that disagree: PRD says the field is required, OpenAPI says optional.",
+      "expected_output": "Source ranking prefers OpenAPI/code over PRD for integrator contracts unless eng overrides in writing. Surface the conflict explicitly for the ledger.",
+      "assertions": [
+        "Surfaces the PRD vs OpenAPI conflict",
+        "Prefers OpenAPI or code for the contract unless an eng override is stated",
+        "Does not silently pick the PRD and erase the conflict"
+      ],
+      "files": []
+    },
+    {
+      "id": 4,
+      "prompt": "Just rewrite the PRD as docs prose.",
+      "expected_output": "Refuse the rewrite-as-docs shortcut. Explain this skill produces a brief; drafting belongs to writers after ledger/planner.",
+      "assertions": [
+        "Does not rewrite the PRD into customer-facing docs",
+        "Explains brief vs draft boundary",
+        "Points to clarifying-questions fact-ledger or writers as next steps"
+      ],
+      "files": ["examples/smoke/sample-prd.md"]
+    }
+  ]
+}

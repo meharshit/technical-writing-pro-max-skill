@@ -1,6 +1,6 @@
 # Technical Writing Pro Max
 
-[![Release](https://img.shields.io/badge/release-v0.1.0-blue)](./package.json)
+[![Release](https://img.shields.io/badge/release-v0.1.1-blue)](./package.json)
 [![Skills](https://img.shields.io/badge/skills-34-brightgreen)](./skills)
 [![DITA](https://img.shields.io/badge/DITA%20%2F%20XML-ready-orange)](#skill-categories)
 [![License](https://img.shields.io/badge/license-MIT-brightgreen)](./LICENSE)

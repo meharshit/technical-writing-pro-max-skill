@@ -46,3 +46,7 @@ Every skill supports Markdown/MDX and DITA/XML work. Not every skill always emit
 ## Routing clarity
 
 Description + When/Not + Sisters must be enough to choose this skill vs a sister.
+
+## Evals (load-bearing skills)
+
+Load-bearing skills should ship `evals/evals.json` with prompts and assertions grounded in the skill text. Validate with `npm run evals:validate`. See `evals/README.md`. Not every skill needs evals on day one — add when a failure mode repeats.

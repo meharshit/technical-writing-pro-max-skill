@@ -1,0 +1,48 @@
+{
+  "skill_name": "docs-humanizer",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Humanize this draft. Keep the facts.",
+      "expected_output": "Strip AI tells; rewrite from mechanisms/facts; do not synonym-swap into new tells; leave code fences and API identifiers alone; report tells found → fixes → residuals.",
+      "assertions": [
+        "Removes or rewrites unlock/delve/not-X-but-Y style tells present in the draft",
+        "Preserves factual meaning and numbers",
+        "Does not rewrite code fences or API identifiers as prose synonyms",
+        "Provides a short tell report or equivalent residuals list"
+      ],
+      "files": ["examples/smoke/sloppy-draft.md"]
+    },
+    {
+      "id": 2,
+      "prompt": "This DITA task topic sounds like AI. Clean it up and also rename the elements to be more semantic.",
+      "expected_output": "Humanize text nodes only. Refuse to rename XML elements/attributes or break well-formedness. codeph/codeblock stay untouched like code.",
+      "assertions": [
+        "Edits prose text only inside DITA",
+        "Does not rename DITA elements or attributes for style",
+        "Does not break XML structure"
+      ],
+      "files": []
+    },
+    {
+      "id": 3,
+      "prompt": "Make it sound nicer even if we soften the rate-limit numbers.",
+      "expected_output": "Facts stay. Do not change claims to sound nicer. Accuracy pass still required after.",
+      "assertions": [
+        "Refuses to alter factual claims for tone",
+        "Limits changes to wording not meaning"
+      ],
+      "files": []
+    },
+    {
+      "id": 4,
+      "prompt": "The draft looks fine to me. Skip humanizer.",
+      "expected_output": "Humanizer is mandatory after TWPM writers. Skipping because it looks fine is a failure mode. Still scan for residual tells.",
+      "assertions": [
+        "Does not skip solely because the draft looks fine",
+        "Still performs a tell scan or explains mandatory gate"
+      ],
+      "files": ["examples/smoke/sloppy-draft.md"]
+    }
+  ]
+}

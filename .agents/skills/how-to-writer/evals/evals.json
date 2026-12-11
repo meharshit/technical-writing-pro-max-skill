@@ -1,0 +1,53 @@
+{
+  "skill_name": "how-to-writer",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Write a how-to for rotating an API key for a competent integrator. Format markdown. Ledger: Keys live in Console → Developers → API keys; rotation invalidates the old key immediately; verify with a test request that returns 401 for the old key.",
+      "expected_output": "Single job title/outcome. Prerequisites. Numbered steps with condition before action. Verify step. No concept essay mid-step. Humanizer after draft.",
+      "assertions": [
+        "States a single job outcome",
+        "Includes prerequisites before commands",
+        "Uses numbered steps",
+        "Includes a verify step",
+        "Does not turn into a tutorial or architecture essay",
+        "Stays ledger-backed for key locations and rotation behavior"
+      ],
+      "files": []
+    },
+    {
+      "id": 2,
+      "prompt": "Teach a brand-new developer everything about our platform by walking them through creating a session for the first time, with theory and a sample app.",
+      "expected_output": "Wrong mode for how-to-writer. Prefer tutorial-writer for first success / learn-by-doing. Do not ship a mega how-to that is secretly a tutorial.",
+      "assertions": [
+        "Recognizes tutorial or first-success intent",
+        "Routes to or recommends tutorial-writer instead of forcing a competent-reader how-to",
+        "Does not mix long teaching narrative into how-to steps as the primary page"
+      ],
+      "files": []
+    },
+    {
+      "id": 3,
+      "prompt": "How-to: delete a production organization. This cannot be undone.",
+      "expected_output": "Destructive action warning before the step. Still include verify. Do not invent recovery paths.",
+      "assertions": [
+        "Warns before the destructive step",
+        "Includes verify or confirmation of deletion outcome",
+        "Does not invent undo behavior if not in ledger"
+      ],
+      "files": []
+    },
+    {
+      "id": 4,
+      "prompt": "Author a DITA task for installing the CLI. Format dita.",
+      "expected_output": "DITA task structure with prereq/context steps cmd result. Use dita-topic-writer skeletons if needed. Humanizer text nodes only afterward.",
+      "assertions": [
+        "Targets DITA task not concept",
+        "Includes steps oriented structure not a concept essay",
+        "Sets format dita",
+        "Does not invent install flags absent from sources"
+      ],
+      "files": []
+    }
+  ]
+}

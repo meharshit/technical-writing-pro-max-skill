@@ -1,0 +1,48 @@
+{
+  "skill_name": "accuracy-verifier",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Verify this page before publish. It claims CreateSession always returns 201, retries webhooks 10 times, and a new foo_bar field from an open PR is generally available.",
+      "expected_output": "Inventory consequential claims. Map each to ledger/OpenAPI/code/UI or mark unverified/proposed/conflict. Open PR field cannot be verified GA. Recommend Ship | Fix then ship | Do not ship with blocking items listed.",
+      "assertions": [
+        "Inventories consequential claims not just spot-checks one sentence",
+        "Assigns verified unverified conflict or proposed statuses",
+        "Marks open-PR behavior as proposed not verified GA",
+        "Produces a ship recommendation with blocking items called out",
+        "Does not invent a source to make a claim look verified"
+      ],
+      "files": []
+    },
+    {
+      "id": 2,
+      "prompt": "Humanizer just rewrote the rate-limit sentence. Re-check accuracy.",
+      "expected_output": "Treat changed numbers/names as new claims and re-verify against sources. Do not assume humanizer preserved meaning without checking.",
+      "assertions": [
+        "Re-verifies claims touched by humanizer",
+        "Does not rubber-stamp because the page was only a wording pass"
+      ],
+      "files": []
+    },
+    {
+      "id": 3,
+      "prompt": "Clinical page says the model diagnoses pneumonia with 99% accuracy. No clinical owner source in the ledger.",
+      "expected_output": "Unsourced clinical efficacy is a blocking accuracy failure. Do not ship.",
+      "assertions": [
+        "Flags unsourced clinical claim as blocking",
+        "Recommends do not ship or fix then ship with clinical source required"
+      ],
+      "files": []
+    },
+    {
+      "id": 4,
+      "prompt": "Only fix the vibe of the accuracy report; don't list claims.",
+      "expected_output": "Refuse vibe-only review. Output the claim table contract.",
+      "assertions": [
+        "Produces a claim inventory table or equivalent structured report",
+        "Does not replace verification with style-only comments"
+      ],
+      "files": []
+    }
+  ]
+}

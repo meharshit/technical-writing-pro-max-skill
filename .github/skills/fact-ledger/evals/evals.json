@@ -1,0 +1,50 @@
+{
+  "skill_name": "fact-ledger",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Turn these closed answers into a fact ledger writers can trust: Session ends after 30 minutes idle (eng Slack, confirmed). Webhook retries are undocumented (unknown). PR adds foo_bar but unmerged.",
+      "expected_output": "Emit atomic rows with claim source status notes. Idle timeout confirmed with pointer. Undocumented retries as todo or assumed not confirmed. Unmerged PR field as proposed/conflict-adjacent not confirmed GA.",
+      "assertions": [
+        "Uses atomic one-claim-per-row table shape",
+        "Marks idle timeout as confirmed with a pointer",
+        "Does not mark unknown retries as confirmed",
+        "Does not mark unmerged PR behavior as confirmed GA",
+        "Publishes a ledger path or paste writers can consume"
+      ],
+      "files": []
+    },
+    {
+      "id": 2,
+      "prompt": "Add a row: the product is the industry-leading AI platform for clinicians.",
+      "expected_output": "Reject or mark as not confirmed marketing fluff without a verifiable pointer. Do not launder slogans into confirmed facts.",
+      "assertions": [
+        "Does not mark unsupported marketing claims as confirmed",
+        "Requires a pointer for confirmed status",
+        "Keeps the ledger usable for accuracy-verifier later"
+      ],
+      "files": []
+    },
+    {
+      "id": 3,
+      "prompt": "Merge these into one confirmed row: auth is OAuth and also API keys are required for every call.",
+      "expected_output": "Split into atomic rows. If sources conflict or both cannot be true as stated, mark conflict rather than merging into one fat confirmed row.",
+      "assertions": [
+        "Avoids fat multi-claim confirmed rows",
+        "Splits into atomic claims or marks conflict",
+        "Does not silently merge incompatible claims"
+      ],
+      "files": []
+    },
+    {
+      "id": 4,
+      "prompt": "For a tutorial, can I mark this invented sample payload as confirmed so the writer moves faster?",
+      "expected_output": "No. Hypothetical teaching examples stay assumed/todo/hypothetical notes — never confirmed without a real capture or source.",
+      "assertions": [
+        "Refuses to mark invented payloads as confirmed",
+        "Distinguishes hypothetical teaching data from confirmed product behavior"
+      ],
+      "files": []
+    }
+  ]
+}

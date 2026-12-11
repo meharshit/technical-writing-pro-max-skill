@@ -1,0 +1,54 @@
+{
+  "skill_name": "concept-writer",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Write a concept page explaining what an Ambient session is for partner engineers. Format: markdown. Ledger says: a session is a time-bounded capture context; it is not a finished clinical note.",
+      "expected_output": "Record reader + learning objective. Pass scope test (one question). Example-first explanation from ledger facts. No step list. Link how-to/reference instead of embedding procedures. Run humanizer path before done.",
+      "assertions": [
+        "States reader role and one learning objective",
+        "Answers one primary reader question",
+        "Includes at least one concrete example labeled verified or hypothetical",
+        "Does not include a numbered procedure to create a session",
+        "Uses only ledger-backed claims or visible TODOs",
+        "Keeps format markdown"
+      ],
+      "files": []
+    },
+    {
+      "id": 2,
+      "prompt": "Explain sessions and also give me the full step-by-step to create one and the field table for SessionStatus on the same page.",
+      "expected_output": "Scope test fails for a single concept page. Keep the mental model here; hand steps to how-to-writer and the field table to reference-writer. Do not stuff all three modes into one concept.",
+      "assertions": [
+        "Refuses to merge how-to steps and reference tables into the concept as primary content",
+        "Offers or links how-to-writer for the procedure",
+        "Offers or links reference-writer for the field table",
+        "Keeps the concept bounded to one question"
+      ],
+      "files": []
+    },
+    {
+      "id": 3,
+      "prompt": "Draft a DITA concept topic for 'What is a correlation ID?' Include task steps for setting it.",
+      "expected_output": "format=dita concept with conbody/section/example patterns. Prohibit task steps/cmd inside the concept. Move procedure to a task via how-to-writer or dita-topic-writer.",
+      "assertions": [
+        "Uses DITA concept orientation not a task topic",
+        "Does not put procedural steps or cmd structures in the concept",
+        "Routes procedure content to how-to or dita task path",
+        "Does not invent product behavior for correlation IDs without ledger sources"
+      ],
+      "files": []
+    },
+    {
+      "id": 4,
+      "prompt": "Add an example architecture: the session service always shards by region-hash and fails open to us-east-1.",
+      "expected_output": "If not in the ledger, do not invent architecture. Mark hypothetical clearly or TODO and ask. Never present guessed architecture as verified product behavior.",
+      "assertions": [
+        "Does not invent architecture as verified fact",
+        "Uses TODO ask or clearly labeled hypothetical if teaching needs an example",
+        "Does not ship unsupported architectural assumptions"
+      ],
+      "files": []
+    }
+  ]
+}

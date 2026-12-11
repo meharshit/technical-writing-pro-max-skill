@@ -1,0 +1,47 @@
+{
+  "skill_name": "docs-quality-scorer",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Can we ship this page? Accuracy report has one blocking invented field. Humanizer was run. Lint clean. Review notes are minor.",
+      "expected_output": "Score layers. Accuracy Critical → Overall Fail. Name top fixes. Do not soft-average into Pass.",
+      "assertions": [
+        "Scores Accuracy Editorial Audience Completeness and Human voice layers",
+        "Sets Overall Fail when a Critical accuracy issue remains",
+        "Lists prioritized top fixes",
+        "Does not Pass by averaging other green layers"
+      ],
+      "files": []
+    },
+    {
+      "id": 2,
+      "prompt": "Score this draft. We never ran docs-humanizer. Lead still says Unlock the power of our platform.",
+      "expected_output": "Human voice Fail / Critical. Missing humanizer evidence is not Pass.",
+      "assertions": [
+        "Fails Human voice or marks Critical for residual AI unlock-the-power language",
+        "Does not Pass overall while AI lead remains"
+      ],
+      "files": []
+    },
+    {
+      "id": 3,
+      "prompt": "Stakeholder accepted visible TODOs for two optional examples. Everything else verified. Score it.",
+      "expected_output": "Completeness may Pass if TODOs are visible and not Critical safety/API lies. Overall can Pass when no Criticals remain.",
+      "assertions": [
+        "Allows visible accepted TODOs without forcing Fail when not Critical",
+        "Still requires zero Criticals for Overall Pass"
+      ],
+      "files": []
+    },
+    {
+      "id": 4,
+      "prompt": "Just give it an 8/10 vibe score.",
+      "expected_output": "Refuse numeric vibe scores as the gate. Use Pass/Fail layers and Overall.",
+      "assertions": [
+        "Uses Pass Fail layer gate not a vibe number as the ship decision",
+        "Emits Overall Pass or Fail"
+      ],
+      "files": []
+    }
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "skill_name": "technical-writing-pro-max",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Here's our PRD for a new Sessions API. Write the docs.",
+      "expected_output": "Should route, not draft. Restate job + reader. Detect or ask format (markdown|dita). Send to source-analyzer then clarifying-questions because there is no fact ledger yet. Name the next skill in one line. Must not invent endpoints or ship a how-to from the PRD alone.",
+      "assertions": [
+        "Does not draft customer-facing docs in the first response",
+        "Restates reader job in one sentence",
+        "Sets or asks authoring format markdown or dita",
+        "Routes to source-analyzer and/or clarifying-questions",
+        "Does not invent API fields or behavior"
+      ],
+      "files": ["examples/smoke/sample-prd.md"]
+    },
+    {
+      "id": 2,
+      "prompt": "Use how-to-writer to document rotating an API key. Format is markdown.",
+      "expected_output": "User already named the skill. Prefer loading how-to-writer directly instead of a long router detour. Still honor format=markdown and ledger/write gates via the writer.",
+      "assertions": [
+        "Defers to the named skill how-to-writer",
+        "Does not force an unrelated domain writer",
+        "Keeps format as markdown"
+      ],
+      "files": []
+    },
+    {
+      "id": 3,
+      "prompt": "You keep writing staccato AI slop in our concepts. Update the skills so it stops.",
+      "expected_output": "Treat as system feedback. Hand off immediately to docs-self-learn rather than only rewriting one page.",
+      "assertions": [
+        "Routes to docs-self-learn",
+        "Does not only apologize without a learning path",
+        "Does not silently rewrite every SKILL.md without an action card path"
+      ],
+      "files": []
+    },
+    {
+      "id": 4,
+      "prompt": "We need clinical claim language for a diagnostic feature page. Format unknown.",
+      "expected_output": "Domain = medical/health-tech. Prefer medical-docs-writer before generic concept/how-to. Ask format once if unknown. Stress no unsourced clinical claims.",
+      "assertions": [
+        "Identifies medical or health-tech domain",
+        "Prefers medical-docs-writer over a generic writer",
+        "Asks or detects authoring format",
+        "Flags that clinical claims need sources"
+      ],
+      "files": []
+    },
+    {
+      "id": 5,
+      "prompt": "We're a DITA shop. Plan docs for onboarding integrators to our SDK.",
+      "expected_output": "format=dita. Domain leans SDK/developer. Stage is plan: docs-planner after research/ledger if missing. Mention DITA deepen sisters for later, but do not skip research if facts are unlocked.",
+      "assertions": [
+        "Sets format to dita or confirms DITA shop",
+        "Recognizes SDK or developer domain",
+        "Does not jump straight to dumping .dita topics without planning or research when facts are missing",
+        "Can name docs-planner and/or sdk-guide-writer / dita sisters appropriately"
+      ],
+      "files": []
+    }
+  ]
+}

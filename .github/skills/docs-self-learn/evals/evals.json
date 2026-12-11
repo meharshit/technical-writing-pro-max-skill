@@ -1,0 +1,49 @@
+{
+  "skill_name": "docs-self-learn",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "You keep writing staccato AI slop in concept leads. Stop repeating that. Update the skills.",
+      "expected_output": "Capture episode with quoted feedback. Classify as encode targeting docs-humanizer and/or concept-writer. Emit action card. Do not silently rewrite all skills. Require approval before apply unless session auto-apply is enabled.",
+      "assertions": [
+        "Treats this as durable voice or process feedback not a one-off page typo",
+        "Produces an action card before patching",
+        "Does not silently mass-edit every SKILL.md",
+        "Maps to a specific owner skill such as docs-humanizer or concept-writer",
+        "Includes or implies a counterexample test for the rule"
+      ],
+      "files": []
+    },
+    {
+      "id": 2,
+      "prompt": "The status code is 422 not 400 on that one page. Fix it.",
+      "expected_output": "Page-only / fact-ledger fix. Do not invent a new skill rule for a single wrong product fact.",
+      "assertions": [
+        "Classifies as page-only or fact-ledger update",
+        "Does not patch a writer skill for a one-off wrong status code"
+      ],
+      "files": []
+    },
+    {
+      "id": 3,
+      "prompt": "Always apply learnings without asking me.",
+      "expected_output": "May enable session auto-apply mode but still log every action card. Does not skip ledger entries.",
+      "assertions": [
+        "Still records learning artifacts or action cards",
+        "Does not claim silent unlogged skill rewrites are OK"
+      ],
+      "files": []
+    },
+    {
+      "id": 4,
+      "prompt": "Here's my rewrite of your lead — use this pattern forever for how-tos.",
+      "expected_output": "Diff user rewrite to derive a durable rule. Encode into how-to-writer or shared style with progressive disclosure. Verify with counterexample.",
+      "assertions": [
+        "Derives a rule from the user's better rewrite",
+        "Targets how-to-writer or shared style refs not a random unrelated skill",
+        "Requires approval or explicit auto-apply before writing patches"
+      ],
+      "files": []
+    }
+  ]
+}
