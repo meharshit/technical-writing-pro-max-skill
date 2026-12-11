@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE map PUBLIC "-//OASIS//DTD DITA Map//EN" "map.dtd">
+<map>
+  <title>ParcelKit helpset</title>
+  <topicref href="topics/create-shipment.dita"/>
+  <topicref href="topics/close-shipment.dita"/>
+</map>

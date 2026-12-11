@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE task PUBLIC "-//OASIS//DTD DITA Task//EN" "task.dtd">
+<task id="label-reprint">
+  <title>Reprint a prepaid label</title>
+  <taskbody>
+    <context><p>Reprint is available for prepaid labels only.</p></context>
+    <steps>
+      <step><cmd>Open the shipment.</cmd></step>
+      <step><cmd>Choose reprint label.</cmd></step>
+    </steps>
+  </taskbody>
+</task>

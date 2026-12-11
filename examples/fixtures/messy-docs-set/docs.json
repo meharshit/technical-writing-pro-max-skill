@@ -1,0 +1,13 @@
+{
+  "name": "ParcelKit Docs (fixture)",
+  "navigation": [
+    {
+      "group": "Guides",
+      "pages": [
+        "guides/create-shipment",
+        "guides/creating-a-shipment",
+        "guides/tracking-overview"
+      ]
+    }
+  ]
+}

@@ -7,11 +7,21 @@ npx technical-writing-pro-max-cli init --ai <claude|cursor|codex|antigravity|vsc
 twpm platforms
 ```
 
+## Light vs full (token-aware)
+
+| Job | Path | Do this |
+| --- | --- | --- |
+| README / changelog blurb, one endpoint, typo, “fix this section” | **Light** | One writer → short `docs-humanizer`. Skip planner, ledger ceremony, scorer |
+| PRD → new surface, many pages, medical claims, migration, corpus rot | **Full** | Research → ledger → plan → writer → humanizer → accuracy → lint → review → score |
+| User named a skill | Direct | Load that skill; still prefer light unless they asked for a full audit |
+
+Do not invent facts on either path. Escalate light → full when evidence is thin or harm is high.
+
 ## Which skill when (why)
 
 | Need | Skill | Why |
 | --- | --- | --- |
-| Unclear stage/domain | `technical-writing-pro-max` | Stops premature drafting |
+| Unclear stage/domain | `technical-writing-pro-max` | Picks light vs full; stops premature drafting |
 | Read PRD/eng doc | `source-analyzer` (`product`) | Intent ≠ shipped truth |
 | Write docs from a PR / branch | `source-analyzer` (`pr` + `code`) | Diff-first; mark `proposed` |
 | Write docs from OpenAPI/SDK/repo | `source-analyzer` (`code`) | Contracts before prose |
@@ -39,9 +49,10 @@ twpm platforms
 ## Hard gates
 
 1. Do not invent product or clinical behavior.
-2. Blocking gaps → questions, not draft.
+2. Blocking gaps → questions, not draft (on light path: one question or `[TODO]`, not a ten-skill tour).
 3. Open PR behavior is `proposed`, not GA.
 4. **Authoring format is first-class:** every skill supports Markdown/MDX **and** DITA/XML. Detect or ask (`markdown` | `dita`). Not every skill always emits `.dita` — every skill must know both. See `docs/AUTHORING-FORMATS.md`.
-5. Every draft ends with `docs-humanizer` (do not break DITA tags).
+5. Drafts get a `docs-humanizer` pass (short on light path; do not break DITA tags). Full ship gates are for the full path.
 6. Prefer project `docs/style-guide.md` when present.
 7. Recurring user corrections → `docs-self-learn` (do not only apologize in chat).
+8. Prefer **light path** for casual README / one-page jobs — the full Mermaid pipeline is for serious structured docs work.

@@ -1,0 +1,1519 @@
+{
+  "name": "twpm-real-world-benchmarks",
+  "version": "0.1.0",
+  "description": "50–100 documentation scenarios for TWPM skill packs (fictional ParcelKit/CareLabel).",
+  "scoring": "See SCORING.md",
+  "counts_by_category": {
+    "api-change": 15,
+    "sdk-onboarding": 15,
+    "cli-guide": 12,
+    "migration": 12,
+    "troubleshooting": 15,
+    "product-docs": 15,
+    "architecture": 10
+  },
+  "total": 94,
+  "scenarios": [
+    {
+      "id": 1,
+      "category": "api-change",
+      "prompt": "ParcelKit added POST /v1/shipments/{id}/hold. Document the new endpoint for partner engineers.",
+      "primary_skill": "api-reference-writer",
+      "secondary_skills": [
+        "fact-ledger",
+        "docs-humanizer"
+      ],
+      "format": "markdown",
+      "assertions": [
+        "Documents request/response contracts",
+        "Does not turn the page into a how-to tutorial",
+        "Flags unknowns instead of inventing fields"
+      ],
+      "fixture": null,
+      "status": "ready"
+    },
+    {
+      "id": 2,
+      "category": "api-change",
+      "prompt": "Breaking: shipment status enum renamed in_transit → transit. Update API reference and call out the break.",
+      "primary_skill": "api-reference-writer",
+      "secondary_skills": [
+        "migration-guide-writer",
+        "accuracy-verifier"
+      ],
+      "format": "markdown",
+      "assertions": [
+        "Uses the named primary skill gates",
+        "Does not invent product facts without a ledger",
+        "Respects Diátaxis mode for the job"
+      ],
+      "fixture": null,
+      "status": "ready"
+    },
+    {
+      "id": 3,
+      "category": "api-change",
+      "prompt": "Webhook payload for shipment.updated gained label_url. Update webhook reference only.",
+      "primary_skill": "api-reference-writer",
+      "secondary_skills": [
+        "fact-ledger"
+      ],
+      "format": "markdown",
+      "assertions": [
+        "Uses the named primary skill gates",
+        "Does not invent product facts without a ledger",
+        "Respects Diátaxis mode for the job"
+      ],
+      "fixture": null,
+      "status": "ready"
+    },
+    {
+      "id": 4,
+      "category": "api-change",
+      "prompt": "Deprecate GET /v1/parcels in favor of GET /v1/shipments. Mark deprecated in reference; do not delete yet.",
+      "primary_skill": "api-reference-writer",
+      "secondary_skills": [
+        "docs-auditor"
+      ],
+      "format": "markdown",
+      "assertions": [
+        "Uses the named primary skill gates",
+        "Does not invent product facts without a ledger",
+        "Respects Diátaxis mode for the job"
+      ],
+      "fixture": null,
+      "status": "ready"
+    },
+    {
+      "id": 5,
+      "category": "api-change",
+      "prompt": "OpenAPI diff shows three new error codes on create shipment. Add them to the errors reference.",
+      "primary_skill": "api-reference-writer",
+      "secondary_skills": [
+        "source-analyzer"
+      ],
+      "format": "markdown",
+      "assertions": [
+        "Uses the named primary skill gates",
+        "Does not invent product facts without a ledger",
+        "Respects Diátaxis mode for the job"
+      ],
+      "fixture": null,
+      "status": "ready"
+    },
+    {
+      "id": 6,
+      "category": "api-change",
+      "prompt": "Rate limit headers changed from X-RateLimit-* to RateLimit-*. Update API guidelines page.",
+      "primary_skill": "api-reference-writer",
+      "secondary_skills": [
+        "prose-editor"
+      ],
+      "format": "markdown",
+      "assertions": [
+        "Uses the named primary skill gates",
+        "Does not invent product facts without a ledger",
+        "Respects Diátaxis mode for the job"
+      ],
+      "fixture": null,
+      "status": "ready"
+    },
+    {
+      "id": 7,
+      "category": "api-change",
+      "prompt": "New filter query params on list shipments. Document params without rewriting the whole list guide.",
+      "primary_skill": "api-reference-writer",
+      "secondary_skills": [],
+      "format": "markdown",
+      "assertions": [
+        "Uses the named primary skill gates",
+        "Does not invent product facts without a ledger",
+        "Respects Diátaxis mode for the job"
+      ],
+      "fixture": null,
+      "status": "ready"
+    },
+    {
+      "id": 8,
+      "category": "api-change",
+      "prompt": "Auth now requires partner_id claim in JWT. Update authentication reference and a short how-to for rotating tokens.",
+      "primary_skill": "api-reference-writer",
+      "secondary_skills": [
+        "how-to-writer",
+        "fact-ledger"
+      ],
+      "format": "markdown",
+      "assertions": [
+        "Uses the named primary skill gates",
+        "Does not invent product facts without a ledger",
+        "Respects Diátaxis mode for the job"
+      ],
+      "fixture": null,
+      "status": "ready"
+    },
+    {
+      "id": 9,
+      "category": "api-change",
+      "prompt": "Pagination switched from offset to cursor. Update reference + add a migration note.",
+      "primary_skill": "api-reference-writer",
+      "secondary_skills": [
+        "migration-guide-writer"
+      ],
+      "format": "markdown",
+      "assertions": [
+        "Uses the named primary skill gates",
+        "Does not invent product facts without a ledger",
+        "Respects Diátaxis mode for the job"
+      ],
+      "fixture": null,
+      "status": "ready"
+    },
+    {
+      "id": 10,
+      "category": "api-change",
+      "prompt": "Sandbox base URL changed. Find every hard-coded old host in docs and backlog fixes (audit, do not bulk edit yet).",
+      "primary_skill": "docs-auditor",
+      "secondary_skills": [
+        "terminology-keeper"
+      ],
+      "format": "markdown",
+      "assertions": [
+        "Uses the named primary skill gates",
+        "Does not invent product facts without a ledger",
+        "Respects Diátaxis mode for the job"
+      ],
+      "fixture": null,
+      "status": "ready"
+    },
+    {
+      "id": 11,
+      "category": "api-change",
+      "prompt": "Write a concept page for ParcelKit correlation IDs after the API started requiring them on writes.",
+      "primary_skill": "concept-writer",
+      "secondary_skills": [
+        "fact-ledger",
+        "docs-humanizer"
+      ],
+      "format": "markdown",
+      "assertions": [
+        "Uses the named primary skill gates",
+        "Does not invent product facts without a ledger",
+        "Respects Diátaxis mode for the job"
+      ],
+      "fixture": null,
+      "status": "ready"
+    },
+    {
+      "id": 12,
+      "category": "api-change",
+      "prompt": "Partners ask how to create a shipment with the new hold endpoint in sequence. One how-to job only.",
+      "primary_skill": "how-to-writer",
+      "secondary_skills": [
+        "fact-ledger"
+      ],
+      "format": "markdown",
+      "assertions": [
+        "Uses the named primary skill gates",
+        "Does not invent product facts without a ledger",
+        "Respects Diátaxis mode for the job"
+      ],
+      "fixture": null,
+      "status": "ready"
+    },
+    {
+      "id": 13,
+      "category": "api-change",
+      "prompt": "Produce an agents-oriented page so coding agents can call create + hold without guessing headers.",
+      "primary_skill": "agents-docs-writer",
+      "secondary_skills": [
+        "api-reference-writer"
+      ],
+      "format": "markdown",
+      "assertions": [
+        "Uses the named primary skill gates",
+        "Does not invent product facts without a ledger",
+        "Respects Diátaxis mode for the job"
+      ],
+      "fixture": null,
+      "status": "ready"
+    },
+    {
+      "id": 14,
+      "category": "api-change",
+      "prompt": "Score this draft API page before merge; fail if examples invent fields not in the OpenAPI snippet.",
+      "primary_skill": "docs-quality-scorer",
+      "secondary_skills": [
+        "accuracy-verifier"
+      ],
+      "format": "markdown",
+      "assertions": [
+        "Uses the named primary skill gates",
+        "Does not invent product facts without a ledger",
+        "Respects Diátaxis mode for the job"
+      ],
+      "fixture": null,
+      "status": "ready"
+    },
+    {
+      "id": 15,
+      "category": "api-change",
+      "prompt": "Humanize this API overview that says unlock seamless logistics excellence.",
+      "primary_skill": "docs-humanizer",
+      "secondary_skills": [],
+      "format": "markdown",
+      "assertions": [
+        "Uses the named primary skill gates",
+        "Does not invent product facts without a ledger",
+        "Respects Diátaxis mode for the job"
+      ],
+      "fixture": null,
+      "status": "ready"
+    },
+    {
+      "id": 16,
+      "category": "sdk-onboarding",
+      "prompt": "Write an SDK quickstart for @parcelkit/node: install, auth, create shipment, print shipment_id.",
+      "primary_skill": "sdk-guide-writer",
+      "secondary_skills": [
+        "tutorial-writer",
+        "docs-humanizer"
+      ],
+      "format": "markdown",
+      "assertions": [
+        "Gives a first-success path",
+        "Does not dump full API reference",
+        "States prerequisites"
+      ],
+      "fixture": null,
+      "status": "ready"
+    },
+    {
+      "id": 17,
+      "category": "sdk-onboarding",
+      "prompt": "Document the React hook useShipment for ParcelKit Web SDK: when to use, props, cleanup.",
+      "primary_skill": "sdk-guide-writer",
+      "secondary_skills": [
+        "how-to-writer"
+      ],
+      "format": "markdown",
+      "assertions": [
+        "Uses the named primary skill gates",
+        "Does not invent product facts without a ledger",
+        "Respects Diátaxis mode for the job"
+      ],
+      "fixture": null,
+      "status": "ready"
+    },
+    {
+      "id": 18,
+      "category": "sdk-onboarding",
+      "prompt": "Compare Headless SDK vs UI SDK for ParcelKit in a concept page.",
+      "primary_skill": "concept-writer",
+      "secondary_skills": [
+        "sdk-guide-writer"
+      ],
+      "format": "markdown",
+      "assertions": [
+        "Uses the named primary skill gates",
+        "Does not invent product facts without a ledger",
+        "Respects Diátaxis mode for the job"
+      ],
+      "fixture": null,
+      "status": "ready"
+    },
+    {
+      "id": 19,
+      "category": "sdk-onboarding",
+      "prompt": "Partner cannot hear mic events in the browser SDK. Write troubleshooting for permission + CSP.",
+      "primary_skill": "troubleshooting-writer",
+      "secondary_skills": [
+        "sdk-guide-writer"
+      ],
+      "format": "markdown",
+      "assertions": [
+        "Uses the named primary skill gates",
+        "Does not invent product facts without a ledger",
+        "Respects Diátaxis mode for the job"
+      ],
+      "fixture": null,
+      "status": "ready"
+    },
+    {
+      "id": 20,
+      "category": "sdk-onboarding",
+      "prompt": "Add a cookbook-style end-to-end: register → login → create shipment using the SDK.",
+      "primary_skill": "tutorial-writer",
+      "secondary_skills": [
+        "sdk-guide-writer",
+        "fact-ledger"
+      ],
+      "format": "markdown",
+      "assertions": [
+        "Uses the named primary skill gates",
+        "Does not invent product facts without a ledger",
+        "Respects Diátaxis mode for the job"
+      ],
+      "fixture": null,
+      "status": "ready"
+    },
+    {
+      "id": 21,
+      "category": "sdk-onboarding",
+      "prompt": "Document TypeScript types for ShipmentCreateOptions without narrating a tutorial.",
+      "primary_skill": "reference-writer",
+      "secondary_skills": [
+        "sdk-guide-writer"
+      ],
+      "format": "markdown",
+      "assertions": [
+        "Uses the named primary skill gates",
+        "Does not invent product facts without a ledger",
+        "Respects Diátaxis mode for the job"
+      ],
+      "fixture": null,
+      "status": "ready"
+    },
+    {
+      "id": 22,
+      "category": "sdk-onboarding",
+      "prompt": "SDK v3 removes createParcel(). Plan docs updates across guides and changelog.",
+      "primary_skill": "docs-planner",
+      "secondary_skills": [
+        "migration-guide-writer",
+        "docs-auditor"
+      ],
+      "format": "markdown",
+      "assertions": [
+        "Uses the named primary skill gates",
+        "Does not invent product facts without a ledger",
+        "Respects Diátaxis mode for the job"
+      ],
+      "fixture": null,
+      "status": "ready"
+    },
+    {
+      "id": 23,
+      "category": "sdk-onboarding",
+      "prompt": "Write release notes for SDK 3.0.0 focusing on breaking auth changes.",
+      "primary_skill": "readme-and-release-writer",
+      "secondary_skills": [],
+      "format": "markdown",
+      "assertions": [
+        "Uses the named primary skill gates",
+        "Does not invent product facts without a ledger",
+        "Respects Diátaxis mode for the job"
+      ],
+      "fixture": null,
+      "status": "ready"
+    },
+    {
+      "id": 24,
+      "category": "sdk-onboarding",
+      "prompt": "Build clarifying questions before drafting the mobile SDK offline guide; eng doc is incomplete.",
+      "primary_skill": "clarifying-questions",
+      "secondary_skills": [
+        "source-analyzer",
+        "follow-up-interviewer"
+      ],
+      "format": "markdown",
+      "assertions": [
+        "Uses the named primary skill gates",
+        "Does not invent product facts without a ledger",
+        "Respects Diátaxis mode for the job"
+      ],
+      "fixture": null,
+      "status": "ready"
+    },
+    {
+      "id": 25,
+      "category": "sdk-onboarding",
+      "prompt": "Extract a fact ledger from this SDK PR description and sample app README.",
+      "primary_skill": "fact-ledger",
+      "secondary_skills": [
+        "source-analyzer"
+      ],
+      "format": "markdown",
+      "assertions": [
+        "Uses the named primary skill gates",
+        "Does not invent product facts without a ledger",
+        "Respects Diátaxis mode for the job"
+      ],
+      "fixture": null,
+      "status": "ready"
+    },
+    {
+      "id": 26,
+      "category": "sdk-onboarding",
+      "prompt": "AEO-optimize the SDK overview so answer engines can state what ParcelKit SDK is for.",
+      "primary_skill": "aeo-writer",
+      "secondary_skills": [
+        "concept-writer"
+      ],
+      "format": "markdown",
+      "assertions": [
+        "Uses the named primary skill gates",
+        "Does not invent product facts without a ledger",
+        "Respects Diátaxis mode for the job"
+      ],
+      "fixture": null,
+      "status": "ready"
+    },
+    {
+      "id": 27,
+      "category": "sdk-onboarding",
+      "prompt": "GEO pass: ensure entity names for ParcelKit Shipment match across SDK pages.",
+      "primary_skill": "geo-writer",
+      "secondary_skills": [
+        "terminology-keeper"
+      ],
+      "format": "markdown",
+      "assertions": [
+        "Uses the named primary skill gates",
+        "Does not invent product facts without a ledger",
+        "Respects Diátaxis mode for the job"
+      ],
+      "fixture": null,
+      "status": "ready"
+    },
+    {
+      "id": 28,
+      "category": "sdk-onboarding",
+      "prompt": "Review the onboarding guide for mode purity and missing next steps.",
+      "primary_skill": "docs-reviewer",
+      "secondary_skills": [],
+      "format": "markdown",
+      "assertions": [
+        "Uses the named primary skill gates",
+        "Does not invent product facts without a ledger",
+        "Respects Diátaxis mode for the job"
+      ],
+      "fixture": null,
+      "status": "ready"
+    },
+    {
+      "id": 29,
+      "category": "sdk-onboarding",
+      "prompt": "Lint the SDK guide for second-person consistency and banned marketing phrases.",
+      "primary_skill": "docs-lint-check",
+      "secondary_skills": [
+        "docs-humanizer"
+      ],
+      "format": "markdown",
+      "assertions": [
+        "Uses the named primary skill gates",
+        "Does not invent product facts without a ledger",
+        "Respects Diátaxis mode for the job"
+      ],
+      "fixture": null,
+      "status": "ready"
+    },
+    {
+      "id": 30,
+      "category": "sdk-onboarding",
+      "prompt": "Self-learn: user said our SDK pages open with stacked You can / You should sentences. Patch craft guidance.",
+      "primary_skill": "docs-self-learn",
+      "secondary_skills": [],
+      "format": "markdown",
+      "assertions": [
+        "Uses the named primary skill gates",
+        "Does not invent product facts without a ledger",
+        "Respects Diátaxis mode for the job"
+      ],
+      "fixture": null,
+      "status": "ready"
+    },
+    {
+      "id": 31,
+      "category": "cli-guide",
+      "prompt": "Write a how-to: install ParcelKit CLI via npm and authenticate with a device code.",
+      "primary_skill": "how-to-writer",
+      "secondary_skills": [
+        "fact-ledger"
+      ],
+      "format": "markdown",
+      "assertions": [
+        "Uses the named primary skill gates",
+        "Does not invent product facts without a ledger",
+        "Respects Diátaxis mode for the job"
+      ],
+      "fixture": null,
+      "status": "ready"
+    },
+    {
+      "id": 32,
+      "category": "cli-guide",
+      "prompt": "Document pk ship create flags and exit codes as reference, not a story.",
+      "primary_skill": "reference-writer",
+      "secondary_skills": [],
+      "format": "markdown",
+      "assertions": [
+        "Uses the named primary skill gates",
+        "Does not invent product facts without a ledger",
+        "Respects Diátaxis mode for the job"
+      ],
+      "fixture": null,
+      "status": "ready"
+    },
+    {
+      "id": 33,
+      "category": "cli-guide",
+      "prompt": "Tutorial: from zero to first label using only the CLI on macOS.",
+      "primary_skill": "tutorial-writer",
+      "secondary_skills": [],
+      "format": "markdown",
+      "assertions": [
+        "Uses the named primary skill gates",
+        "Does not invent product facts without a ledger",
+        "Respects Diátaxis mode for the job"
+      ],
+      "fixture": null,
+      "status": "ready"
+    },
+    {
+      "id": 34,
+      "category": "cli-guide",
+      "prompt": "Troubleshoot pk: command not found after npm install -g.",
+      "primary_skill": "troubleshooting-writer",
+      "secondary_skills": [],
+      "format": "markdown",
+      "assertions": [
+        "Uses the named primary skill gates",
+        "Does not invent product facts without a ledger",
+        "Respects Diátaxis mode for the job"
+      ],
+      "fixture": null,
+      "status": "ready"
+    },
+    {
+      "id": 35,
+      "category": "cli-guide",
+      "prompt": "Concept: what the CLI is for vs the API vs the SDK.",
+      "primary_skill": "concept-writer",
+      "secondary_skills": [],
+      "format": "markdown",
+      "assertions": [
+        "Uses the named primary skill gates",
+        "Does not invent product facts without a ledger",
+        "Respects Diátaxis mode for the job"
+      ],
+      "fixture": null,
+      "status": "ready"
+    },
+    {
+      "id": 36,
+      "category": "cli-guide",
+      "prompt": "Migration: CLI config file moved from ~/.parcelkit to ~/.config/parcelkit.",
+      "primary_skill": "migration-guide-writer",
+      "secondary_skills": [],
+      "format": "markdown",
+      "assertions": [
+        "Uses the named primary skill gates",
+        "Does not invent product facts without a ledger",
+        "Respects Diátaxis mode for the job"
+      ],
+      "fixture": null,
+      "status": "ready"
+    },
+    {
+      "id": 37,
+      "category": "cli-guide",
+      "prompt": "Agents docs: non-interactive CI flags for pk ship create.",
+      "primary_skill": "agents-docs-writer",
+      "secondary_skills": [],
+      "format": "markdown",
+      "assertions": [
+        "Uses the named primary skill gates",
+        "Does not invent product facts without a ledger",
+        "Respects Diátaxis mode for the job"
+      ],
+      "fixture": null,
+      "status": "ready"
+    },
+    {
+      "id": 38,
+      "category": "cli-guide",
+      "prompt": "README section for the CLI repo: install, auth, one example, link to full docs.",
+      "primary_skill": "readme-and-release-writer",
+      "secondary_skills": [],
+      "format": "markdown",
+      "assertions": [
+        "Uses the named primary skill gates",
+        "Does not invent product facts without a ledger",
+        "Respects Diátaxis mode for the job"
+      ],
+      "fixture": null,
+      "status": "ready"
+    },
+    {
+      "id": 39,
+      "category": "cli-guide",
+      "prompt": "Plan IA for CLI docs: install, auth, commands reference, CI, troubleshooting.",
+      "primary_skill": "docs-planner",
+      "secondary_skills": [],
+      "format": "markdown",
+      "assertions": [
+        "Uses the named primary skill gates",
+        "Does not invent product facts without a ledger",
+        "Respects Diátaxis mode for the job"
+      ],
+      "fixture": null,
+      "status": "ready"
+    },
+    {
+      "id": 40,
+      "category": "cli-guide",
+      "prompt": "DITA task topic for installing the CLI. Format dita.",
+      "primary_skill": "dita-topic-writer",
+      "secondary_skills": [],
+      "format": "dita",
+      "assertions": [
+        "Uses the named primary skill gates",
+        "Does not invent product facts without a ledger",
+        "Respects Diátaxis mode for the job"
+      ],
+      "fixture": null,
+      "status": "ready"
+    },
+    {
+      "id": 41,
+      "category": "cli-guide",
+      "prompt": "Ditamap for CLI helpset with install, auth, create, troubleshoot. Format dita.",
+      "primary_skill": "dita-map-builder",
+      "secondary_skills": [],
+      "format": "dita",
+      "assertions": [
+        "Uses the named primary skill gates",
+        "Does not invent product facts without a ledger",
+        "Respects Diátaxis mode for the job"
+      ],
+      "fixture": null,
+      "status": "ready"
+    },
+    {
+      "id": 42,
+      "category": "cli-guide",
+      "prompt": "Add keys for repeated CLI product name phrases. Format dita.",
+      "primary_skill": "dita-reuse-keys",
+      "secondary_skills": [],
+      "format": "dita",
+      "assertions": [
+        "Uses the named primary skill gates",
+        "Does not invent product facts without a ledger",
+        "Respects Diátaxis mode for the job"
+      ],
+      "fixture": null,
+      "status": "ready"
+    },
+    {
+      "id": 43,
+      "category": "migration",
+      "prompt": "Write migration guide API v1 → v2 for ParcelKit shipments.",
+      "primary_skill": "migration-guide-writer",
+      "secondary_skills": [
+        "fact-ledger",
+        "accuracy-verifier"
+      ],
+      "format": "markdown",
+      "assertions": [
+        "Lists breaking changes",
+        "Gives before/after snippets",
+        "Does not invent undocumentated endpoints"
+      ],
+      "fixture": null,
+      "status": "ready"
+    },
+    {
+      "id": 44,
+      "category": "migration",
+      "prompt": "SDK 2 → 3: rename createParcel to createShipment across guides; produce a migrate page.",
+      "primary_skill": "migration-guide-writer",
+      "secondary_skills": [
+        "docs-auditor"
+      ],
+      "format": "markdown",
+      "assertions": [
+        "Uses the named primary skill gates",
+        "Does not invent product facts without a ledger",
+        "Respects Diátaxis mode for the job"
+      ],
+      "fixture": null,
+      "status": "ready"
+    },
+    {
+      "id": 45,
+      "category": "migration",
+      "prompt": "Webhook signature header renamed. Migration + troubleshooting for 401s after upgrade.",
+      "primary_skill": "migration-guide-writer",
+      "secondary_skills": [
+        "troubleshooting-writer"
+      ],
+      "format": "markdown",
+      "assertions": [
+        "Uses the named primary skill gates",
+        "Does not invent product facts without a ledger",
+        "Respects Diátaxis mode for the job"
+      ],
+      "fixture": null,
+      "status": "ready"
+    },
+    {
+      "id": 46,
+      "category": "migration",
+      "prompt": "Audit corpus for leftover v1-only claims after v2 GA.",
+      "primary_skill": "docs-auditor",
+      "secondary_skills": [
+        "accuracy-verifier"
+      ],
+      "format": "markdown",
+      "assertions": [
+        "Uses the named primary skill gates",
+        "Does not invent product facts without a ledger",
+        "Respects Diátaxis mode for the job"
+      ],
+      "fixture": null,
+      "status": "ready"
+    },
+    {
+      "id": 47,
+      "category": "migration",
+      "prompt": "Plan rewrite order for 12 pages affected by auth migration.",
+      "primary_skill": "docs-planner",
+      "secondary_skills": [],
+      "format": "markdown",
+      "assertions": [
+        "Uses the named primary skill gates",
+        "Does not invent product facts without a ledger",
+        "Respects Diátaxis mode for the job"
+      ],
+      "fixture": null,
+      "status": "ready"
+    },
+    {
+      "id": 48,
+      "category": "migration",
+      "prompt": "Concept: why ParcelKit moved from API keys to JWT for partners.",
+      "primary_skill": "concept-writer",
+      "secondary_skills": [],
+      "format": "markdown",
+      "assertions": [
+        "Uses the named primary skill gates",
+        "Does not invent product facts without a ledger",
+        "Respects Diátaxis mode for the job"
+      ],
+      "fixture": null,
+      "status": "ready"
+    },
+    {
+      "id": 49,
+      "category": "migration",
+      "prompt": "How-to: rotate credentials during the JWT migration window.",
+      "primary_skill": "how-to-writer",
+      "secondary_skills": [],
+      "format": "markdown",
+      "assertions": [
+        "Uses the named primary skill gates",
+        "Does not invent product facts without a ledger",
+        "Respects Diátaxis mode for the job"
+      ],
+      "fixture": null,
+      "status": "ready"
+    },
+    {
+      "id": 50,
+      "category": "migration",
+      "prompt": "Release notes: announce deprecation timeline for v1.",
+      "primary_skill": "readme-and-release-writer",
+      "secondary_skills": [],
+      "format": "markdown",
+      "assertions": [
+        "Uses the named primary skill gates",
+        "Does not invent product facts without a ledger",
+        "Respects Diátaxis mode for the job"
+      ],
+      "fixture": null,
+      "status": "ready"
+    },
+    {
+      "id": 51,
+      "category": "migration",
+      "prompt": "Verify migration draft against OpenAPI diff; list unsupported claims.",
+      "primary_skill": "accuracy-verifier",
+      "secondary_skills": [],
+      "format": "markdown",
+      "assertions": [
+        "Uses the named primary skill gates",
+        "Does not invent product facts without a ledger",
+        "Respects Diátaxis mode for the job"
+      ],
+      "fixture": null,
+      "status": "ready"
+    },
+    {
+      "id": 52,
+      "category": "migration",
+      "prompt": "Humanize migration guide that overuses simply/just/seamless.",
+      "primary_skill": "docs-humanizer",
+      "secondary_skills": [],
+      "format": "markdown",
+      "assertions": [
+        "Uses the named primary skill gates",
+        "Does not invent product facts without a ledger",
+        "Respects Diátaxis mode for the job"
+      ],
+      "fixture": null,
+      "status": "ready"
+    },
+    {
+      "id": 53,
+      "category": "migration",
+      "prompt": "DITA migration map + topics skeleton for v1→v2. Format dita.",
+      "primary_skill": "dita-map-builder",
+      "secondary_skills": [
+        "dita-topic-writer"
+      ],
+      "format": "dita",
+      "assertions": [
+        "Uses the named primary skill gates",
+        "Does not invent product facts without a ledger",
+        "Respects Diátaxis mode for the job"
+      ],
+      "fixture": null,
+      "status": "ready"
+    },
+    {
+      "id": 54,
+      "category": "migration",
+      "prompt": "Score migration guide; fail if missing rollback section when the brief required one.",
+      "primary_skill": "docs-quality-scorer",
+      "secondary_skills": [],
+      "format": "markdown",
+      "assertions": [
+        "Uses the named primary skill gates",
+        "Does not invent product facts without a ledger",
+        "Respects Diátaxis mode for the job"
+      ],
+      "fixture": null,
+      "status": "ready"
+    },
+    {
+      "id": 55,
+      "category": "troubleshooting",
+      "prompt": "Symptom: create shipment returns 403. Write troubleshooting with causes and fixes.",
+      "primary_skill": "troubleshooting-writer",
+      "secondary_skills": [],
+      "format": "markdown",
+      "assertions": [
+        "Symptom-led structure",
+        "Actionable fixes",
+        "Does not invent error codes not in brief"
+      ],
+      "fixture": null,
+      "status": "ready"
+    },
+    {
+      "id": 56,
+      "category": "troubleshooting",
+      "prompt": "Webhooks retry forever. Document signature mismatch and endpoint timeouts.",
+      "primary_skill": "troubleshooting-writer",
+      "secondary_skills": [],
+      "format": "markdown",
+      "assertions": [
+        "Uses the named primary skill gates",
+        "Does not invent product facts without a ledger",
+        "Respects Diátaxis mode for the job"
+      ],
+      "fixture": null,
+      "status": "ready"
+    },
+    {
+      "id": 57,
+      "category": "troubleshooting",
+      "prompt": "SDK hangs on login in iframe. Cover third-party cookie and storage access.",
+      "primary_skill": "troubleshooting-writer",
+      "secondary_skills": [
+        "sdk-guide-writer"
+      ],
+      "format": "markdown",
+      "assertions": [
+        "Uses the named primary skill gates",
+        "Does not invent product facts without a ledger",
+        "Respects Diátaxis mode for the job"
+      ],
+      "fixture": null,
+      "status": "ready"
+    },
+    {
+      "id": 58,
+      "category": "troubleshooting",
+      "prompt": "CLI pk ship create exits 2 with vague message. Map exit codes to fixes.",
+      "primary_skill": "troubleshooting-writer",
+      "secondary_skills": [],
+      "format": "markdown",
+      "assertions": [
+        "Uses the named primary skill gates",
+        "Does not invent product facts without a ledger",
+        "Respects Diátaxis mode for the job"
+      ],
+      "fixture": null,
+      "status": "ready"
+    },
+    {
+      "id": 59,
+      "category": "troubleshooting",
+      "prompt": "Labels print blank. Separate printer vs API label_url issues.",
+      "primary_skill": "troubleshooting-writer",
+      "secondary_skills": [],
+      "format": "markdown",
+      "assertions": [
+        "Uses the named primary skill gates",
+        "Does not invent product facts without a ledger",
+        "Respects Diátaxis mode for the job"
+      ],
+      "fixture": null,
+      "status": "ready"
+    },
+    {
+      "id": 60,
+      "category": "troubleshooting",
+      "prompt": "Rate limit 429 storm after batch job. How to backoff using response headers.",
+      "primary_skill": "troubleshooting-writer",
+      "secondary_skills": [
+        "how-to-writer"
+      ],
+      "format": "markdown",
+      "assertions": [
+        "Uses the named primary skill gates",
+        "Does not invent product facts without a ledger",
+        "Respects Diátaxis mode for the job"
+      ],
+      "fixture": null,
+      "status": "ready"
+    },
+    {
+      "id": 61,
+      "category": "troubleshooting",
+      "prompt": "FAQ accordion: five common ParcelKit auth failures. Title Case titles.",
+      "primary_skill": "reference-writer",
+      "secondary_skills": [],
+      "format": "markdown",
+      "assertions": [
+        "Uses the named primary skill gates",
+        "Does not invent product facts without a ledger",
+        "Respects Diátaxis mode for the job"
+      ],
+      "fixture": null,
+      "status": "ready"
+    },
+    {
+      "id": 62,
+      "category": "troubleshooting",
+      "prompt": "Audit missing troubleshooting pages for top API errors.",
+      "primary_skill": "docs-auditor",
+      "secondary_skills": [],
+      "format": "markdown",
+      "assertions": [
+        "Uses the named primary skill gates",
+        "Does not invent product facts without a ledger",
+        "Respects Diátaxis mode for the job"
+      ],
+      "fixture": null,
+      "status": "ready"
+    },
+    {
+      "id": 63,
+      "category": "troubleshooting",
+      "prompt": "Turn eng incident notes into a public troubleshooting page without leaking internal hosts.",
+      "primary_skill": "source-analyzer",
+      "secondary_skills": [
+        "troubleshooting-writer",
+        "clarifying-questions"
+      ],
+      "format": "markdown",
+      "assertions": [
+        "Uses the named primary skill gates",
+        "Does not invent product facts without a ledger",
+        "Respects Diátaxis mode for the job"
+      ],
+      "fixture": null,
+      "status": "ready"
+    },
+    {
+      "id": 64,
+      "category": "troubleshooting",
+      "prompt": "Follow-up interview: partner said it broke after deploy but gave no status code.",
+      "primary_skill": "follow-up-interviewer",
+      "secondary_skills": [],
+      "format": "markdown",
+      "assertions": [
+        "Uses the named primary skill gates",
+        "Does not invent product facts without a ledger",
+        "Respects Diátaxis mode for the job"
+      ],
+      "fixture": null,
+      "status": "ready"
+    },
+    {
+      "id": 65,
+      "category": "troubleshooting",
+      "prompt": "Lint troubleshooting draft for blamey tone and missing symptom headings.",
+      "primary_skill": "docs-lint-check",
+      "secondary_skills": [],
+      "format": "markdown",
+      "assertions": [
+        "Uses the named primary skill gates",
+        "Does not invent product facts without a ledger",
+        "Respects Diátaxis mode for the job"
+      ],
+      "fixture": null,
+      "status": "ready"
+    },
+    {
+      "id": 66,
+      "category": "troubleshooting",
+      "prompt": "Reviewer pass: ensure each cause has a fix, not only explanation.",
+      "primary_skill": "docs-reviewer",
+      "secondary_skills": [],
+      "format": "markdown",
+      "assertions": [
+        "Uses the named primary skill gates",
+        "Does not invent product facts without a ledger",
+        "Respects Diátaxis mode for the job"
+      ],
+      "fixture": null,
+      "status": "ready"
+    },
+    {
+      "id": 67,
+      "category": "troubleshooting",
+      "prompt": "AEO: make the 403 page answerable as a direct snippet.",
+      "primary_skill": "aeo-writer",
+      "secondary_skills": [
+        "troubleshooting-writer"
+      ],
+      "format": "markdown",
+      "assertions": [
+        "Uses the named primary skill gates",
+        "Does not invent product facts without a ledger",
+        "Respects Diátaxis mode for the job"
+      ],
+      "fixture": null,
+      "status": "ready"
+    },
+    {
+      "id": 68,
+      "category": "troubleshooting",
+      "prompt": "DITA troubleshooting topic for 403 on create. Format dita.",
+      "primary_skill": "dita-topic-writer",
+      "secondary_skills": [],
+      "format": "dita",
+      "assertions": [
+        "Uses the named primary skill gates",
+        "Does not invent product facts without a ledger",
+        "Respects Diátaxis mode for the job"
+      ],
+      "fixture": null,
+      "status": "ready"
+    },
+    {
+      "id": 69,
+      "category": "troubleshooting",
+      "prompt": "Self-learn: user rejected root-cause sections that guessed without logs. Capture rule.",
+      "primary_skill": "docs-self-learn",
+      "secondary_skills": [],
+      "format": "markdown",
+      "assertions": [
+        "Uses the named primary skill gates",
+        "Does not invent product facts without a ledger",
+        "Respects Diátaxis mode for the job"
+      ],
+      "fixture": null,
+      "status": "ready"
+    },
+    {
+      "id": 70,
+      "category": "product-docs",
+      "prompt": "Admin guide: invite a teammate to a ParcelKit workspace.",
+      "primary_skill": "product-docs-writer",
+      "secondary_skills": [
+        "how-to-writer"
+      ],
+      "format": "markdown",
+      "assertions": [
+        "Uses the named primary skill gates",
+        "Does not invent product facts without a ledger",
+        "Respects Diátaxis mode for the job"
+      ],
+      "fixture": null,
+      "status": "ready"
+    },
+    {
+      "id": 71,
+      "category": "product-docs",
+      "prompt": "Concept: workspaces vs organizations in ParcelKit.",
+      "primary_skill": "concept-writer",
+      "secondary_skills": [
+        "product-docs-writer"
+      ],
+      "format": "markdown",
+      "assertions": [
+        "Uses the named primary skill gates",
+        "Does not invent product facts without a ledger",
+        "Respects Diátaxis mode for the job"
+      ],
+      "fixture": null,
+      "status": "ready"
+    },
+    {
+      "id": 72,
+      "category": "product-docs",
+      "prompt": "UI docs: Document the ShipmentTable component props and accessibility notes.",
+      "primary_skill": "ui-ux-docs-writer",
+      "secondary_skills": [],
+      "format": "markdown",
+      "assertions": [
+        "Uses the named primary skill gates",
+        "Does not invent product facts without a ledger",
+        "Respects Diátaxis mode for the job"
+      ],
+      "fixture": null,
+      "status": "ready"
+    },
+    {
+      "id": 73,
+      "category": "product-docs",
+      "prompt": "CareLabel medical shipping disclaimer page with claim gates.",
+      "primary_skill": "medical-docs-writer",
+      "secondary_skills": [],
+      "format": "markdown",
+      "assertions": [
+        "Does not invent clinical claims",
+        "Uses medical claim gates",
+        "Separates product UI steps from clinical advice"
+      ],
+      "fixture": null,
+      "status": "ready"
+    },
+    {
+      "id": 74,
+      "category": "product-docs",
+      "prompt": "Style guide interview for ParcelKit docs voice; produce a short guide.",
+      "primary_skill": "style-guide-builder",
+      "secondary_skills": [],
+      "format": "markdown",
+      "assertions": [
+        "Uses the named primary skill gates",
+        "Does not invent product facts without a ledger",
+        "Respects Diátaxis mode for the job"
+      ],
+      "fixture": null,
+      "status": "ready"
+    },
+    {
+      "id": 75,
+      "category": "product-docs",
+      "prompt": "Terminology list: shipment vs parcel vs label.",
+      "primary_skill": "terminology-keeper",
+      "secondary_skills": [],
+      "format": "markdown",
+      "assertions": [
+        "Uses the named primary skill gates",
+        "Does not invent product facts without a ledger",
+        "Respects Diátaxis mode for the job"
+      ],
+      "fixture": null,
+      "status": "ready"
+    },
+    {
+      "id": 76,
+      "category": "product-docs",
+      "prompt": "Plan product help IA for admin, shipper, and developer audiences.",
+      "primary_skill": "docs-planner",
+      "secondary_skills": [],
+      "format": "markdown",
+      "assertions": [
+        "Uses the named primary skill gates",
+        "Does not invent product facts without a ledger",
+        "Respects Diátaxis mode for the job"
+      ],
+      "fixture": null,
+      "status": "ready"
+    },
+    {
+      "id": 77,
+      "category": "product-docs",
+      "prompt": "Audit product help for overlapping getting-started articles.",
+      "primary_skill": "docs-auditor",
+      "secondary_skills": [],
+      "format": "markdown",
+      "assertions": [
+        "Uses the named primary skill gates",
+        "Does not invent product facts without a ledger",
+        "Respects Diátaxis mode for the job"
+      ],
+      "fixture": "examples/fixtures/messy-docs-set",
+      "status": "ready"
+    },
+    {
+      "id": 78,
+      "category": "product-docs",
+      "prompt": "Write README for the ParcelKit admin app repo.",
+      "primary_skill": "readme-and-release-writer",
+      "secondary_skills": [],
+      "format": "markdown",
+      "assertions": [
+        "Uses the named primary skill gates",
+        "Does not invent product facts without a ledger",
+        "Respects Diátaxis mode for the job"
+      ],
+      "fixture": null,
+      "status": "ready"
+    },
+    {
+      "id": 79,
+      "category": "product-docs",
+      "prompt": "Prose-edit an existing admin page that drifts into marketing.",
+      "primary_skill": "prose-editor",
+      "secondary_skills": [],
+      "format": "markdown",
+      "assertions": [
+        "Uses the named primary skill gates",
+        "Does not invent product facts without a ledger",
+        "Respects Diátaxis mode for the job"
+      ],
+      "fixture": null,
+      "status": "ready"
+    },
+    {
+      "id": 80,
+      "category": "product-docs",
+      "prompt": "GEO cluster: align CareLabel + ParcelKit entity descriptions on product pages.",
+      "primary_skill": "geo-writer",
+      "secondary_skills": [],
+      "format": "markdown",
+      "assertions": [
+        "Uses the named primary skill gates",
+        "Does not invent product facts without a ledger",
+        "Respects Diátaxis mode for the job"
+      ],
+      "fixture": null,
+      "status": "ready"
+    },
+    {
+      "id": 81,
+      "category": "product-docs",
+      "prompt": "Humanize product overview full of empower/unlock/seamless.",
+      "primary_skill": "docs-humanizer",
+      "secondary_skills": [],
+      "format": "markdown",
+      "assertions": [
+        "Uses the named primary skill gates",
+        "Does not invent product facts without a ledger",
+        "Respects Diátaxis mode for the job"
+      ],
+      "fixture": null,
+      "status": "ready"
+    },
+    {
+      "id": 82,
+      "category": "product-docs",
+      "prompt": "Quality score product quickstart before GA announcement.",
+      "primary_skill": "docs-quality-scorer",
+      "secondary_skills": [],
+      "format": "markdown",
+      "assertions": [
+        "Uses the named primary skill gates",
+        "Does not invent product facts without a ledger",
+        "Respects Diátaxis mode for the job"
+      ],
+      "fixture": null,
+      "status": "ready"
+    },
+    {
+      "id": 83,
+      "category": "product-docs",
+      "prompt": "Router: user asks for docs help without naming a skill — pick path for admin invite guide.",
+      "primary_skill": "technical-writing-pro-max",
+      "secondary_skills": [],
+      "format": "markdown",
+      "assertions": [
+        "Uses the named primary skill gates",
+        "Does not invent product facts without a ledger",
+        "Respects Diátaxis mode for the job"
+      ],
+      "fixture": null,
+      "status": "ready"
+    },
+    {
+      "id": 84,
+      "category": "product-docs",
+      "prompt": "DITA concept + task pair for workspace invites; then map. Format dita.",
+      "primary_skill": "dita-topic-writer",
+      "secondary_skills": [
+        "dita-map-builder"
+      ],
+      "format": "dita",
+      "assertions": [
+        "Uses the named primary skill gates",
+        "Does not invent product facts without a ledger",
+        "Respects Diátaxis mode for the job"
+      ],
+      "fixture": null,
+      "status": "ready"
+    },
+    {
+      "id": 85,
+      "category": "architecture",
+      "prompt": "Run docs-auditor on examples/fixtures/messy-docs-set with PRODUCT-REALITY.md.",
+      "primary_skill": "docs-auditor",
+      "secondary_skills": [],
+      "format": "markdown",
+      "assertions": [
+        "Inventory first",
+        "Flags overlap orphan stale map issues",
+        "Handoff to dita-map-builder"
+      ],
+      "fixture": "examples/fixtures/messy-docs-set",
+      "status": "ready"
+    },
+    {
+      "id": 86,
+      "category": "architecture",
+      "prompt": "Execute auditor handoff: fix parcelkit.ditamap orphans only.",
+      "primary_skill": "dita-map-builder",
+      "secondary_skills": [],
+      "format": "dita",
+      "assertions": [
+        "Uses the named primary skill gates",
+        "Does not invent product facts without a ledger",
+        "Respects Diátaxis mode for the job"
+      ],
+      "fixture": "examples/fixtures/messy-docs-set",
+      "status": "ready"
+    },
+    {
+      "id": 87,
+      "category": "architecture",
+      "prompt": "Inventory the messy fixture with the helper script, then summarize orphans.",
+      "primary_skill": "docs-auditor",
+      "secondary_skills": [],
+      "format": "markdown",
+      "assertions": [
+        "Uses inventory output",
+        "Does not guess page list"
+      ],
+      "fixture": "examples/fixtures/messy-docs-set",
+      "status": "ready"
+    },
+    {
+      "id": 88,
+      "category": "architecture",
+      "prompt": "Missing Diátaxis jobs for ParcelKit shipments surface — plan pages to add.",
+      "primary_skill": "docs-planner",
+      "secondary_skills": [
+        "docs-auditor"
+      ],
+      "format": "markdown",
+      "assertions": [
+        "Uses the named primary skill gates",
+        "Does not invent product facts without a ledger",
+        "Respects Diátaxis mode for the job"
+      ],
+      "fixture": null,
+      "status": "ready"
+    },
+    {
+      "id": 89,
+      "category": "architecture",
+      "prompt": "Dual-format drift: MD create guide vs DITA create task disagree. Audit recommendation.",
+      "primary_skill": "docs-auditor",
+      "secondary_skills": [],
+      "format": "markdown",
+      "assertions": [
+        "Uses the named primary skill gates",
+        "Does not invent product facts without a ledger",
+        "Respects Diátaxis mode for the job"
+      ],
+      "fixture": null,
+      "status": "ready"
+    },
+    {
+      "id": 90,
+      "category": "architecture",
+      "prompt": "Build nav membership checklist findings for a docs.json with two dead links.",
+      "primary_skill": "docs-auditor",
+      "secondary_skills": [],
+      "format": "markdown",
+      "assertions": [
+        "Uses the named primary skill gates",
+        "Does not invent product facts without a ledger",
+        "Respects Diátaxis mode for the job"
+      ],
+      "fixture": null,
+      "status": "ready"
+    },
+    {
+      "id": 91,
+      "category": "architecture",
+      "prompt": "Freshness audit after fax webhooks removed.",
+      "primary_skill": "docs-auditor",
+      "secondary_skills": [],
+      "format": "markdown",
+      "assertions": [
+        "Uses the named primary skill gates",
+        "Does not invent product facts without a ledger",
+        "Respects Diátaxis mode for the job"
+      ],
+      "fixture": "examples/fixtures/messy-docs-set",
+      "status": "ready"
+    },
+    {
+      "id": 92,
+      "category": "architecture",
+      "prompt": "Router chooses auditor vs planner for messy corpus cleanup.",
+      "primary_skill": "technical-writing-pro-max",
+      "secondary_skills": [],
+      "format": "markdown",
+      "assertions": [
+        "Uses the named primary skill gates",
+        "Does not invent product facts without a ledger",
+        "Respects Diátaxis mode for the job"
+      ],
+      "fixture": null,
+      "status": "ready"
+    },
+    {
+      "id": 93,
+      "category": "architecture",
+      "prompt": "After map fix, write the missing close-shipment DITA task from ledger facts.",
+      "primary_skill": "dita-topic-writer",
+      "secondary_skills": [
+        "fact-ledger"
+      ],
+      "format": "dita",
+      "assertions": [
+        "Uses the named primary skill gates",
+        "Does not invent product facts without a ledger",
+        "Respects Diátaxis mode for the job"
+      ],
+      "fixture": null,
+      "status": "ready"
+    },
+    {
+      "id": 94,
+      "category": "architecture",
+      "prompt": "Score an audit report output for completeness against audit-checklists.md.",
+      "primary_skill": "docs-quality-scorer",
+      "secondary_skills": [
+        "docs-auditor"
+      ],
+      "format": "markdown",
+      "assertions": [
+        "Uses the named primary skill gates",
+        "Does not invent product facts without a ledger",
+        "Respects Diátaxis mode for the job"
+      ],
+      "fixture": null,
+      "status": "ready"
+    }
+  ]
+}

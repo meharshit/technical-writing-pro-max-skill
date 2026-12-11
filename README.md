@@ -1,6 +1,6 @@
 # Technical Writing Pro Max
 
-[![Release](https://img.shields.io/badge/release-v0.1.2-blue)](./package.json)
+[![Release](https://img.shields.io/badge/release-v0.1.3-blue)](./package.json)
 [![Skills](https://img.shields.io/badge/skills-34-brightgreen)](./skills)
 [![DITA](https://img.shields.io/badge/DITA%20%2F%20XML-ready-orange)](#skill-categories)
 [![License](https://img.shields.io/badge/license-MIT-brightgreen)](./LICENSE)
@@ -14,6 +14,17 @@ A collection of AI agent skills for technical writers. Built for docs engineers,
 
 Run into a problem or have a question? [Open an issue](https://github.com/meharshit/technical-writing-pro-max-skill/issues).
 
+### Casual vs serious work
+
+The pack is strong for **structured** docs work. It is **not** meant to run the full pipeline for every typo.
+
+| Job | Use |
+| --- | --- |
+| Update a README, one changelog line, one endpoint, fix a section | **Light path** — name one skill (or let the router pick light) → writer → short humanizer |
+| PRD → new surface, migrations, medical claims, corpus cleanup | **Full path** — research → ledger → plan → writer → ship gates |
+
+Invoke a skill directly when you already know it (`Use readme-and-release-writer…`). See [AGENTS.md](./AGENTS.md) for the light/full table.
+
 ---
 
 ## What are Skills?
@@ -22,9 +33,13 @@ Skills are folders with a `SKILL.md` file that give AI agents specialized workfl
 
 ## How Skills Work Together
 
-All **34 skills** fit one pipeline. The agent should not jump straight to drafting. Solid arrows are the default path. Dotted arrows are optional loops.
+All **34 skills** can join one **full** pipeline for serious jobs. **Do not** run every box for a README tweak — the router should choose **light** first.
 
-1. **Route** — `technical-writing-pro-max` picks reader job, domain, stage, and format (`markdown` or `dita`).
+**Light (default for small jobs):** route → one writer → short `docs-humanizer`.
+
+**Full (when the diagram below matters):**
+
+1. **Route** — `technical-writing-pro-max` picks light vs full, reader job, domain, stage, and format (`markdown` or `dita`).
 2. **Research** — sources → questions → follow-ups → fact ledger.
 3. **Plan** — style guide + terminology → page list (`docs-planner`). Optional: `docs-auditor` when the corpus is messy.
 4. **Write** — pick **one** writer path (Diátaxis, domain, discoverability, or `prose-editor` for an existing page). If format is `dita`, deepen with the DITA trio.
@@ -101,7 +116,7 @@ flowchart TB
   learn -.-> pick
 ```
 
-How to read the write fan-out: the planner chooses **one** skill for the job (for example `concept-writer` or `sdk-guide-writer`), not every writer at once. DITA deepen runs only when format is `dita`. `prose-editor` is for tightening an existing page. `docs-auditor` and `docs-self-learn` are optional loops.
+How to read the write fan-out: this diagram is the **full** path. For casual README / one-page edits, skip straight to one writer. When you do use the full path, the planner chooses **one** writer skill (for example `concept-writer` or `sdk-guide-writer`), not every writer at once. DITA deepen runs only when format is `dita`. `prose-editor` is for tightening an existing page. `docs-auditor` and `docs-self-learn` are optional loops.
 
 Full routing table: [AGENTS.md](./AGENTS.md). Format rules: [docs/AUTHORING-FORMATS.md](./docs/AUTHORING-FORMATS.md).
 
@@ -120,10 +135,10 @@ That table is the handoff map so the agent does not skip research or ship AI-sou
 ### Rules that never bend
 
 1. Do not invent product or clinical behavior.
-2. If something important is unknown, ask. Do not draft over the hole.
+2. If something important is unknown, ask (or `[TODO]`). Do not draft over the hole — and do not expand a light job into a ten-skill tour unless you need to.
 3. Behavior that exists only in an open PR is **proposed**, not generally available.
 4. Every skill works with **Markdown and DITA**. Ask or detect which one (`markdown` | `dita`). Skills do not all emit `.dita` every time — they must all know both.
-5. Every draft finishes with `docs-humanizer`. For DITA, change text only — do not break XML tags.
+5. Drafts get a `docs-humanizer` pass (keep it short on the light path). For DITA, change text only — do not break XML tags. Full scorer/reviewer gates are for the full path.
 
 ---
 
@@ -406,6 +421,15 @@ When no project style guide exists, writers follow Google developer style, Micro
 | [`examples/smoke/sample-prd.md`](./examples/smoke/sample-prd.md) | `source-analyzer` → `clarifying-questions` |
 | [`examples/smoke/sloppy-draft.md`](./examples/smoke/sloppy-draft.md) | `docs-humanizer` |
 | [`examples/smoke/sloppy-draft.humanized.md`](./examples/smoke/sloppy-draft.humanized.md) | Expected rewrite |
+| [`examples/fixtures/messy-docs-set/`](./examples/fixtures/messy-docs-set/) | `docs-auditor` → `dita-map-builder` handoff |
+
+Corpus inventory (paths/titles, nav + ditamap membership):
+
+```bash
+npm run inventory -- examples/fixtures/messy-docs-set --md
+```
+
+Real-world benchmark suite (90 scenarios across API, SDK, CLI, migration, troubleshooting, product, architecture): [`evals/benchmarks/README.md`](./evals/benchmarks/README.md).
 
 ---
 

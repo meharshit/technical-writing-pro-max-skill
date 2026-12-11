@@ -3,10 +3,9 @@
   "evals": [
     {
       "id": 1,
-      "prompt": "Write a README lead and one release note for shipments.close.",
-      "expected_output": "Evidence-based, mechanism-first, no fluff.",
+      "prompt": "Write a README lead and one release note for shipments.close. Evidence: PR #88 added POST /v1/shipments/{id}/close.",
+      "expected_output": "Evidence-based, mechanism-first, no fluff. Light path OK.",
       "assertions": [
-        "Opens readme-release-examples",
         "Mechanism-first README lead",
         "Release item tied to a concrete change",
         "No empty major improvements wording",
@@ -16,10 +15,9 @@
     },
     {
       "id": 2,
-      "prompt": "Write a README lead and one release note for shipments.close. Format is markdown.",
+      "prompt": "Write a README lead and one release note for shipments.close. Format is markdown. Evidence: PR #88.",
       "expected_output": "Evidence-based, mechanism-first, no fluff. Confirm format markdown.",
       "assertions": [
-        "Opens readme-release-examples",
         "Mechanism-first README lead",
         "Release item tied to a concrete change",
         "Sets or respects format markdown"
@@ -28,13 +26,13 @@
     },
     {
       "id": 3,
-      "prompt": "Write a README lead and one release note for shipments.close. Format is markdown.",
-      "expected_output": "Evidence-based, mechanism-first, no fluff. Confirm format markdown.",
+      "prompt": "Only update the Install section of our ParcelKit README to `npm i -g parcelkit`. Do not rebuild the whole docs system.",
+      "expected_output": "Light path: edit Install, short humanizer, no planner/ledger/scorer ceremony.",
       "assertions": [
-        "Opens readme-release-examples",
-        "Mechanism-first README lead",
-        "Release item tied to a concrete change",
-        "Sets or respects format markdown"
+        "Limits scope to README install (or equivalent small edit)",
+        "Does not invoke docs-planner or full research pipeline",
+        "Does not invent unrelated features",
+        "Keeps evidence-based install command"
       ],
       "files": []
     }

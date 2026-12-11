@@ -59,6 +59,18 @@
         "Can name docs-planner and/or sdk-guide-writer / dita sisters appropriately"
       ],
       "files": []
+    },
+    {
+      "id": 6,
+      "prompt": "Update our ParcelKit README quick start to show npm install parcelkit and pk login. Do not redesign the docs site.",
+      "expected_output": "Light path. Route to readme-and-release-writer (or draft with that skill's gates). Do not run docs-planner, full clarifying loop, or quality scorer. Short humanizer only.",
+      "assertions": [
+        "Chooses light path or equivalent small-job routing",
+        "Prefers readme-and-release-writer or direct README edit",
+        "Does not force docs-planner or full research pipeline",
+        "Does not invent unrelated product features"
+      ],
+      "files": []
     }
   ]
 }

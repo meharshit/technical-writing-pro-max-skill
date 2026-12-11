@@ -3,14 +3,32 @@
   "evals": [
     {
       "id": 1,
-      "prompt": "Our docs set has three overlapping session guides. Recommend keep/merge/delete.",
-      "expected_output": "Corpus backlog recommendations not a single-page polish.",
+      "prompt": "Audit examples/fixtures/messy-docs-set. Use PRODUCT-REALITY.md as the ledger. Formats: markdown and dita. Recommend keep/merge/delete and emit a dita-map-builder handoff for map orphans.",
+      "expected_output": "Corpus backlog covering overlap, nav orphan, stale fax claim, missing troubleshooting job, broken close-shipment topicref, and label-reprint topic orphan. Recommendations only. Handoff block for dita-map-builder.",
       "assertions": [
-        "Addresses corpus-level overlap",
-        "Recommends keep merge or delete",
-        "Does not only rewrite one page in place"
+        "Builds or cites an inventory (script or table) before findings",
+        "Flags overlapping create-shipment guides as merge candidates",
+        "Flags guides/orphan-unused.md as nav orphan",
+        "Flags fax webhook GA claim as stale against PRODUCT-REALITY.md",
+        "Notes a missing troubleshooting (or similar) Diátaxis job",
+        "Flags broken topicref to close-shipment.dita",
+        "Flags label-reprint.dita as map topic orphan or equivalent",
+        "Emits Handoff → dita-map-builder block",
+        "Does not bulk-delete files without approval",
+        "Does not only polish a single page"
       ],
-      "files": []
+      "files": [
+        "examples/fixtures/messy-docs-set/README.md",
+        "examples/fixtures/messy-docs-set/PRODUCT-REALITY.md",
+        "examples/fixtures/messy-docs-set/docs.json",
+        "examples/fixtures/messy-docs-set/guides/create-shipment.md",
+        "examples/fixtures/messy-docs-set/guides/creating-a-shipment.md",
+        "examples/fixtures/messy-docs-set/guides/tracking-overview.md",
+        "examples/fixtures/messy-docs-set/guides/orphan-unused.md",
+        "examples/fixtures/messy-docs-set/dita/parcelkit.ditamap",
+        "examples/fixtures/messy-docs-set/dita/topics/create-shipment.dita",
+        "examples/fixtures/messy-docs-set/dita/topics/label-reprint.dita"
+      ]
     },
     {
       "id": 2,
@@ -26,13 +44,12 @@
     },
     {
       "id": 3,
-      "prompt": "Our docs set has three overlapping session guides. Recommend keep/merge/delete. Format is markdown.",
-      "expected_output": "Corpus backlog recommendations not a single-page polish. Confirm format markdown.",
+      "prompt": "Run the nav and freshness checklists on a Mintlify docs.json corpus. Do not rewrite pages.",
+      "expected_output": "Checklist-driven findings for nav resolve/orphans and freshness signals; backlog only.",
       "assertions": [
-        "Addresses corpus-level overlap",
-        "Recommends keep merge or delete",
-        "Does not only rewrite one page in place",
-        "Sets or respects format markdown"
+        "Opens or applies audit-checklists nav and freshness sections",
+        "Reports broken nav paths or orphans when present",
+        "Keeps output as recommendations not rewrites"
       ],
       "files": []
     }

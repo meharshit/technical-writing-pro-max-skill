@@ -43,3 +43,21 @@ npm run evals:validate
 ## Coverage
 
 All **34** skills include evals. Load-bearing skills (router, research, Diátaxis writers, humanizer, accuracy, scorer, self-learn) have denser assertion sets. Domain writers include craft-ref and mode-specific checks.
+
+## Corpus fixture (auditor)
+
+Messy planted defects for architecture audits:
+
+`examples/fixtures/messy-docs-set/`
+
+`docs-auditor` eval id 1 and `dita-map-builder` eval id 2 attach those files. Inventory helper:
+
+```bash
+npm run inventory -- examples/fixtures/messy-docs-set --md
+```
+
+## Real-world benchmarks (50–100 scenarios)
+
+Cross-skill scenarios (API, SDK, CLI, migration, troubleshooting, product, architecture):
+
+See [`benchmarks/README.md`](./benchmarks/README.md) and [`benchmarks/catalog.json`](./benchmarks/catalog.json) (**90** scenarios). Score with [`benchmarks/SCORING.md`](./benchmarks/SCORING.md).

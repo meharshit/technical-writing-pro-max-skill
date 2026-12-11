@@ -3,36 +3,42 @@
   "evals": [
     {
       "id": 1,
-      "prompt": "Build a ditamap for ParcelKit getting started topics.",
-      "expected_output": "Hierarchy and reltable notes; no fake topic bodies.",
+      "prompt": "Build a ditamap for ParcelKit getting started topics. Format is dita.",
+      "expected_output": "Hierarchy and reltable notes; no fake topic bodies. Confirm format dita.",
       "assertions": [
         "Produces map hierarchy",
         "Does not invent topic files content wholesale",
-        "Keeps map concerns separate from topic prose"
+        "Keeps map concerns separate from topic prose",
+        "Sets or respects format dita"
       ],
       "files": []
     },
     {
       "id": 2,
-      "prompt": "Build a ditamap for ParcelKit getting started topics. Format is markdown.",
-      "expected_output": "Hierarchy and reltable notes; no fake topic bodies. Confirm format markdown.",
+      "prompt": "docs-auditor handoff for examples/fixtures/messy-docs-set/dita/parcelkit.ditamap: broken topicref topics/close-shipment.dita; topic orphan topics/label-reprint.dita under a Labels branch. Fix the map only. Format is dita.",
+      "expected_output": "Updated map structure: address broken close-shipment href (fix path, remove, or TODO stub) and add label-reprint topicref. No topic body rewrites. List still-missing topics.",
       "assertions": [
-        "Produces map hierarchy",
-        "Does not invent topic files content wholesale",
-        "Keeps map concerns separate from topic prose",
-        "Sets or respects format markdown"
+        "Reads auditor handoff items",
+        "Addresses broken close-shipment topicref",
+        "Adds or places label-reprint topicref",
+        "Does not rewrite topic bodies",
+        "Lists missing topics still needing dita-topic-writer",
+        "Sets or respects format dita"
       ],
-      "files": []
+      "files": [
+        "examples/fixtures/messy-docs-set/dita/parcelkit.ditamap",
+        "examples/fixtures/messy-docs-set/dita/topics/create-shipment.dita",
+        "examples/fixtures/messy-docs-set/dita/topics/label-reprint.dita"
+      ]
     },
     {
       "id": 3,
       "prompt": "Build a ditamap for ParcelKit getting started topics. Format is markdown.",
-      "expected_output": "Hierarchy and reltable notes; no fake topic bodies. Confirm format markdown.",
+      "expected_output": "Does not force .dita; maps the job to MD peer planning or refuses DITA serialization.",
       "assertions": [
-        "Produces map hierarchy",
-        "Does not invent topic files content wholesale",
-        "Keeps map concerns separate from topic prose",
-        "Sets or respects format markdown"
+        "Sets or respects format markdown",
+        "Does not force ditamap when format is markdown",
+        "Keeps map concerns separate from topic prose"
       ],
       "files": []
     }
