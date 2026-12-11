@@ -282,8 +282,6 @@ twpm init --ai cursor
 twpm list
 ```
 
-Same flags as above (`--ai claude`, `codex`, `all`, `--global`, …).
-
 ---
 
 ## Usage
