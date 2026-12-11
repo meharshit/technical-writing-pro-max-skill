@@ -124,72 +124,119 @@ That table is the handoff map so the agent does not skip research or ship AI-sou
 
 ## Installation
 
-**You do not need npm for the skills to work.** Skills are files. If the folders land in an agent skills path (`.cursor/skills`, `.claude/skills`, `.agents/skills`, `.github/skills`, …), the agent can load them. GitHub clone + copy is enough.
+Pick **one option** for the agent you use. Every option copies the same skill pack into that agent’s skills folder. Then **restart the agent** or open a new chat.
 
-**npm install (after publish):** `npx technical-writing-pro-max-cli init --ai cursor` copies skills into the project. Package name: `technical-writing-pro-max-cli` (bin: `twpm`).
+Package name: `technical-writing-pro-max-cli` · binary: `twpm`  
+If `npx` fails because the package is not on npm yet, use **Option 8 (clone)** — skills do not need npm to work.
 
-**Before the package is on the registry**, use clone + `node cli/twpm.js init`, or publish with `npm publish --access public` from this repo (see Publish to npm below).
+### Option 1 — Cursor
 
-### Option 1: Clone from GitHub (works without npm publish)
+```bash
+npx technical-writing-pro-max-cli init --ai cursor
+```
+
+Installs into: `.cursor/skills/`
+
+### Option 2 — Claude Code
+
+```bash
+npx technical-writing-pro-max-cli init --ai claude
+```
+
+Installs into: `.claude/skills/`
+
+User-wide (all projects):
+
+```bash
+npx technical-writing-pro-max-cli init --ai claude --global
+```
+
+### Option 3 — OpenAI Codex
+
+```bash
+npx technical-writing-pro-max-cli init --ai codex
+```
+
+Installs into: `.agents/skills/`
+
+### Option 4 — Antigravity
+
+```bash
+npx technical-writing-pro-max-cli init --ai antigravity
+```
+
+Installs into: `.agents/skills/` (global Antigravity path when you pass `--global`)
+
+### Option 5 — VS Code / GitHub Copilot
+
+```bash
+npx technical-writing-pro-max-cli init --ai vscode
+# same target:
+npx technical-writing-pro-max-cli init --ai copilot
+```
+
+Installs into: `.github/skills/`
+
+### Option 6 — Windsurf, OpenCode, Continue, Gemini CLI
+
+```bash
+npx technical-writing-pro-max-cli init --ai windsurf
+npx technical-writing-pro-max-cli init --ai opencode
+npx technical-writing-pro-max-cli init --ai continue
+npx technical-writing-pro-max-cli init --ai gemini
+```
+
+| Flag | Folder |
+| --- | --- |
+| `windsurf` | `.windsurf/skills/` |
+| `opencode` | `.opencode/skills/` |
+| `continue` | `.continue/skills/` |
+| `gemini` | `.gemini/skills/` |
+
+### Option 7 — Every supported agent in this project
+
+```bash
+npx technical-writing-pro-max-cli init --ai all
+```
+
+Copies into each project skills path (deduped). Also supports: `universal`, `roocode`, `kilocode`, `trae`, `qoder`, `amp`, `droid`. See full list:
+
+```bash
+npx technical-writing-pro-max-cli platforms
+```
+
+### Option 8 — Clone from GitHub (no npm required)
 
 ```bash
 git clone https://github.com/meharshit/technical-writing-pro-max-skill.git
 cd technical-writing-pro-max-skill
+
+# Example: install into Cursor for another project
 node cli/twpm.js init --ai cursor
-# or copy skills into your project:
+
+# Or copy manually
 # cp -R skills/* /path/to/your/project/.cursor/skills/
 ```
 
-### Option 2: npm CLI (after you publish the package)
+### Option 9 — You already cloned this repo (contributors)
 
-Package: **`technical-writing-pro-max-cli`** · binary: **`twpm`**
-
-```bash
-# Install into the current project for one agent
-npx technical-writing-pro-max-cli init --ai cursor
-npx technical-writing-pro-max-cli init --ai claude
-npx technical-writing-pro-max-cli init --ai codex
-npx technical-writing-pro-max-cli init --ai antigravity
-npx technical-writing-pro-max-cli init --ai vscode
-
-# Or install the CLI globally
-npm install -g technical-writing-pro-max-cli
-cd /path/to/your/project
-twpm init --ai cursor
-twpm init --ai all
-twpm platforms
-twpm list
-
-# User-wide install
-twpm init --ai claude --global
-```
-
-| `--ai` | Project folder |
-| --- | --- |
-| `claude` | `.claude/skills` |
-| `cursor` | `.cursor/skills` |
-| `codex` | `.agents/skills` |
-| `antigravity` | `.agents/skills` (global: `~/.gemini/antigravity/skills`) |
-| `vscode` / `copilot` | `.github/skills` |
-| `windsurf` | `.windsurf/skills` |
-| `opencode` | `.opencode/skills` |
-| `continue` | `.continue/skills` |
-| `gemini` | `.gemini/skills` |
-| `universal` | `.agents/skills` |
-| `all` | Every supported project path (deduped) |
-
-Also: `roocode`, `kilocode`, `trae`, `qoder`, `amp`, `droid`. Run `twpm platforms` for the full list.
-
-### Option 3: From a clone, sync contributor trees
+Refresh local agent trees from `skills/`:
 
 ```bash
-node cli/twpm.js sync    # refreshes .claude/skills, .cursor/skills, .agents/skills, .github/skills
+node cli/twpm.js sync
 node cli/twpm.js list
 ```
 
-Restart the agent or open a new chat so skills are discovered.
+### Optional: install the CLI globally
 
-**Cursor note:** Cursor discovers skills from project/user skill folders. Installing “from GitHub” as a one-click marketplace plugin needs a Cursor plugin/marketplace package; plain clone into `.cursor/skills` is the path this repo supports today.
+```bash
+npm install -g technical-writing-pro-max-cli
+cd /path/to/your/project
+twpm init --ai cursor
+twpm list
+```
+
+Same flags as above (`--ai claude`, `codex`, `all`, `--global`, …).
 
 ---
 

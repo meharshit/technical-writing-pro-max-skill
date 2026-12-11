@@ -121,7 +121,7 @@ python3 scripts/search.py "<query>" --domain <diataxis|style|prose|page_shapes|a
 # TWPM route
 - Reader:
 - Job:
-- Domain: developer | sdk-api | product | ui-ux | medical
+- Domain: developer | sdk-api | product | ui-ux | medical | aeo | geo | agents | dita-shop
 - Format: markdown | dita
 - Stage:
 - Next skill:
