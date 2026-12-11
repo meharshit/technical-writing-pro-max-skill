@@ -22,44 +22,86 @@ Skills are folders with a `SKILL.md` file that give AI agents specialized workfl
 
 ## How Skills Work Together
 
-One pipeline, five stages. The agent should not jump straight to drafting.
+All **34 skills** fit one pipeline. The agent should not jump straight to drafting. Solid arrows are the default path. Dotted arrows are optional loops.
 
-1. **Route** — `technical-writing-pro-max` picks the reader job, domain, stage, and format (`markdown` or `dita`).
-2. **Research** — turn sources into ranked questions, then a fact ledger writers may trust.
-3. **Plan** — lock style and terms, then a page list (Diátaxis types or DITA topics).
-4. **Write** — the matching writer skill drafts; DITA skills deepen XML only when the format is `dita`.
-5. **Ship gates** — humanize → accuracy → lint → review → score. Fail loops back to the writer. Pass ships.
-
-Side paths (not every request): `docs-auditor` when the corpus is messy; `docs-self-learn` when you correct the agent and want approved skill patches.
+1. **Route** — `technical-writing-pro-max` picks reader job, domain, stage, and format (`markdown` or `dita`).
+2. **Research** — sources → questions → follow-ups → fact ledger.
+3. **Plan** — style guide + terminology → page list (`docs-planner`). Optional: `docs-auditor` when the corpus is messy.
+4. **Write** — pick **one** writer path (Diátaxis, domain, discoverability, or `prose-editor` for an existing page). If format is `dita`, deepen with the DITA trio.
+5. **Ship gates** — humanize → accuracy → lint → review → score. Fail returns to the writer. Pass ships.
+6. **Learn** — after ship (or on your correction), `docs-self-learn` can patch skills so the same mistake does not repeat.
 
 ```mermaid
 flowchart TB
-  ask(["You ask for docs help"]) --> route["1 Route: technical-writing-pro-max"]
-  route --> fmt["Choose markdown or dita"]
+  ask(["You ask for docs help"]) --> router["technical-writing-pro-max"]
+  router --> fmt["Set format: markdown or dita"]
 
-  fmt --> research["2 Research"]
-  research --> analyzer["source-analyzer"]
-  analyzer --> questions["clarifying-questions"]
-  questions --> followups["follow-up-interviewer"]
-  followups --> ledger["fact-ledger"]
+  fmt --> sa["source-analyzer"]
+  sa --> cq["clarifying-questions"]
+  cq --> fui["follow-up-interviewer"]
+  fui --> fl["fact-ledger"]
 
-  ledger --> plan["3 Plan"]
-  plan --> styleguide["style-guide-builder and terminology-keeper"]
-  styleguide --> planner["docs-planner"]
+  fl --> sgb["style-guide-builder"]
+  fl --> tk["terminology-keeper"]
+  sgb --> dp["docs-planner"]
+  tk --> dp
+  dp -.-> auditor["docs-auditor"]
 
-  planner --> write["4 Write"]
-  write --> writers["Matching writer skill"]
-  writers --> deepen["DITA deepen only if format is dita"]
+  dp --> pick["Pick one writer path"]
 
-  deepen --> gates["5 Ship gates"]
-  gates --> humanizer["docs-humanizer"]
-  humanizer --> accuracy["accuracy-verifier"]
-  accuracy --> lint["docs-lint-check"]
-  lint --> review["docs-reviewer"]
-  review --> score["docs-quality-scorer"]
-  score -->|pass| done(["Ship"])
-  score -->|fail| writers
+  pick --> howto["how-to-writer"]
+  pick --> concept["concept-writer"]
+  pick --> tutorial["tutorial-writer"]
+  pick --> refw["reference-writer"]
+  pick --> api["api-reference-writer"]
+  pick --> readme["readme-and-release-writer"]
+  pick --> trouble["troubleshooting-writer"]
+  pick --> migrate["migration-guide-writer"]
+  pick --> sdk["sdk-guide-writer"]
+  pick --> product["product-docs-writer"]
+  pick --> uiux["ui-ux-docs-writer"]
+  pick --> medical["medical-docs-writer"]
+  pick --> aeo["aeo-writer"]
+  pick --> geo["geo-writer"]
+  pick --> agents["agents-docs-writer"]
+  pick --> prose["prose-editor"]
+
+  howto --> draft["Draft ready"]
+  concept --> draft
+  tutorial --> draft
+  refw --> draft
+  api --> draft
+  readme --> draft
+  trouble --> draft
+  migrate --> draft
+  sdk --> draft
+  product --> draft
+  uiux --> draft
+  medical --> draft
+  aeo --> draft
+  geo --> draft
+  agents --> draft
+  prose --> draft
+
+  draft --> ditaGate{"format is dita?"}
+  ditaGate -->|yes| dtw["dita-topic-writer"]
+  dtw --> dmb["dita-map-builder"]
+  dmb --> drk["dita-reuse-keys"]
+  drk --> hum["docs-humanizer"]
+  ditaGate -->|no| hum
+
+  hum --> acc["accuracy-verifier"]
+  acc --> lint["docs-lint-check"]
+  lint --> rev["docs-reviewer"]
+  rev --> scorer["docs-quality-scorer"]
+  scorer -->|pass| ship(["Ship"])
+  scorer -->|fail| pick
+
+  ship -.-> learn["docs-self-learn"]
+  learn -.-> pick
 ```
+
+How to read the write fan-out: the planner chooses **one** skill for the job (for example `concept-writer` or `sdk-guide-writer`), not every writer at once. DITA deepen runs only when format is `dita`. `prose-editor` is for tightening an existing page. `docs-auditor` and `docs-self-learn` are optional loops.
 
 Full routing table: [AGENTS.md](./AGENTS.md). Format rules: [docs/AUTHORING-FORMATS.md](./docs/AUTHORING-FORMATS.md).
 
