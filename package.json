@@ -1,6 +1,6 @@
 {
   "name": "technical-writing-pro-max-cli",
-  "version": "0.1.3",
+  "version": "0.1.4",
   "description": "CLI to install Technical Writing Pro Max — portable Agent Skills for technical writers (Claude Code, Cursor, Codex, Antigravity, VS Code/GitHub Copilot, Windsurf, OpenCode, and more)",
   "main": "./cli/twpm.js",
   "bin": {
