@@ -31,33 +31,40 @@ New readers need a supervised first success: what they will build, a safe sandbo
 
 ## Authoring formats
 
-Supports **Markdown and DITA**. Detect or ask (`markdown` | `dita`). Full rules: `references/authoring-formats.md`.
+Supports **Markdown and DITA**. Detect or ask (`markdown` | `dita`). Full rules: `references/authoring-formats.md`. Do not restate shared detection rules here.
 
 | Format | Ship |
 | --- | --- |
 | `markdown` | tutorial page or short series |
 | `dita` | map of `task` + supporting `concept` topics |
 
-
 ## How to think
 
-Promise a specific build. Keep the happy path short. Show what "good" looks like after each major step. Recap skills gained; link how-tos for production variants. Never skip prerequisites that make step 1 fail.
+Promise a specific build. Name the learner and what success looks like. Keep the happy path short. Show what "good" looks like after each major step. Recap skills gained; link how-tos for production variants. Never skip prerequisites that make step 1 fail. Never invent sample output.
 
-## Procedure
+## Workflow
 
-1. Confirm authoring format (`markdown` | `dita`); ask once if unknown.
-2. Name the learner, the artifact they will build, and the time box if known.
-3. Draft:
+Three phases. Shared gates: `references/write-gates.md`.
+
+### Phase 1 — Understand
+
+1. **Reader context**: learner role, starting knowledge, learning objective (artifact they can build + what they will understand).
+2. **Scope test**: one promised build / one path. Production variants → link `how-to-writer`. Deep theory → short concept link, do not dump. If three apps would appear, split via `docs-planner`.
+3. **Format + ledger**: `format: markdown | dita`. Commands and expected outputs must be captured or ledger-backed.
+
+### Phase 2 — Author
+
+1. Example-first teaching: show the artifact early; explain only what the learner needs for the next checkpoint.
+2. Structure:
    - `markdown`: What you will build → Prerequisites / sandbox → Steps with visible results → Recap → Next how-tos
-   - `dita`: Split into typed topics; map learning order with `dita-map-builder`
-4. Apply shared write gates.
-5. Run `docs-humanizer`.
-6. Verify expected outputs against ledger/code samples.
+   - `dita`: Split into typed topics (`task` for practice steps, `concept` only when a model is required); map order with `dita-map-builder`. No mixed mega-topic.
+3. Label sample data: verified capture vs hypothetical teaching data.
 
-## Shared write gates
+### Phase 3 — Validate
 
-Apply `references/write-gates.md` before done. Always end with `docs-humanizer`.
-
+1. Apply write gates → `docs-humanizer` → accuracy on every expected output.
+2. DITA: well-formed topics + map; schema validation when tooling exists.
+3. Pass quality acceptance below.
 
 ## Best-case path
 
@@ -79,16 +86,20 @@ Sandbox facts → promised build → checkpoint steps → recap → humanizer �
 | Skip format detection | Wrong serialization | Authoring formats first |
 | How-to voice without teaching | Learners stuck | Checkpoints + promised build |
 | Fake sample output | Broken trust | Ledger / captured output |
-| Mega-page with three apps | Nobody finishes | Planner split |
+| Mega-page with three apps | Nobody finishes | Planner split + scope test |
+| Missing learner context | Wrong pace | Phase 1 reader context |
 
 ## Output contract
 
-Tutorial page or DITA topic set with promised build, checkpoints, and recap.
+Tutorial page or DITA topic set with promised build, checkpoints, recap, and labeled sample outputs.
 
-## Done checklist
+## Quality acceptance (done)
 
 - [ ] Authoring format set (`markdown` | `dita`)
-- [ ] Promised build + prerequisites
-- [ ] Visible results on major steps
-- [ ] Ledger-backed outputs
-- [ ] Humanizer run
+- [ ] Learner + learning objective + promised build recorded
+- [ ] Scope: one path; variants linked out
+- [ ] Prerequisites / sandbox stated
+- [ ] Visible results on major steps; outputs verified or `[TODO]`
+- [ ] Recap + next how-tos present
+- [ ] `docs-humanizer` run; accuracy on outputs done or handed off
+- [ ] DITA: typed topics + map; schema check when available

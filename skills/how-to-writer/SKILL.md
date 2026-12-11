@@ -33,33 +33,41 @@ Competent readers need a straight path to finish one job. How-tos fail when they
 
 ## Authoring formats
 
-Supports **Markdown and DITA**. Detect or ask (`markdown` | `dita`). Full rules: `references/authoring-formats.md`.
+Supports **Markdown and DITA**. Detect or ask (`markdown` | `dita`). Full rules: `references/authoring-formats.md`. Do not restate shared detection rules here.
 
 | Format | Ship |
 | --- | --- |
 | `markdown` | how-to page (`.md` / `.mdx`) |
 | `dita` | `task` topic (`title`, `shortdesc`, `prereq`/`context`, `steps`/`cmd`, `result`) |
 
-
 ## How to think
 
-Title names the job. Lead states the outcome in one or two sentences — no "In this guide you will learn…". Prerequisites before commands. Put the condition before the action ("If the key is expired, rotate it"). Every procedure needs a verify step. Link out for concepts; do not lecture mid-step.
+Title names the job. Lead states the outcome in one or two sentences — no "In this guide you will learn…". Match step detail to what this competent reader still needs; link concepts instead of lecturing. Prerequisites before commands. Put the condition before the action. Every procedure needs a verify step. Never invent UI labels, flags, or responses.
 
-## Procedure
+## Workflow
 
-1. Confirm authoring format (`markdown` | `dita`); ask once if unknown.
-2. Confirm mode `how-to` and the single reader job.
-3. Draft:
+Three phases. Shared gates: `references/write-gates.md`.
+
+### Phase 1 — Understand
+
+1. **Reader context**: role, prerequisite competence (what they already know), job outcome (one sentence).
+2. **Scope test**: one job only. Concepts → link `concept-writer`. Lookup tables → link `reference-writer`. Teaching path → `tutorial-writer` instead.
+3. **Format + ledger**: `format: markdown | dita`. Every step and expected result maps to ledger/source.
+
+### Phase 2 — Author
+
+1. Draft only the happy path first; forks as substeps.
+2. Structure:
    - `markdown`: Lead → Prerequisites → Numbered steps (condition before command) → Verify → optional Troubleshooting → Next steps
-   - `dita`: `task` with the same information in task elements; use skeletons from `dita-topic-writer` if needed
-4. Apply shared write gates.
-5. Run `docs-humanizer`.
-6. Hand to accuracy / lint / review as needed.
+   - `dita`: `task` with the same information (`context`/`prereq`, `steps`/`step`/`cmd`, `stepresult`/`result`). Use `dita-topic-writer` skeletons if needed. Prefer real `cmd` over paragraph procedures.
+3. Examples in steps must be verified (ledger/code) or marked hypothetical — never invent GA behavior.
+4. Destructive actions: warning before the step.
 
-## Shared write gates
+### Phase 3 — Validate
 
-Apply `references/write-gates.md` before done. Always end with `docs-humanizer`.
-
+1. Apply write gates → `docs-humanizer` → `accuracy-verifier` (and lint/review as needed).
+2. DITA: well-formed XML; schema validation when tooling exists.
+3. Pass quality acceptance below.
 
 ## Best-case path
 
@@ -79,18 +87,22 @@ Ledger → one job → steps with verify → humanizer → accuracy check.
 | Failure | Symptom | Prevention |
 | --- | --- | --- |
 | Skip format detection | Wrong serialization | Authoring formats first |
-| Mode mix (tutorial/concept dump) | Unfinishable page | One mode; link out |
+| Mode mix (tutorial/concept dump) | Unfinishable page | Scope test; link out |
 | Invented detail | Broken trust | Ledger only |
 | No verify step | Reader cannot tell success | Require verify |
+| Wrong depth | Lectures or missing critical prereqs | Reader context |
 
 ## Output contract
 
-One how-to as Markdown/MDX **or** DITA `task`, TODOs visible if any.
+One how-to as Markdown/MDX **or** DITA `task`, TODOs visible if any, with stated job outcome and verify step.
 
-## Done checklist
+## Quality acceptance (done)
 
 - [ ] Authoring format set (`markdown` | `dita`)
-- [ ] Single job; mode pure
-- [ ] Prerequisites + verify present
-- [ ] Ledger-backed
-- [ ] Humanizer run
+- [ ] Reader competence + single job outcome recorded
+- [ ] Scope pure: no concept essay, no tutorial sprawl
+- [ ] Prerequisites + numbered steps + verify present
+- [ ] Claims/steps ledger-backed (or `[TODO]`)
+- [ ] Terminology consistent; no invented UI/API detail
+- [ ] `docs-humanizer` run; accuracy handed off or done
+- [ ] DITA: valid `task` structure; schema check when available

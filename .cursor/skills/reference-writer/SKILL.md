@@ -19,6 +19,7 @@ Lookup pages must mirror the system: fields, flags, limits, enums, commands. Ref
 | Shape can mirror the system (tables, lists) | Scannable | Teaching a first project | `tutorial-writer` |
 | OpenAPI/code/UI is available | Truth | Blockers open | Research first |
 | Non-HTTP reference (CLI, config, events) | This skill | Full HTTP API contract pages | `api-reference-writer` |
+| Explaining why something exists | Wrong mode | Mental model page | `concept-writer` |
 
 ## Sister skills
 
@@ -32,33 +33,40 @@ Lookup pages must mirror the system: fields, flags, limits, enums, commands. Ref
 
 ## Authoring formats
 
-Supports **Markdown and DITA**. Detect or ask (`markdown` | `dita`). Full rules: `references/authoring-formats.md`.
+Supports **Markdown and DITA**. Detect or ask (`markdown` | `dita`). Full rules: `references/authoring-formats.md`. Do not restate shared detection rules here.
 
 | Format | Ship |
 | --- | --- |
 | `markdown` | reference page with tables/lists |
 | `dita` | `reference` topic (`refbody`) |
 
-
 ## How to think
 
-Dry is a feature. Lead with what the object is in one or two sentences, then structured facts. Consistency of columns beats prose. Never invent enums, defaults, or limits — `[TODO]` or omit.
+Dry is a feature. Name the object set and the reader’s lookup goal first. Lead with what the object is in one or two sentences, then structured facts. Consistency of columns beats prose. Never invent enums, defaults, or limits — `[TODO]` or omit. One short verified example is enough; procedures live in how-tos.
 
-## Procedure
+## Workflow
 
-1. Confirm authoring format (`markdown` | `dita`); ask once if unknown.
-2. Name the object set (config keys, CLI commands, events, fields).
-3. Draft:
-   - `markdown`: Intro → Tables/lists mirroring the system → Errors/limits → Minimal examples
-   - `dita`: `reference` with the same structure in `refbody`
-4. Apply shared write gates.
-5. Run `docs-humanizer` (keep voice dry; strip fluff only).
-6. Accuracy-check every field name and default.
+Three phases. Shared gates: `references/write-gates.md`.
 
-## Shared write gates
+### Phase 1 — Understand
 
-Apply `references/write-gates.md` before done. Always end with `docs-humanizer`.
+1. **Reader context**: who hunts this fact (integrator, admin, operator), what they already know, lookup objective (one sentence).
+2. **Scope test**: one object set (or tightly related family). Narratives → `concept-writer`. Steps → `how-to-writer`. HTTP API surface → `api-reference-writer`.
+3. **Format + source of truth**: `format: markdown | dita`. Prefer OpenAPI/code/UI over PRD when they conflict (see write gates).
 
+### Phase 2 — Author
+
+1. Fix the table/list schema before filling rows (same columns throughout).
+2. Structure:
+   - `markdown`: Intro → Tables/lists mirroring the system → Errors/limits → Minimal example (verified or labeled hypothetical)
+   - `dita`: `reference` with `refbody`; use `section` / `simpletable` / `properties` patterns per project; deepen with `dita-topic-writer` if needed. No task `steps`.
+3. Mark deprecated fields; link migration when relevant.
+
+### Phase 3 — Validate
+
+1. Apply write gates → light `docs-humanizer` (strip fluff only) → field-level `accuracy-verifier`.
+2. DITA: well-formed XML; schema validation when tooling exists.
+3. Pass quality acceptance below.
 
 ## Best-case path
 
@@ -77,18 +85,22 @@ Contract source → mirrored tables → dry intro → humanizer light → accura
 | Failure | Symptom | Prevention |
 | --- | --- | --- |
 | Skip format detection | Wrong serialization | Authoring formats first |
-| How-to smuggled in | Unusable lookup | Mode purity |
+| How-to smuggled in | Unusable lookup | Scope test |
 | Invented defaults | Integrator bugs | Source or TODO |
 | Inconsistent columns | Slow scan | Fix table schema first |
+| Concept essay | Wrong mode | Link `concept-writer` |
 
 ## Output contract
 
-One reference page/topic mirroring the system, Markdown or DITA `reference`.
+One reference page/topic mirroring the system, Markdown or DITA `reference`, with stated object set and source of truth.
 
-## Done checklist
+## Quality acceptance (done)
 
 - [ ] Authoring format set (`markdown` | `dita`)
-- [ ] Tables/lists mirror source
-- [ ] No invented values
-- [ ] Humanizer run (dry)
-- [ ] Accuracy checked
+- [ ] Reader + lookup objective recorded
+- [ ] Scope pure: tables/lists dominate; no procedure dump
+- [ ] Columns consistent; values match source or `[TODO]`
+- [ ] No invented enums/defaults/limits
+- [ ] Optional example labeled verified vs hypothetical
+- [ ] Humanizer run (dry); accuracy checked
+- [ ] DITA: valid `reference` / `refbody`; schema check when available
