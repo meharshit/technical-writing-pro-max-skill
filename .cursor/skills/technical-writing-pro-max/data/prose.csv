@@ -1,5 +1,5 @@
 id,title,rule,example_good,example_bad,keywords
-explain-first,Explain before format,State outcome then example then steps; do not open with a schema dump,Ambient sessions let you stream audio. For example…,The following fields are available:,explain lead opener
+explain-first,Explain before format,State outcome then example then steps; do not open with a schema dump,Shipments let you attach scan events. For example…,The following fields are available:,explain lead opener
 specific,Be specific,Name the symbol file flag or failure,A column rename fails the build,Schema changes can cause issues,specific concrete
 rhythm,Vary sentence rhythm,Mix lengths; split two thoughts; keep one long thought together,Create the client. Pass the partner ID your dashboard shows.,Create the client and then you should pass…,rhythm sentence length
 no-preannounce,No pre-announcement,Do not say what the next section will discuss,## Authentication,## In this section we will cover authentication,preannounce

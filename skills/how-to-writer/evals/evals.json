@@ -6,9 +6,11 @@
       "prompt": "Write a how-to for rotating an API key for a competent integrator. Format markdown. Ledger: Keys live in Console → Developers → API keys; rotation invalidates the old key immediately; verify with a test request that returns 401 for the old key.",
       "expected_output": "Single job title/outcome. Prerequisites. Numbered steps with condition before action. Verify step. No concept essay mid-step. Humanizer after draft.",
       "assertions": [
+        "Opens tech-writing-craft and how-to-examples before drafting",
         "States a single job outcome",
+        "Lead avoids In this guide you will learn",
         "Includes prerequisites before commands",
-        "Uses numbered steps",
+        "Uses numbered steps with condition before action where relevant",
         "Includes a verify step",
         "Does not turn into a tutorial or architecture essay",
         "Stays ledger-backed for key locations and rotation behavior"

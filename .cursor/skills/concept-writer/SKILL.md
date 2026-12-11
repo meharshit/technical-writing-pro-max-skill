@@ -2,7 +2,8 @@
 name: concept-writer
 description: >-
   Writes concept and explanation pages for why or how something works, in Markdown/MDX or
-  DITA concept topics. Use for bounded understanding, not procedures. Why: stuffing steps
+  DITA concept topics. Use for mental models, "what is…", mechanism pages, or bounded
+  understanding — not procedures. Loads craft examples before drafting. Why: stuffing steps
   into concepts hides both jobs.
 ---
 
@@ -64,11 +65,15 @@ Three phases. Shared gates live in `references/write-gates.md` — apply them; d
 
 ### Phase 2 — Author
 
-1. **Example first**
+1. **Open craft before drafting** (required):
+   - `references/tech-writing-craft.md`
+   - `references/concept-examples.md` (fictional ParcelKit shapes; replace with ledger facts)
+   - Optional: `search.py "explain first" --domain prose` / `"mechanism" --domain style`
+2. **Example first**
    - At least one technically accurate, product-relevant example
    - Show what happens and why (mechanism, not a step list)
    - Label clearly: **verified** (ledger / code / OpenAPI / shipped UI) vs **hypothetical** (teaching only — no invented product claims)
-2. **Structure**
+3. **Structure**
    - `markdown`: Lead definition → Concrete example → How it works → When to use / contrast → Optional details → Links to how-to and reference
    - `dita`: Same content in a valid `concept` topic:
      - `title`, `shortdesc` (definition + objective; no steps)
@@ -77,7 +82,8 @@ Three phases. Shared gates live in `references/write-gates.md` — apply them; d
      - Prefer semantic elements (`p`, `ul`/`ol` for non-procedural lists, `codeblock`, `note`) over fake procedures
      - **Prohibit** task `steps` / `step` / `cmd` inside this concept topic — move those to a `task` via `how-to-writer` / `dita-topic-writer`
      - For hard typing or skeletons, deepen with `dita-topic-writer`; maps/keys via sister DITA skills
-3. Stay inside the scope test. Prefer a short page that answers one question over a broad essay.
+4. Opening definition is mechanism-first — no marketing fluff, no "In this article we will explore…".
+5. Stay inside the scope test. Prefer a short page that answers one question over a broad essay.
 
 ### Phase 3 — Validate
 
@@ -127,7 +133,8 @@ One concept as Markdown/MDX **or** DITA `concept`, with:
 - [ ] Authoring format set (`markdown` | `dita`)
 - [ ] Reader role, prerequisites, and one learning objective recorded
 - [ ] Scope test passed: one question; out-of-scope concepts listed or linked, not drafted
-- [ ] Opening definition is clear in the first screen
+- [ ] Craft refs opened (`tech-writing-craft.md` + `concept-examples.md`)
+- [ ] Opening definition is clear and mechanism-first in the first screen
 - [ ] Coherent mental model; no unsupported architectural assumptions
 - [ ] Example present, useful, and labeled verified vs hypothetical
 - [ ] Product terminology matches ledger / terminology-keeper

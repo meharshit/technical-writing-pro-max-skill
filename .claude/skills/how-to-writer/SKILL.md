@@ -2,8 +2,9 @@
 name: how-to-writer
 description: >-
   Writes task-first how-to guides for competent readers in Markdown/MDX or DITA task
-  topics. Use when documenting one job with steps. Why: tutorials teach; how-tos finish a
-  task without the lesson.
+  topics. Use when documenting one job with steps, rotating keys, create-then-verify flows,
+  or "how do I…" for someone who already knows the product. Loads craft examples before
+  drafting. Why: tutorials teach; how-tos finish a task without the lesson.
 ---
 
 # How-to writer
@@ -56,12 +57,17 @@ Three phases. Shared gates: `references/write-gates.md`.
 
 ### Phase 2 — Author
 
-1. Draft only the happy path first; forks as substeps.
-2. Structure:
+1. **Open craft before drafting** (required):
+   - `references/tech-writing-craft.md` — voice, leads, condition-before-action
+   - `references/how-to-examples.md` — title/lead/prereq/steps/verify shapes (fictional ParcelKit; replace with ledger facts)
+   - Optional search: `python3 …/scripts/search.py "condition before" --domain style` and `"explain first" --domain prose`
+2. Draft only the happy path first; forks as substeps.
+3. Structure:
    - `markdown`: Lead → Prerequisites → Numbered steps (condition before command) → Verify → optional Troubleshooting → Next steps
    - `dita`: `task` with the same information (`context`/`prereq`, `steps`/`step`/`cmd`, `stepresult`/`result`). Use `dita-topic-writer` skeletons if needed. Prefer real `cmd` over paragraph procedures.
-3. Examples in steps must be verified (ledger/code) or marked hypothetical — never invent GA behavior.
-4. Destructive actions: warning before the step.
+4. Lead is mechanism/outcome first — never "In this guide you will learn…".
+5. Examples in steps must be verified (ledger/code) or marked hypothetical — never invent GA behavior.
+6. Destructive actions: warning before the step.
 
 ### Phase 3 — Validate
 
@@ -101,7 +107,9 @@ One how-to as Markdown/MDX **or** DITA `task`, TODOs visible if any, with stated
 - [ ] Authoring format set (`markdown` | `dita`)
 - [ ] Reader competence + single job outcome recorded
 - [ ] Scope pure: no concept essay, no tutorial sprawl
-- [ ] Prerequisites + numbered steps + verify present
+- [ ] Craft refs opened (`tech-writing-craft.md` + `how-to-examples.md`)
+- [ ] Lead is mechanism/outcome first (no "In this guide you will learn")
+- [ ] Prerequisites + numbered steps + condition-before-action + verify present
 - [ ] Claims/steps ledger-backed (or `[TODO]`)
 - [ ] Terminology consistent; no invented UI/API detail
 - [ ] `docs-humanizer` run; accuracy handed off or done

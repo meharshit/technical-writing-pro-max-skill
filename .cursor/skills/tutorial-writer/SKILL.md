@@ -54,11 +54,12 @@ Three phases. Shared gates: `references/write-gates.md`.
 
 ### Phase 2 — Author
 
-1. Example-first teaching: show the artifact early; explain only what the learner needs for the next checkpoint.
-2. Structure:
+1. **Open craft before drafting** (required): `references/tech-writing-craft.md` + `references/tutorial-examples.md` (fictional ParcelKit; replace with ledger facts). Optional: `search.py` `--domain prose` / `style`.
+2. Example-first teaching: show the artifact early; explain only what the learner needs for the next checkpoint.
+3. Structure:
    - `markdown`: What you will build → Prerequisites / sandbox → Steps with visible results → Recap → Next how-tos
    - `dita`: Split into typed topics (`task` for practice steps, `concept` only when a model is required); map order with `dita-map-builder`. No mixed mega-topic.
-3. Label sample data: verified capture vs hypothetical teaching data.
+4. Label sample data: verified capture vs hypothetical teaching data.
 
 ### Phase 3 — Validate
 
@@ -98,6 +99,7 @@ Tutorial page or DITA topic set with promised build, checkpoints, recap, and lab
 - [ ] Authoring format set (`markdown` | `dita`)
 - [ ] Learner + learning objective + promised build recorded
 - [ ] Scope: one path; variants linked out
+- [ ] Craft refs opened (`tech-writing-craft.md` + `tutorial-examples.md`)
 - [ ] Prerequisites / sandbox stated
 - [ ] Visible results on major steps; outputs verified or `[TODO]`
 - [ ] Recap + next how-tos present

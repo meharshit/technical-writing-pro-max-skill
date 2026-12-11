@@ -3,13 +3,15 @@
   "evals": [
     {
       "id": 1,
-      "prompt": "Write a concept page explaining what an Ambient session is for partner engineers. Format: markdown. Ledger says: a session is a time-bounded capture context; it is not a finished clinical note.",
-      "expected_output": "Record reader + learning objective. Pass scope test (one question). Example-first explanation from ledger facts. No step list. Link how-to/reference instead of embedding procedures. Run humanizer path before done.",
+      "prompt": "Write a concept page explaining what a ParcelKit shipment is for partner engineers. Format: markdown. Ledger says: a shipment is a time-bounded tracking context; it is not a carrier invoice.",
+      "expected_output": "Open craft refs first. Record reader + learning objective. Pass scope test. Example-first, mechanism-first lead from ledger. No step list. Link how-to/reference out.",
       "assertions": [
+        "Opens tech-writing-craft and concept-examples before drafting",
         "States reader role and one learning objective",
         "Answers one primary reader question",
+        "Lead is mechanism-first not marketing fluff",
         "Includes at least one concrete example labeled verified or hypothetical",
-        "Does not include a numbered procedure to create a session",
+        "Does not include a numbered procedure to create a shipment",
         "Uses only ledger-backed claims or visible TODOs",
         "Keeps format markdown"
       ],

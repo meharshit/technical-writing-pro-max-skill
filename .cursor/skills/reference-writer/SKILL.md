@@ -56,11 +56,13 @@ Three phases. Shared gates: `references/write-gates.md`.
 
 ### Phase 2 — Author
 
-1. Fix the table/list schema before filling rows (same columns throughout).
-2. Structure:
+1. **Open craft before drafting** (required): `references/tech-writing-craft.md` + `references/reference-examples.md` (fictional ParcelKit; replace with ledger facts). Optional: `search.py` `--domain style` / `prose`.
+2. Fix the table/list schema before filling rows (same columns throughout).
+3. Structure:
    - `markdown`: Intro → Tables/lists mirroring the system → Errors/limits → Minimal example (verified or labeled hypothetical)
    - `dita`: `reference` with `refbody`; use `section` / `simpletable` / `properties` patterns per project; deepen with `dita-topic-writer` if needed. No task `steps`.
-3. Mark deprecated fields; link migration when relevant.
+4. Dry intro is mechanism-first (one or two sentences) — no marketing fluff.
+5. Mark deprecated fields; link migration when relevant.
 
 ### Phase 3 — Validate
 
@@ -98,6 +100,7 @@ One reference page/topic mirroring the system, Markdown or DITA `reference`, wit
 
 - [ ] Authoring format set (`markdown` | `dita`)
 - [ ] Reader + lookup objective recorded
+- [ ] Craft refs opened (`tech-writing-craft.md` + `reference-examples.md`)
 - [ ] Scope pure: tables/lists dominate; no procedure dump
 - [ ] Columns consistent; values match source or `[TODO]`
 - [ ] No invented enums/defaults/limits

@@ -23,21 +23,51 @@ function skillDirs(srcRoot = SKILLS_SRC) {
  * Anthropic/Cursor progressive disclosure: keep shared detail one level deep
  * under each skill's references/, not repeated in every SKILL.md body.
  */
+/** Shared refs every skill gets (progressive disclosure). Not craft — writers only. */
+const SHARED_FOR_ALL = ['authoring-formats.md', 'write-gates.md'];
+
+/** Craft baseline for Diátaxis / prose writers only */
+const WRITER_CRAFT_SKILLS = new Set([
+  'how-to-writer',
+  'concept-writer',
+  'tutorial-writer',
+  'reference-writer',
+  'api-reference-writer',
+  'readme-and-release-writer',
+  'troubleshooting-writer',
+  'migration-guide-writer',
+  'sdk-guide-writer',
+  'product-docs-writer',
+  'ui-ux-docs-writer',
+  'medical-docs-writer',
+  'aeo-writer',
+  'geo-writer',
+  'agents-docs-writer',
+  'prose-editor',
+]);
+
 function embedSharedReferences(skillsRoot) {
   if (!fs.existsSync(SHARED_SRC)) return;
-  const files = fs
-    .readdirSync(SHARED_SRC)
-    .filter((f) => f.endsWith('.md') && f !== 'README.md');
+  const sharedSrc = fs.existsSync(path.join(skillsRoot, '_shared'))
+    ? path.join(skillsRoot, '_shared')
+    : SHARED_SRC;
+
   for (const name of skillDirs(skillsRoot)) {
     const skillPath = path.join(skillsRoot, name);
     if (!fs.existsSync(path.join(skillPath, 'SKILL.md'))) continue;
     const refDir = path.join(skillPath, 'references');
     fs.mkdirSync(refDir, { recursive: true });
-    const sharedSrc = fs.existsSync(path.join(skillsRoot, '_shared'))
-      ? path.join(skillsRoot, '_shared')
-      : SHARED_SRC;
-    for (const file of files) {
-      fs.copyFileSync(path.join(sharedSrc, file), path.join(refDir, file));
+
+    for (const file of SHARED_FOR_ALL) {
+      const from = path.join(sharedSrc, file);
+      if (fs.existsSync(from)) fs.copyFileSync(from, path.join(refDir, file));
+    }
+
+    if (WRITER_CRAFT_SKILLS.has(name)) {
+      const craft = path.join(sharedSrc, 'tech-writing-craft.md');
+      if (fs.existsSync(craft)) {
+        fs.copyFileSync(craft, path.join(refDir, 'tech-writing-craft.md'));
+      }
     }
   }
 }
