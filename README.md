@@ -1,13 +1,12 @@
 # Technical Writing Pro Max
 
-[![Technical Writing Skills](docs/badges/twpm.svg)](https://github.com/meharshit/technical-writing-pro-max-skill) [![Star on GitHub](docs/badges/star.svg)](https://github.com/meharshit/technical-writing-pro-max-skill)
-
 [![Release](https://img.shields.io/badge/release-v0.1.0-blue)](./package.json)
 [![Skills](https://img.shields.io/badge/skills-34-brightgreen)](./skills)
 [![DITA](https://img.shields.io/badge/DITA%20%2F%20XML-ready-orange)](#skill-categories)
 [![License](https://img.shields.io/badge/license-MIT-brightgreen)](./LICENSE)
 [![npm](https://img.shields.io/badge/npm-technical--writing--pro--max--cli-cb3837?logo=npm&logoColor=white)](https://www.npmjs.com/package/technical-writing-pro-max-cli)
 [![Agent Skills](https://img.shields.io/badge/Agent%20Skills-SKILL.md-informational)](https://agentskills.io/specification)
+[![GitHub stars](https://img.shields.io/github/stars/meharshit/technical-writing-pro-max-skill?style=social)](https://github.com/meharshit/technical-writing-pro-max-skill)
 
 A collection of AI agent skills for technical writers. Built for docs engineers, developer writers, DITA/XML authors, and anyone who ships product, SDK, API, or design-system documentation with coding agents. Works with Claude Code, Cursor, OpenAI Codex, Antigravity, VS Code / GitHub Copilot, Windsurf, OpenCode, and any agent that supports the [Agent Skills](https://agentskills.io/specification) spec.
 
@@ -45,8 +44,8 @@ flowchart TB
   followups --> ledger["fact-ledger"]
 
   ledger --> plan["3 Plan"]
-  plan --> style["style-guide-builder and terminology-keeper"]
-  style --> planner["docs-planner"]
+  plan --> styleguide["style-guide-builder and terminology-keeper"]
+  styleguide --> planner["docs-planner"]
 
   planner --> write["4 Write"]
   write --> writers["Matching writer skill"]
