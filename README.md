@@ -369,24 +369,6 @@ When no project style guide exists, writers follow Google developer style, Micro
 
 Shared rules live in `skills/_shared/`. `twpm sync` and `twpm init` copy them into each skill as `references/authoring-formats.md` and `references/write-gates.md` so agents load detail only when needed. Skill bodies stay short and job-specific.
 
-## Publish to npm
-
-Package is public-scoped MIT: **`technical-writing-pro-max-cli`**.
-
-```bash
-cd technical-writing-pro-max-skill
-node cli/twpm.js sync
-npm run pack:check          # review what will upload
-npm login                   # once per machine
-npm publish --access public
-```
-
-Then anyone can:
-
-```bash
-npx technical-writing-pro-max-cli init --ai cursor
-```
-
 ---
 
 ## Contributing
