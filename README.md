@@ -23,39 +23,44 @@ Skills are folders with a `SKILL.md` file that give AI agents specialized workfl
 
 ## How Skills Work Together
 
-These skills are meant to run as one workflow, not as disconnected prompts. The router chooses the reader job and whether you are shipping Markdown or DITA. Research skills turn sources into a fact ledger before anyone drafts. The planner turns that ledger into a page list. Writers produce the pages. Humanize, accuracy, lint, review, and scoring decide whether the draft is safe to ship.
+One pipeline, five stages. The agent should not jump straight to drafting.
+
+1. **Route** — `technical-writing-pro-max` picks the reader job, domain, stage, and format (`markdown` or `dita`).
+2. **Research** — turn sources into ranked questions, then a fact ledger writers may trust.
+3. **Plan** — lock style and terms, then a page list (Diátaxis types or DITA topics).
+4. **Write** — the matching writer skill drafts; DITA skills deepen XML only when the format is `dita`.
+5. **Ship gates** — humanize → accuracy → lint → review → score. Fail loops back to the writer. Pass ships.
+
+Side paths (not every request): `docs-auditor` when the corpus is messy; `docs-self-learn` when you correct the agent and want approved skill patches.
 
 ```mermaid
 flowchart TB
-  start(["You ask for docs help"]) --> router["technical-writing-pro-max"]
-  router --> format["Pick format: markdown or dita"]
-  format --> domain["Pick domain and stage"]
+  ask(["You ask for docs help"]) --> route["1 Route: technical-writing-pro-max"]
+  route --> fmt["Choose markdown or dita"]
 
-  domain --> analyzer["source-analyzer"]
+  fmt --> research["2 Research"]
+  research --> analyzer["source-analyzer"]
   analyzer --> questions["clarifying-questions"]
   questions --> followups["follow-up-interviewer"]
   followups --> ledger["fact-ledger"]
 
-  ledger --> standards["style-guide / terminology"]
-  standards --> planner["docs-planner"]
+  ledger --> plan["3 Plan"]
+  plan --> style["style-guide-builder and terminology-keeper"]
+  style --> planner["docs-planner"]
 
-  planner --> writers["Diataxis and domain writers"]
-  writers --> deepen["DITA deepen when needed"]
-  deepen --> humanizer["docs-humanizer"]
+  planner --> write["4 Write"]
+  write --> writers["Matching writer skill"]
+  writers --> deepen["DITA deepen only if format is dita"]
+
+  deepen --> gates["5 Ship gates"]
+  gates --> humanizer["docs-humanizer"]
   humanizer --> accuracy["accuracy-verifier"]
   accuracy --> lint["docs-lint-check"]
   lint --> review["docs-reviewer"]
   review --> score["docs-quality-scorer"]
-  score --> ship{"Pass?"}
-  ship -->|yes| done(["Ship"])
-  ship -->|no| writers
-
-  planner -.-> auditor["docs-auditor"]
-  ship -.-> learn["docs-self-learn"]
-  learn -->|approved patches| writers
+  score -->|pass| done(["Ship"])
+  score -->|fail| writers
 ```
-
-GitHub renders Mermaid in README automatically ([docs](https://docs.github.com/en/get-started/writing-on-github/working-with-advanced-formatting/creating-diagrams)). No npm package is required for the repo page.
 
 Full routing table: [AGENTS.md](./AGENTS.md). Format rules: [docs/AUTHORING-FORMATS.md](./docs/AUTHORING-FORMATS.md).
 
