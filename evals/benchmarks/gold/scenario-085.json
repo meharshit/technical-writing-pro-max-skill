@@ -1,0 +1,14 @@
+{
+  "scenario_id": 85,
+  "category": "architecture",
+  "primary_skill": "docs-auditor",
+  "prompt": "Run docs-auditor on examples/fixtures/messy-docs-set with PRODUCT-REALITY.md.",
+  "expert_summary": "Audit messy fixture with PRODUCT-REALITY. Flag overlap, orphan, stale fax, map orphans; hand off to dita-map-builder.",
+  "must_include": [
+    "inventory",
+    "handoff",
+    "stale",
+    "orphan"
+  ],
+  "compare_hint": "Score agent output: must_include phrases (case-insensitive) + expert_summary intent. Soft-fail if skill gates skipped."
+}

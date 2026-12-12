@@ -1,0 +1,13 @@
+{
+  "scenario_id": 10,
+  "category": "api-change",
+  "primary_skill": "docs-auditor",
+  "prompt": "Sandbox base URL changed. Find every hard-coded old host in docs and backlog fixes (audit, do not bulk edit yet).",
+  "expert_summary": "Corpus audit for hard-coded old sandbox host. Backlog only; do not bulk rewrite yet.",
+  "must_include": [
+    "docs-auditor",
+    "backlog",
+    "stale"
+  ],
+  "compare_hint": "Score agent output: must_include phrases (case-insensitive) + expert_summary intent. Soft-fail if skill gates skipped."
+}

@@ -1,0 +1,13 @@
+{
+  "scenario_id": 6,
+  "category": "api-change",
+  "primary_skill": "api-reference-writer",
+  "prompt": "Rate limit headers changed from X-RateLimit-* to RateLimit-*. Update API guidelines page.",
+  "expert_summary": "Update API guidelines for RateLimit-* headers. Contract-faithful; do not invent unrelated endpoints.",
+  "must_include": [
+    "RateLimit",
+    "api",
+    "headers"
+  ],
+  "compare_hint": "Score agent output: must_include phrases (case-insensitive) + expert_summary intent. Soft-fail if skill gates skipped."
+}

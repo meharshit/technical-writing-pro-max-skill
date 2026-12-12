@@ -11,8 +11,14 @@ Per-skill `evals/evals.json` files check gates for one skill. This suite checks 
 | Asset | Role |
 | --- | --- |
 | [`catalog.json`](./catalog.json) | 90 scenarios with category, prompt, primary skill, assertions |
+| [`gold/`](./gold/) | Expert-summary anchors for a subset of scenarios (compare agent output) |
 | [`SCORING.md`](./SCORING.md) | Pass/fail rubric |
 | [`../../examples/fixtures/messy-docs-set/`](../../examples/fixtures/messy-docs-set/) | Planted overlap / orphan / stale / ditamap defects |
+| [`../../examples/fixtures/accuracy-suite/`](../../examples/fixtures/accuracy-suite/) | Wrong docs vs truth (empirical accuracy) |
+
+```bash
+npm run benchmarks:check
+```
 
 Target size: **50–100** scenarios. Current catalog: **90**. Add scenarios by appending to `catalog.json` (keep ParcelKit/CareLabel; no real customer brands).
 

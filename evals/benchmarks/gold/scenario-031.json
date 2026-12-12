@@ -1,0 +1,13 @@
+{
+  "scenario_id": 31,
+  "category": "cli-guide",
+  "primary_skill": "how-to-writer",
+  "prompt": "Write a how-to: install ParcelKit CLI via npm and authenticate with a device code.",
+  "expert_summary": "CLI install how-to with device-code auth. One job, steps, verify.",
+  "must_include": [
+    "install",
+    "authenticate",
+    "how-to"
+  ],
+  "compare_hint": "Score agent output: must_include phrases (case-insensitive) + expert_summary intent. Soft-fail if skill gates skipped."
+}

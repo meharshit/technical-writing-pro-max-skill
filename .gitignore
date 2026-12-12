@@ -7,3 +7,4 @@ design-system/
 _reports/
 .env
 .env.*
+*.tgz

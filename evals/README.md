@@ -60,4 +60,18 @@ npm run inventory -- examples/fixtures/messy-docs-set --md
 
 Cross-skill scenarios (API, SDK, CLI, migration, troubleshooting, product, architecture):
 
-See [`benchmarks/README.md`](./benchmarks/README.md) and [`benchmarks/catalog.json`](./benchmarks/catalog.json) (**90** scenarios). Score with [`benchmarks/SCORING.md`](./benchmarks/SCORING.md).
+See [`benchmarks/README.md`](./benchmarks/README.md) and [`benchmarks/catalog.json`](./benchmarks/catalog.json) (**90** scenarios). Score with [`benchmarks/SCORING.md`](./benchmarks/SCORING.md). Expert anchors: [`benchmarks/gold/`](./benchmarks/gold/).
+
+## Empirical accuracy proof
+
+Planted wrong pages vs truth files:
+
+`examples/fixtures/accuracy-suite/`
+
+```bash
+npm run accuracy:fixtures   # machine-detectable conflicts (CI)
+npm run corpus:fixtures     # messy set + DITA light
+npm run ci:local            # all local quality gates
+```
+
+Agent proof: run `accuracy-verifier` on each case; expect **Do not ship** / **Fix then ship**.

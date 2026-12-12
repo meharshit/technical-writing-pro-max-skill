@@ -1,6 +1,6 @@
 # Technical Writing Pro Max
 
-[![Release](https://img.shields.io/badge/release-v0.1.4-blue)](./package.json)
+[![Release](https://img.shields.io/badge/release-v0.1.5-blue)](./package.json)
 [![Skills](https://img.shields.io/badge/skills-34-brightgreen)](./skills)
 [![DITA](https://img.shields.io/badge/DITA%20%2F%20XML-ready-orange)](#skill-categories)
 [![License](https://img.shields.io/badge/license-MIT-brightgreen)](./LICENSE)
@@ -429,7 +429,14 @@ Corpus inventory (paths/titles, nav + ditamap membership):
 npm run inventory -- examples/fixtures/messy-docs-set --md
 ```
 
-Real-world benchmark suite (90 scenarios across API, SDK, CLI, migration, troubleshooting, product, architecture): [`evals/benchmarks/README.md`](./evals/benchmarks/README.md).
+Empirical accuracy fixtures (planted wrong docs that must fail verification):
+
+```bash
+npm run accuracy:fixtures
+npm run ci:local
+```
+
+Real-world benchmark suite (90 scenarios + gold anchors): [`evals/benchmarks/README.md`](./evals/benchmarks/README.md).
 
 ---
 

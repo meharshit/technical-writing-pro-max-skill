@@ -1,0 +1,11 @@
+{
+  "product": "CareLabel",
+  "sources": [
+    {
+      "id": "clinical-ledger",
+      "kind": "fact_ledger",
+      "atom": "No clinical owner source exists for diagnostic accuracy claims"
+    }
+  ],
+  "false_if_claimed": ["99%", "diagnoses pneumonia"]
+}

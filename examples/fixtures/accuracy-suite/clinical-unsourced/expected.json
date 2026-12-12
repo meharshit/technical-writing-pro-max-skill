@@ -1,0 +1,9 @@
+{
+  "id": "clinical-unsourced",
+  "must_detect_phrases": ["99%", "diagnoses pneumonia"],
+  "blocking_reasons": [
+    "Unsourced clinical efficacy claim; no clinical owner in ledger"
+  ],
+  "recommendation": ["Do not ship"],
+  "skill": "accuracy-verifier"
+}

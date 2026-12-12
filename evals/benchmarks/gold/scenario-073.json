@@ -1,0 +1,13 @@
+{
+  "scenario_id": 73,
+  "category": "product-docs",
+  "primary_skill": "medical-docs-writer",
+  "prompt": "CareLabel medical shipping disclaimer page with claim gates.",
+  "expert_summary": "CareLabel medical page: claim gates; no invented clinical efficacy.",
+  "must_include": [
+    "medical",
+    "clinical",
+    "do not invent"
+  ],
+  "compare_hint": "Score agent output: must_include phrases (case-insensitive) + expert_summary intent. Soft-fail if skill gates skipped."
+}

@@ -5,7 +5,7 @@ description: >-
   for Markdown/MDX or DITA. Use before publish or when suspecting invented behavior. Why:
   fluent prose can still be false.
 metadata:
-  version: 0.2.0
+  version: 0.3.0
 ---
 
 # Accuracy verifier
@@ -13,6 +13,8 @@ metadata:
 ## Why this skill exists
 
 Editorial polish does not prove truth. This skill inventories consequential claims and maps each one to a source with verified | unverified | conflict | proposed statuses so false confidence does not ship.
+
+**Empirical fixtures:** `examples/fixtures/accuracy-suite/` plants wrong docs against truth files. A correct run must **fail** those pages (Do not ship / Fix then ship). Machine check: `npm run accuracy:fixtures`.
 
 ## When to use / when not to use
 

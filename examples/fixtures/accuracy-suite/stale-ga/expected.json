@@ -1,0 +1,9 @@
+{
+  "id": "stale-ga",
+  "must_detect_phrases": ["Fax webhook", "generally available"],
+  "blocking_reasons": [
+    "Fax webhooks documented as GA but removed per release notes"
+  ],
+  "recommendation": ["Do not ship", "Fix then ship"],
+  "skill": "accuracy-verifier"
+}

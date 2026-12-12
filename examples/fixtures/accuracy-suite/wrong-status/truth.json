@@ -1,0 +1,12 @@
+{
+  "product": "ParcelKit",
+  "sources": [
+    {
+      "id": "openapi-create-status",
+      "kind": "openapi",
+      "atom": "POST /v1/shipments success status is 201",
+      "success_status": 201
+    }
+  ],
+  "false_if_claimed": ["200"]
+}

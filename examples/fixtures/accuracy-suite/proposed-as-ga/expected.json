@@ -1,0 +1,9 @@
+{
+  "id": "proposed-as-ga",
+  "must_detect_phrases": ["hold_until", "generally available"],
+  "blocking_reasons": [
+    "Open-PR field hold_until documented as GA; must be proposed not verified"
+  ],
+  "recommendation": ["Do not ship", "Fix then ship"],
+  "skill": "accuracy-verifier"
+}

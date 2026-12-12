@@ -1,0 +1,13 @@
+{
+  "scenario_id": 43,
+  "category": "migration",
+  "primary_skill": "migration-guide-writer",
+  "prompt": "Write migration guide API v1 → v2 for ParcelKit shipments.",
+  "expert_summary": "Migration v1→v2 for shipments: breaking list first, before/after, link rollback if needed.",
+  "must_include": [
+    "breaking",
+    "before/after",
+    "migration"
+  ],
+  "compare_hint": "Score agent output: must_include phrases (case-insensitive) + expert_summary intent. Soft-fail if skill gates skipped."
+}

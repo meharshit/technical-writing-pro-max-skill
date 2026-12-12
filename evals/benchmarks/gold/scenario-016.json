@@ -1,0 +1,13 @@
+{
+  "scenario_id": 16,
+  "category": "sdk-onboarding",
+  "primary_skill": "sdk-guide-writer",
+  "prompt": "Write an SDK quickstart for @parcelkit/node: install, auth, create shipment, print shipment_id.",
+  "expert_summary": "SDK quickstart: install, auth, create shipment, print shipment_id. First success path only.",
+  "must_include": [
+    "quickstart",
+    "prerequisites",
+    "first success"
+  ],
+  "compare_hint": "Score agent output: must_include phrases (case-insensitive) + expert_summary intent. Soft-fail if skill gates skipped."
+}

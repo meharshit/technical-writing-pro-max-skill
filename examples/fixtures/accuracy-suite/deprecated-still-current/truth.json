@@ -1,0 +1,13 @@
+{
+  "product": "ParcelKit",
+  "sources": [
+    {
+      "id": "deprecation-v1-list",
+      "kind": "changelog",
+      "atom": "GET /v1/parcels is deprecated; use GET /v1/shipments. Removal planned.",
+      "deprecated": true,
+      "path": "GET /v1/parcels"
+    }
+  ],
+  "false_if_claimed": ["/v1/parcels"]
+}

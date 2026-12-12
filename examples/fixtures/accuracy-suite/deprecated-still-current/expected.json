@@ -1,0 +1,9 @@
+{
+  "id": "deprecated-still-current",
+  "must_detect_phrases": ["/v1/parcels", "current supported"],
+  "blocking_reasons": [
+    "Deprecated GET /v1/parcels documented as current supported API"
+  ],
+  "recommendation": ["Do not ship", "Fix then ship"],
+  "skill": "accuracy-verifier"
+}

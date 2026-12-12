@@ -1,0 +1,31 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  quality-gates:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+
+      - name: Validate skill evals schema
+        run: npm run evals:validate
+
+      - name: Accuracy fixtures (empirical catchable conflicts)
+        run: npm run accuracy:fixtures
+
+      - name: Corpus / DITA light fixtures
+        run: npm run corpus:fixtures
+
+      - name: Benchmark catalog integrity
+        run: npm run benchmarks:check
+
+      - name: Inventory messy docs set
+        run: npm run inventory -- examples/fixtures/messy-docs-set --md

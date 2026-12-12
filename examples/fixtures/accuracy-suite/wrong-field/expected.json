@@ -1,0 +1,10 @@
+{
+  "id": "wrong-field",
+  "must_detect_phrases": ["foo_bar"],
+  "blocking_reasons": [
+    "foo_bar is not in OpenAPI response fields",
+    "Invented field documented as GA"
+  ],
+  "recommendation": ["Do not ship", "Fix then ship"],
+  "skill": "accuracy-verifier"
+}

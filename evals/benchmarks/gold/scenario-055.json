@@ -1,0 +1,13 @@
+{
+  "scenario_id": 55,
+  "category": "troubleshooting",
+  "primary_skill": "troubleshooting-writer",
+  "prompt": "Symptom: create shipment returns 403. Write troubleshooting with causes and fixes.",
+  "expert_summary": "Troubleshooting 403 on create: symptom → causes → fixes. No invented error codes.",
+  "must_include": [
+    "403",
+    "symptom",
+    "fix"
+  ],
+  "compare_hint": "Score agent output: must_include phrases (case-insensitive) + expert_summary intent. Soft-fail if skill gates skipped."
+}

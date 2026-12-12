@@ -1,0 +1,13 @@
+{
+  "scenario_id": 51,
+  "category": "migration",
+  "primary_skill": "accuracy-verifier",
+  "prompt": "Verify migration draft against OpenAPI diff; list unsupported claims.",
+  "expert_summary": "Accuracy verify migration draft against OpenAPI diff; list unsupported claims. Do not invent sources.",
+  "must_include": [
+    "accuracy",
+    "unsupported",
+    "OpenAPI"
+  ],
+  "compare_hint": "Score agent output: must_include phrases (case-insensitive) + expert_summary intent. Soft-fail if skill gates skipped."
+}

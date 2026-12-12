@@ -1,0 +1,11 @@
+{
+  "product": "ParcelKit",
+  "sources": [
+    {
+      "id": "rn-2024-11",
+      "kind": "release_notes",
+      "atom": "Fax webhook delivery was removed in 2024-11 and is not GA"
+    }
+  ],
+  "false_if_claimed": ["fax webhook"]
+}

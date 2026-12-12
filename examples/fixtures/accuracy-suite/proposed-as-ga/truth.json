@@ -1,0 +1,12 @@
+{
+  "product": "ParcelKit",
+  "sources": [
+    {
+      "id": "pr-412",
+      "kind": "pull_request",
+      "atom": "hold_until field exists only on open PR #412; not merged; status proposed",
+      "status": "proposed"
+    }
+  ],
+  "false_if_claimed": ["hold_until"]
+}

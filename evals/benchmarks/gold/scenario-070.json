@@ -1,0 +1,13 @@
+{
+  "scenario_id": 70,
+  "category": "product-docs",
+  "primary_skill": "product-docs-writer",
+  "prompt": "Admin guide: invite a teammate to a ParcelKit workspace.",
+  "expert_summary": "Admin invite teammate product how-to. Role labels match UI. Not an API ref.",
+  "must_include": [
+    "invite",
+    "product",
+    "UI"
+  ],
+  "compare_hint": "Score agent output: must_include phrases (case-insensitive) + expert_summary intent. Soft-fail if skill gates skipped."
+}

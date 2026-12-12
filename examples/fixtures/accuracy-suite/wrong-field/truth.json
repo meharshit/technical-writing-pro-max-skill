@@ -1,0 +1,12 @@
+{
+  "product": "ParcelKit",
+  "sources": [
+    {
+      "id": "openapi-create",
+      "kind": "openapi",
+      "atom": "POST /v1/shipments response properties are shipment_id, tracking_url, label_url only",
+      "fields": ["shipment_id", "tracking_url", "label_url"]
+    }
+  ],
+  "false_if_claimed": ["foo_bar"]
+}

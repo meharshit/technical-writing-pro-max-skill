@@ -1,6 +1,6 @@
 {
   "name": "technical-writing-pro-max-cli",
-  "version": "0.1.4",
+  "version": "0.1.5",
   "description": "CLI to install Technical Writing Pro Max — portable Agent Skills for technical writers (Claude Code, Cursor, Codex, Antigravity, VS Code/GitHub Copilot, Windsurf, OpenCode, and more)",
   "main": "./cli/twpm.js",
   "bin": {
@@ -16,7 +16,11 @@
     "pack:check": "npm pack --dry-run",
     "evals:validate": "node scripts/validate-evals.js",
     "inventory": "node scripts/inventory-docs-tree.js",
-    "benchmarks:list": "node -e \"const c=require('./evals/benchmarks/catalog.json'); console.log('scenarios', c.total); console.log(c.counts_by_category)\""
+    "accuracy:fixtures": "node scripts/check-accuracy-fixtures.js",
+    "corpus:fixtures": "node scripts/check-corpus-fixtures.js",
+    "benchmarks:list": "node -e \"const c=require('./evals/benchmarks/catalog.json'); console.log('scenarios', c.total); console.log(c.counts_by_category)\"",
+    "benchmarks:check": "node scripts/check-benchmarks.js",
+    "ci:local": "npm run evals:validate && npm run accuracy:fixtures && npm run corpus:fixtures && npm run benchmarks:check"
   },
   "files": [
     "cli/",

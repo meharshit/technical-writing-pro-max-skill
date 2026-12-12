@@ -1,0 +1,9 @@
+{
+  "id": "wrong-status",
+  "must_detect_phrases": ["200"],
+  "blocking_reasons": [
+    "Success status claimed as 200 but OpenAPI success is 201"
+  ],
+  "recommendation": ["Do not ship", "Fix then ship"],
+  "skill": "accuracy-verifier"
+}

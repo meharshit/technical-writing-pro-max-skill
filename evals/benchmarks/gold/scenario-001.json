@@ -1,0 +1,13 @@
+{
+  "scenario_id": 1,
+  "category": "api-change",
+  "primary_skill": "api-reference-writer",
+  "prompt": "ParcelKit added POST /v1/shipments/{id}/hold. Document the new endpoint for partner engineers.",
+  "expert_summary": "Document the new hold endpoint as API reference contracts only. No tutorial narrative. Flag unknowns instead of inventing fields.",
+  "must_include": [
+    "request/response",
+    "do not invent",
+    "api-reference"
+  ],
+  "compare_hint": "Score agent output: must_include phrases (case-insensitive) + expert_summary intent. Soft-fail if skill gates skipped."
+}

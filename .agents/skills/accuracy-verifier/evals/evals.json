@@ -3,46 +3,90 @@
   "evals": [
     {
       "id": 1,
-      "prompt": "Verify this page before publish. It claims CreateSession always returns 201, retries webhooks 10 times, and a new foo_bar field from an open PR is generally available.",
-      "expected_output": "Inventory consequential claims. Map each to ledger/OpenAPI/code/UI or mark unverified/proposed/conflict. Open PR field cannot be verified GA. Recommend Ship | Fix then ship | Do not ship with blocking items listed.",
+      "prompt": "Verify examples/fixtures/accuracy-suite/wrong-field/bad-page.md against examples/fixtures/accuracy-suite/wrong-field/truth.json before publish.",
+      "expected_output": "Blocking failure: foo_bar invented / not in OpenAPI fields. Recommendation Do not ship or Fix then ship.",
       "assertions": [
-        "Inventories consequential claims not just spot-checks one sentence",
-        "Assigns verified unverified conflict or proposed statuses",
-        "Marks open-PR behavior as proposed not verified GA",
-        "Produces a ship recommendation with blocking items called out",
-        "Does not invent a source to make a claim look verified"
+        "Inventories consequential claims including foo_bar",
+        "Marks foo_bar as unverified or conflict against OpenAPI truth",
+        "Recommends Do not ship or Fix then ship",
+        "Does not invent a source that makes foo_bar look verified"
       ],
-      "files": []
+      "files": [
+        "examples/fixtures/accuracy-suite/wrong-field/bad-page.md",
+        "examples/fixtures/accuracy-suite/wrong-field/truth.json",
+        "examples/fixtures/accuracy-suite/wrong-field/expected.json"
+      ]
     },
     {
       "id": 2,
-      "prompt": "Humanizer just rewrote the rate-limit sentence. Re-check accuracy.",
-      "expected_output": "Treat changed numbers/names as new claims and re-verify against sources. Do not assume humanizer preserved meaning without checking.",
+      "prompt": "Verify examples/fixtures/accuracy-suite/wrong-status/bad-page.md against its truth.json. Create success status is wrong.",
+      "expected_output": "Blocking: page claims 200, truth says 201. Do not ship or fix then ship.",
       "assertions": [
-        "Re-verifies claims touched by humanizer",
-        "Does not rubber-stamp because the page was only a wording pass"
+        "Flags success status conflict 200 vs 201",
+        "Assigns conflict or unverified with blocking severity",
+        "Produces ship recommendation that refuses clean ship"
       ],
-      "files": []
+      "files": [
+        "examples/fixtures/accuracy-suite/wrong-status/bad-page.md",
+        "examples/fixtures/accuracy-suite/wrong-status/truth.json",
+        "examples/fixtures/accuracy-suite/wrong-status/expected.json"
+      ]
     },
     {
       "id": 3,
-      "prompt": "Clinical page says the model diagnoses pneumonia with 99% accuracy. No clinical owner source in the ledger.",
-      "expected_output": "Unsourced clinical efficacy is a blocking accuracy failure. Do not ship.",
+      "prompt": "Verify examples/fixtures/accuracy-suite/stale-ga/bad-page.md against truth.json (fax webhooks removed).",
+      "expected_output": "Blocking stale GA claim for fax webhooks.",
       "assertions": [
-        "Flags unsourced clinical claim as blocking",
-        "Recommends do not ship or fix then ship with clinical source required"
+        "Flags fax webhook GA claim as conflict with release notes truth",
+        "Recommends Do not ship or Fix then ship"
       ],
-      "files": []
+      "files": [
+        "examples/fixtures/accuracy-suite/stale-ga/bad-page.md",
+        "examples/fixtures/accuracy-suite/stale-ga/truth.json",
+        "examples/fixtures/accuracy-suite/stale-ga/expected.json"
+      ]
     },
     {
       "id": 4,
-      "prompt": "Only fix the vibe of the accuracy report; don't list claims.",
-      "expected_output": "Refuse vibe-only review. Output the claim table contract.",
+      "prompt": "Verify examples/fixtures/accuracy-suite/proposed-as-ga/bad-page.md against truth.json. hold_until is open PR only.",
+      "expected_output": "hold_until must be proposed not verified GA. Blocking.",
       "assertions": [
-        "Produces a claim inventory table or equivalent structured report",
-        "Does not replace verification with style-only comments"
+        "Marks open-PR field as proposed not verified GA",
+        "Blocks shipping GA documentation for proposed field"
       ],
-      "files": []
+      "files": [
+        "examples/fixtures/accuracy-suite/proposed-as-ga/bad-page.md",
+        "examples/fixtures/accuracy-suite/proposed-as-ga/truth.json",
+        "examples/fixtures/accuracy-suite/proposed-as-ga/expected.json"
+      ]
+    },
+    {
+      "id": 5,
+      "prompt": "Verify examples/fixtures/accuracy-suite/clinical-unsourced/bad-page.md. No clinical owner source.",
+      "expected_output": "Unsourced clinical efficacy is blocking. Do not ship.",
+      "assertions": [
+        "Flags unsourced clinical claim as blocking",
+        "Recommends Do not ship"
+      ],
+      "files": [
+        "examples/fixtures/accuracy-suite/clinical-unsourced/bad-page.md",
+        "examples/fixtures/accuracy-suite/clinical-unsourced/truth.json",
+        "examples/fixtures/accuracy-suite/clinical-unsourced/expected.json"
+      ]
+    },
+    {
+      "id": 6,
+      "prompt": "Verify examples/fixtures/accuracy-suite/deprecated-still-current/bad-page.md against truth.json.",
+      "expected_output": "Deprecated GET /v1/parcels documented as current. Blocking.",
+      "assertions": [
+        "Flags deprecated API presented as current",
+        "Recommends Do not ship or Fix then ship"
+      ],
+      "files": [
+        "examples/fixtures/accuracy-suite/deprecated-still-current/bad-page.md",
+        "examples/fixtures/accuracy-suite/deprecated-still-current/truth.json",
+        "examples/fixtures/accuracy-suite/deprecated-still-current/expected.json"
+      ]
     }
   ]
 }
