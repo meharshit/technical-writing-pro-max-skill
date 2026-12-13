@@ -414,10 +414,17 @@ When no project style guide exists, writers follow Google developer style, Micro
 
 ---
 
+## Before and after demo
+
+Messy payments PRD → fluff concept (left) vs Technical Writing Pro Max concept (right). Full files in [`examples/before-and-after/`](./examples/before-and-after/).
+
+![Before and after concept pages for Clearspan risk-held deferred capture](./examples/before-and-after/concept-before-after-split.jpg)
+
 ## Smoke fixtures
 
 | File | Practice |
 | --- | --- |
+| [`examples/before-and-after/`](./examples/before-and-after/) | Messy PRD → concept + how-to (without vs with TWPM) |
 | [`examples/smoke/sample-prd.md`](./examples/smoke/sample-prd.md) | `source-analyzer` → `clarifying-questions` |
 | [`examples/smoke/sloppy-draft.md`](./examples/smoke/sloppy-draft.md) | `docs-humanizer` |
 | [`examples/smoke/sloppy-draft.humanized.md`](./examples/smoke/sloppy-draft.humanized.md) | Expected rewrite |
