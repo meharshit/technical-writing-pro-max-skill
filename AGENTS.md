@@ -3,6 +3,10 @@
 Portable **Agent Skills** (`SKILL.md`). Install with:
 
 ```bash
+# Recommended (skills.sh)
+npx skills add meharshit/technical-writing-pro-max-skill
+
+# Or TWPM CLI
 npx technical-writing-pro-max-cli init --ai <claude|cursor|codex|antigravity|vscode|…|all>
 twpm platforms
 ```

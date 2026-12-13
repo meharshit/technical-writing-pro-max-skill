@@ -1,7 +1,7 @@
 {
   "name": "technical-writing-pro-max-cli",
   "version": "0.1.5",
-  "description": "CLI to install Technical Writing Pro Max — portable Agent Skills for technical writers (Claude Code, Cursor, Codex, Antigravity, VS Code/GitHub Copilot, Windsurf, OpenCode, and more)",
+  "description": "CLI to install Technical Writing Pro Max — agent skills for technical writing, documentation, Diátaxis, DITA, API docs (Claude Code, Cursor, Codex, and more). Also installable via: npx skills add meharshit/technical-writing-pro-max-skill",
   "main": "./cli/twpm.js",
   "bin": {
     "twpm": "./cli/twpm.js",
@@ -56,19 +56,25 @@
   "keywords": [
     "technical-writing",
     "documentation",
+    "documentation-writer",
     "docs",
+    "docs-as-code",
+    "api-documentation",
+    "api-docs",
+    "developer-documentation",
     "agent-skills",
+    "skills-sh",
     "claude",
     "claude-code",
     "cursor",
     "codex",
     "dita",
     "diataxis",
+    "how-to",
     "style-guide",
     "humanizer",
     "anti-slop",
     "readme",
-    "api-docs",
     "twpm"
   ]
 }

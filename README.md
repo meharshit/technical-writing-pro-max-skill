@@ -6,9 +6,16 @@
 [![License](https://img.shields.io/badge/license-MIT-brightgreen)](./LICENSE)
 [![npm](https://img.shields.io/badge/npm-technical--writing--pro--max--cli-cb3837?logo=npm&logoColor=white)](https://www.npmjs.com/package/technical-writing-pro-max-cli)
 [![Agent Skills](https://img.shields.io/badge/Agent%20Skills-SKILL.md-informational)](https://agentskills.io/specification)
+[![skills.sh](https://skills.sh/b/meharshit/technical-writing-pro-max-skill)](https://skills.sh/meharshit/technical-writing-pro-max-skill)
 [![GitHub stars](https://img.shields.io/github/stars/meharshit/technical-writing-pro-max-skill?style=social)](https://github.com/meharshit/technical-writing-pro-max-skill)
 
-A collection of AI agent skills for technical writers. Built for docs engineers, developer writers, DITA/XML authors, and anyone who ships product, SDK, API, or design-system documentation with coding agents. Works with Claude Code, Cursor, OpenAI Codex, Antigravity, VS Code / GitHub Copilot, Windsurf, OpenCode, and any agent that supports the [Agent Skills](https://agentskills.io/specification) spec.
+A collection of AI agent skills for technical writing and documentation (Diátaxis, DITA, API reference, how-to, README). Built for docs engineers, developer writers, and anyone who ships product, SDK, or API docs with coding agents. Works with Claude Code, Cursor, OpenAI Codex, Antigravity, VS Code / GitHub Copilot, Windsurf, OpenCode, and any agent that supports the [Agent Skills](https://agentskills.io/specification) spec.
+
+**Quick install (skills.sh / open agent skills CLI):**
+
+```bash
+npx skills add meharshit/technical-writing-pro-max-skill
+```
 
 **Contributions welcome.** Found a way to improve a skill or have a new one to add? [Open a PR](./CONTRIBUTING.md).
 
@@ -185,12 +192,33 @@ That table is the handoff map so the agent does not skip research or ship AI-sou
 
 ## Installation
 
-Pick **one option** for the agent you use. Every option copies the same skill pack into that agent’s skills folder. Then **restart the agent** or open a new chat.
+Pick **one** path. Then **restart the agent** or open a new chat.
 
-Package name: `technical-writing-pro-max-cli` · binary: `twpm`  
-If `npx` fails because the package is not on npm yet, use **Option 8 (clone)** — skills do not need npm to work.
+### Recommended — skills.sh / `npx skills`
 
-### Option 1 — Cursor
+Installs the pack into your coding agents (Cursor, Claude Code, Codex, and others) and feeds [skills.sh](https://skills.sh) discovery telemetry:
+
+```bash
+# All 34 skills
+npx skills add meharshit/technical-writing-pro-max-skill
+
+# Preview without installing
+npx skills add meharshit/technical-writing-pro-max-skill --list
+
+# One skill only
+npx skills add meharshit/technical-writing-pro-max-skill --skill concept-writer
+
+# Global (all your projects)
+npx skills add meharshit/technical-writing-pro-max-skill -g
+```
+
+Add `-a cursor`, `-a claude-code`, `-a codex`, or `-a '*'` to target specific agents.
+
+### Alternative — TWPM CLI (`twpm`)
+
+Package: `technical-writing-pro-max-cli` · binary: `twpm`. Use when you want explicit per-agent folders or contributor sync. If `npx` cannot reach npm, use **Clone** below — skills do not need npm to work.
+
+#### Cursor
 
 ```bash
 npx technical-writing-pro-max-cli init --ai cursor
@@ -198,7 +226,7 @@ npx technical-writing-pro-max-cli init --ai cursor
 
 Installs into: `.cursor/skills/`
 
-### Option 2 — Claude Code
+#### Claude Code
 
 ```bash
 npx technical-writing-pro-max-cli init --ai claude
@@ -212,7 +240,7 @@ User-wide (all projects):
 npx technical-writing-pro-max-cli init --ai claude --global
 ```
 
-### Option 3 — OpenAI Codex
+#### OpenAI Codex
 
 ```bash
 npx technical-writing-pro-max-cli init --ai codex
@@ -220,7 +248,7 @@ npx technical-writing-pro-max-cli init --ai codex
 
 Installs into: `.agents/skills/`
 
-### Option 4 — Antigravity
+#### Antigravity
 
 ```bash
 npx technical-writing-pro-max-cli init --ai antigravity
@@ -228,7 +256,7 @@ npx technical-writing-pro-max-cli init --ai antigravity
 
 Installs into: `.agents/skills/` (global Antigravity path when you pass `--global`)
 
-### Option 5 — VS Code / GitHub Copilot
+#### VS Code / GitHub Copilot
 
 ```bash
 npx technical-writing-pro-max-cli init --ai vscode
@@ -238,7 +266,7 @@ npx technical-writing-pro-max-cli init --ai copilot
 
 Installs into: `.github/skills/`
 
-### Option 6 — Windsurf, OpenCode, Continue, Gemini CLI
+#### Windsurf, OpenCode, Continue, Gemini CLI
 
 ```bash
 npx technical-writing-pro-max-cli init --ai windsurf
@@ -254,7 +282,7 @@ npx technical-writing-pro-max-cli init --ai gemini
 | `continue` | `.continue/skills/` |
 | `gemini` | `.gemini/skills/` |
 
-### Option 7 — Every supported agent in this project
+#### Every supported agent in this project
 
 ```bash
 npx technical-writing-pro-max-cli init --ai all
@@ -266,7 +294,7 @@ Copies into each project skills path (deduped). Also supports: `universal`, `roo
 npx technical-writing-pro-max-cli platforms
 ```
 
-### Option 8 — Clone from GitHub (no npm required)
+#### Clone from GitHub (no npm required)
 
 ```bash
 git clone https://github.com/meharshit/technical-writing-pro-max-skill.git
@@ -279,7 +307,7 @@ node cli/twpm.js init --ai cursor
 # cp -R skills/* /path/to/your/project/.cursor/skills/
 ```
 
-### Option 9 — You already cloned this repo (contributors)
+#### You already cloned this repo (contributors)
 
 Refresh local agent trees from `skills/`:
 
@@ -288,7 +316,7 @@ node cli/twpm.js sync
 node cli/twpm.js list
 ```
 
-### Optional: install the CLI globally
+#### Optional: install the CLI globally
 
 ```bash
 npm install -g technical-writing-pro-max-cli

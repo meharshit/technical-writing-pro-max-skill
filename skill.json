@@ -1,7 +1,7 @@
 {
   "name": "technical-writing-pro-max",
   "displayName": "Technical Writing Pro Max",
-  "description": "Agent skills for technical writers: research PRDs and eng docs, ask clarifying questions, plan, write, humanize, review, and evaluate. Agent Skills (SKILL.md) format — works with Claude Code, Cursor, Codex, Antigravity, VS Code / Copilot, Windsurf, OpenCode, and more.",
+  "description": "Agent skills for technical writing and documentation: Diátaxis concept/how-to/tutorial/reference, DITA, API docs, PRD research, humanizer, and review. Agent Skills (SKILL.md) — Claude Code, Cursor, Codex, and more. Install: npx skills add meharshit/technical-writing-pro-max-skill",
   "version": "0.1.0",
   "author": "Technical Writing Pro Max",
   "license": "MIT",
@@ -9,20 +9,26 @@
   "keywords": [
     "technical-writing",
     "documentation",
+    "documentation-writer",
     "docs",
+    "docs-as-code",
     "diataxis",
+    "api-documentation",
+    "api-reference",
+    "how-to",
     "style-guide",
     "humanizer",
     "anti-slop",
-    "api-reference",
     "readme",
     "claude",
+    "claude-code",
     "cursor",
     "codex",
     "antigravity",
     "vscode",
     "copilot",
     "agent-skills",
+    "skills-sh",
     "prd",
     "clarifying-questions"
   ],
@@ -45,5 +51,9 @@
     "droid",
     "universal"
   ],
-  "install": "npx technical-writing-pro-max-cli init --ai {{platform}}"
+  "install": "npx skills add meharshit/technical-writing-pro-max-skill",
+  "installAlternatives": [
+    "npx technical-writing-pro-max-cli init --ai {{platform}}",
+    "npx skills add meharshit/technical-writing-pro-max-skill --skill <skill-name>"
+  ]
 }
